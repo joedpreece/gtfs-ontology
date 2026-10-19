@@ -15,7 +15,7 @@ docker run --rm \
   $IMAGE \
   robot validate-profile \
   --profile RL \
-  --input /data/artefacts/ontologies/gtfs.owl.ttl \
+  --input /data/artefacts/ontologies/gtfs-rl.owl.ttl \
   --output /data/artefacts/ontologies/gtfs-rl-report.txt
 
 echo "Done."

@@ -1,0 +1,301 @@
+@prefix : <https://transit.ac.uk/ontologies/gtfs#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+
+vann:preferredNamespaceUri a owl:AnnotationProperty .
+
+:CalendarService a owl:Class ;
+    rdfs:subClassOf :Service ;
+    owl:disjointWith :CalendarDateService .
+
+:ParentStop a owl:Class ;
+    rdfs:subClassOf :Stop .
+
+:RecordWithCEMVInformation a owl:Class .
+
+:StopAccessibleViaStationOnly a owl:Class ;
+    rdfs:subClassOf :StopWithStopAccessInformation .
+
+:StopDirectlyAccessibleFromStreet a owl:Class ;
+    rdfs:subClassOf :StopWithStopAccessInformation .
+
+:agency_email a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency email address"@en ;
+    rdfs:comment "Email address actively monitored by the agency’s customer service department. This email address should be a direct contact point where transit riders can reach a customer service representative at the agency."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:agency_fare_url a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency fare URL"@en ;
+    rdfs:comment "URL of a web page where a rider can purchase tickets or other fare instruments for that agency, or a web page containing information about that agency's fares."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:agency_lang a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency language"@en ;
+    rdfs:comment "Primary language used by this transit agency. Should be provided to help GTFS consumers choose capitalization rules and other language-specific settings for the dataset."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:agency_name a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency name"@en ;
+    rdfs:comment "Full name of the transit agency."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:agency_phone a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency phone number"@en ;
+    rdfs:comment "A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency's service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet's \"503-238-RIDE\") is permitted, but the field must not contain any other descriptive text."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:agency_timezone a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency timezone"@en ;
+    rdfs:comment "Timezone where the transit agency is located. If multiple agencies are specified in the dataset, each must have the same agency_timezone."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:agency_url a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency URL"@en ;
+    rdfs:comment "URL of the transit agency."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:cemv_support a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "CEMV Support"@en ;
+    rdfs:comment "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:integer .
+
+:hasLevel a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range :Level .
+
+:location_type a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:integer .
+
+:platform_code a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:stop_access a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:integer .
+
+:stop_code a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:stop_desc a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:stop_lat a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:decimal .
+
+:stop_lon a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:decimal .
+
+:stop_name a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:stop_timezone a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:stop_url a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:tts_stop_name a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:wheelchair_boarding a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:integer .
+
+:zone_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+<https://transit.ac.uk/ontologies/gtfs> a owl:Ontology ;
+    rdfs:label "gtfs"@en ;
+    dcterms:created "2026-06-19"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
+    dcterms:source <https://gtfs.org/documentation/overview/> ;
+    dcterms:title "A GTFS Application Ontology" ;
+    vann:preferredNamespacePrefix "gtfs" ;
+    vann:preferredNamespaceUri <https://transit.ac.uk/ontologies/gtfs> ;
+    owl:versionIRI <https://transit.ac.uk/ontologies/gtfs/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+
+:BoardingArea a owl:Class ;
+    rdfs:subClassOf :ChildStop .
+
+:CalendarDateService a owl:Class ;
+    rdfs:subClassOf :Service .
+
+:ChildStopInheritingAccessibilityFromParent a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:ChildStopWithAccessiblePathFromOutsideStation a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:ChildStopWithNoAccessiblePathFromOutsideStation a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:EntranceInheritingAccessibilityFromStation a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:EntranceOrExit a owl:Class ;
+    rdfs:subClassOf :ChildStop .
+
+:EntranceWithNoAccessiblePathToPlatforms a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:EntranceWithWheelchairAccessibility a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:GenericNode a owl:Class ;
+    rdfs:subClassOf :ChildStop .
+
+:OrphanStop a owl:Class ;
+    rdfs:subClassOf :Stop ;
+    owl:disjointWith :ChildStop .
+
+:ParentlessStopWithNoAccessibilityInformation a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:ParentlessStopWithNoWheelchairAccessibility a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:ParentlessStopWithPartialWheelchairAccessibility a owl:Class ;
+    rdfs:subClassOf :RecordWithAccessibilityInformation .
+
+:Platform a owl:Class ;
+    rdfs:subClassOf :StopOrPlatform .
+
+:Station a owl:Class ;
+    rdfs:subClassOf :OrphanStop .
+
+:StopLocation a owl:Class ;
+    rdfs:subClassOf :StopOrPlatform .
+
+:hasParentStation a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range :Stop ;
+    owl:inverseOf :isParentStationOf .
+
+:isParentStationOf a owl:ObjectProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range :Stop ;
+    owl:inverseOf :hasParentStation .
+
+:stop_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:BookingRule a owl:Class .
+
+:Location a owl:Class .
+
+:LocationGroup a owl:Class .
+
+:Route a owl:Class .
+
+:Shape a owl:Class .
+
+:StopOrPlatform a owl:Class ;
+    rdfs:subClassOf :Stop .
+
+:StopTime a owl:Class .
+
+:StopWithStopAccessInformation a owl:Class ;
+    rdfs:subClassOf :Stop .
+
+:Trip a owl:Class .
+
+:agency_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency ID"@en ;
+    rdfs:comment "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
+:Level a owl:Class .
+
+:ChildStop a owl:Class ;
+    rdfs:subClassOf :Stop .
+
+:Service a owl:Class .
+
+:RecordWithAccessibilityInformation a owl:Class .
+
+:Agency a owl:Class ;
+    owl:hasKey ( :agency_id ),
+        ( :agency_id ) .
+
+:Stop a owl:Class ;
+    owl:hasKey ( :stop_id ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :StopLocation :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithPartialWheelchairAccessibility :ParentlessStopWithNoWheelchairAccessibility ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ChildStopInheritingAccessibilityFromParent :ChildStopWithNoAccessiblePathFromOutsideStation :ChildStopWithAccessiblePathFromOutsideStation ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :EntranceInheritingAccessibilityFromStation :EntranceWithWheelchairAccessibility :EntranceWithNoAccessiblePathToPlatforms ) .
+

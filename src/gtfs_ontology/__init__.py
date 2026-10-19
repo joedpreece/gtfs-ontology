@@ -28,6 +28,7 @@ gtfs_shacl_iri = "https://transit.ac.uk/shapes/gtfs"
 
 # Files
 ONTOLOGY_FILE = ONTOLOGIES_DIR / "gtfs.owl.ttl"
+ONTOLOGY_RL_FILE = ONTOLOGIES_DIR / "gtfs-rl.owl.ttl"
 
 AGENCY_FILE = DATA_DIR / "agency.txt"
 AGENCY_RML_FILE = MAPPINGS_DIR / "agency.rml.ttl"
