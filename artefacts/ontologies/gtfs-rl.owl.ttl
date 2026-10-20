@@ -18,20 +18,57 @@ vann:preferredNamespacePrefix a owl:AnnotationProperty .
 
 vann:preferredNamespaceUri a owl:AnnotationProperty .
 
-:CalendarService a owl:Class ;
-    rdfs:subClassOf :Service ;
-    owl:disjointWith :CalendarDateService .
+:AgencyWithCEMVSupport a owl:Class .
 
-:ParentStop a owl:Class ;
-    rdfs:subClassOf :Stop .
+:AgencyWithNoCEMVInformation a owl:Class .
+
+:AgencyWithoutCEMVSupport a owl:Class .
+
+:OrphanStop a owl:Class ;
+    owl:disjointWith :ChildStop .
+
+:ParentStop a owl:Class .
+
+:RecordWithAccessibilityInformation a owl:Class .
 
 :RecordWithCEMVInformation a owl:Class .
 
-:StopAccessibleViaStationOnly a owl:Class ;
-    rdfs:subClassOf :StopWithStopAccessInformation .
+:RecordWithPickupInformation a owl:Class .
 
-:StopDirectlyAccessibleFromStreet a owl:Class ;
-    rdfs:subClassOf :StopWithStopAccessInformation .
+:ServiceAvailableFriday a owl:Class ;
+    owl:disjointWith :ServiceNotAvailableFriday .
+
+:ServiceAvailableMonday a owl:Class ;
+    owl:disjointWith :ServiceNotAvailableMonday .
+
+:ServiceAvailableSaturday a owl:Class ;
+    owl:disjointWith :ServiceNotAvailableSaturday .
+
+:ServiceAvailableSunday a owl:Class ;
+    owl:disjointWith :ServiceNotAvailableSunday .
+
+:ServiceAvailableThursday a owl:Class ;
+    owl:disjointWith :ServiceNotAvailableThursday .
+
+:ServiceAvailableTuesday a owl:Class ;
+    owl:disjointWith :ServiceNotAvailableTuesday .
+
+:ServiceAvailableWednesday a owl:Class ;
+    owl:disjointWith :ServiceNotAvailableWednesday .
+
+:ServicedAdded a owl:Class ;
+    owl:disjointWith :ServicedRemoved .
+
+:StopAccessibleViaStationOnly a owl:Class .
+
+:StopDirectlyAccessibleFromStreet a owl:Class .
+
+:StopOrPlatform a owl:Class .
+
+:StopWithStopAccessInformation a owl:Class .
+
+:TripInDirectionA a owl:Class ;
+    owl:disjointWith :TripInDirectionB .
 
 :agency_email a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -82,11 +119,84 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :Agency ;
     rdfs:range xsd:string .
 
+:arrival_time a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:string .
+
+:bikes_allowed a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:integer .
+
+:block_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:string .
+
+:cars_allowed a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:integer .
+
 :cemv_support a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "CEMV Support"@en ;
     rdfs:comment "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en ;
-    rdfs:domain :Agency ;
+    rdfs:domain :Agency,
+        :Route ;
+    rdfs:range xsd:integer .
+
+:continuous_drop_off a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route,
+        :StopTime ;
+    rdfs:range xsd:integer .
+
+:continuous_pickup a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route,
+        :StopTime ;
+    rdfs:range xsd:integer .
+
+:departure_time a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:string .
+
+:direction_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:integer .
+
+:drop_off_booking_rule_id a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range :BookingRule .
+
+:drop_off_type a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:integer .
+
+:end_date a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:string .
+
+:end_pickup_drop_off_window a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:string .
+
+:exception_type a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarDateService ;
+    rdfs:range xsd:integer .
+
+:friday a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
     rdfs:range xsd:integer .
 
 :hasLevel a owl:FunctionalProperty,
@@ -94,14 +204,134 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :Stop ;
     rdfs:range :Level .
 
+:hasLocation a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range :Location .
+
+:hasLocationGroup a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range :LocationGroup .
+
+:hasRoute a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range :Route .
+
+:hasService a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range :Service .
+
+:hasShape a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range :Shape .
+
+:hasStop a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range :Stop .
+
 :location_type a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Stop ;
     rdfs:range xsd:integer .
 
+:monday a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:integer .
+
+:network_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
+
+:pickup_booking_rule_id a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range :BookingRule .
+
+:pickup_type a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:integer .
+
 :platform_code a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:route_color a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
+
+:route_desc a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
+
+:route_long_name a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
+
+:route_short_name a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
+
+:route_sort_order a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:nonNegativeInteger .
+
+:route_text_color a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
+
+:route_type a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:integer .
+
+:route_url a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
+
+:safe_duration_factor a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:decimal .
+
+:safe_duration_offset a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:decimal .
+
+:saturday a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:integer .
+
+:shape_dist_traveled a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:decimal .
+
+:start_date a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:string .
+
+:start_pickup_drop_off_window a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
     rdfs:range xsd:string .
 
 :stop_access a owl:DatatypeProperty,
@@ -117,6 +347,11 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :stop_desc a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Stop ;
+    rdfs:range xsd:string .
+
+:stop_headsign a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
     rdfs:range xsd:string .
 
 :stop_lat a owl:DatatypeProperty,
@@ -144,10 +379,50 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :Stop ;
     rdfs:range xsd:string .
 
+:sunday a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:integer .
+
+:thursday a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:integer .
+
+:timepoint a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:integer .
+
+:trip_headsign a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:string .
+
+:trip_short_name a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:string .
+
 :tts_stop_name a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Stop ;
     rdfs:range xsd:string .
+
+:tuesday a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:integer .
+
+:wednesday a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarService ;
+    rdfs:range xsd:integer .
+
+:wheelchair_accessible a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:integer .
 
 :wheelchair_boarding a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -170,57 +445,112 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:versionIRI <https://transit.ac.uk/ontologies/gtfs/0.1.0> ;
     owl:versionInfo "0.1.0" .
 
-:BoardingArea a owl:Class ;
-    rdfs:subClassOf :ChildStop .
+:AerialLiftRoute a owl:Class .
 
-:CalendarDateService a owl:Class ;
-    rdfs:subClassOf :Service .
+:AgencyCoordinationRequiredForContinuousStoppingPickup a owl:Class .
 
-:ChildStopInheritingAccessibilityFromParent a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:BoardingArea a owl:Class .
 
-:ChildStopWithAccessiblePathFromOutsideStation a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:BusRoute a owl:Class .
 
-:ChildStopWithNoAccessiblePathFromOutsideStation a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:CableTramRoute a owl:Class .
 
-:EntranceInheritingAccessibilityFromStation a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:ChildStop a owl:Class .
 
-:EntranceOrExit a owl:Class ;
-    rdfs:subClassOf :ChildStop .
+:ChildStopInheritingAccessibilityFromParent a owl:Class .
 
-:EntranceWithNoAccessiblePathToPlatforms a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:ChildStopWithAccessiblePathFromOutsideStation a owl:Class .
 
-:EntranceWithWheelchairAccessibility a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:ChildStopWithNoAccessiblePathFromOutsideStation a owl:Class .
 
-:GenericNode a owl:Class ;
-    rdfs:subClassOf :ChildStop .
+:ContinuousStoppingPickup a owl:Class .
 
-:OrphanStop a owl:Class ;
-    rdfs:subClassOf :Stop ;
-    owl:disjointWith :ChildStop .
+:DriverCoordinationRequiredForContinuousStoppingPickup a owl:Class .
 
-:ParentlessStopWithNoAccessibilityInformation a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:EntranceInheritingAccessibilityFromStation a owl:Class .
 
-:ParentlessStopWithNoWheelchairAccessibility a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:EntranceOrExit a owl:Class .
 
-:ParentlessStopWithPartialWheelchairAccessibility a owl:Class ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+:EntranceWithNoAccessiblePathToPlatforms a owl:Class .
 
-:Platform a owl:Class ;
-    rdfs:subClassOf :StopOrPlatform .
+:EntranceWithWheelchairAccessibility a owl:Class .
 
-:Station a owl:Class ;
-    rdfs:subClassOf :OrphanStop .
+:FerryRoute a owl:Class .
 
-:StopLocation a owl:Class ;
-    rdfs:subClassOf :StopOrPlatform .
+:FunicularRoute a owl:Class .
+
+:GenericNode a owl:Class .
+
+:MonorailRoute a owl:Class .
+
+:NoContinuousStoppingPickup a owl:Class .
+
+:ParentlessStopWithNoAccessibilityInformation a owl:Class .
+
+:ParentlessStopWithNoWheelchairAccessibility a owl:Class .
+
+:ParentlessStopWithPartialWheelchairAccessibility a owl:Class .
+
+:Platform a owl:Class .
+
+:RailRoute a owl:Class .
+
+:RouteWithCEMVSupport a owl:Class .
+
+:RouteWithNoCEMVInformation a owl:Class .
+
+:RouteWithNoCEMVSupport a owl:Class .
+
+:ServiceNotAvailableFriday a owl:Class .
+
+:ServiceNotAvailableMonday a owl:Class .
+
+:ServiceNotAvailableSaturday a owl:Class .
+
+:ServiceNotAvailableSunday a owl:Class .
+
+:ServiceNotAvailableThursday a owl:Class .
+
+:ServiceNotAvailableTuesday a owl:Class .
+
+:ServiceNotAvailableWednesday a owl:Class .
+
+:ServicedRemoved a owl:Class .
+
+:Station a owl:Class .
+
+:StopLocation a owl:Class .
+
+:SubwayRoute a owl:Class .
+
+:TramRoute a owl:Class .
+
+:TripInDirectionB a owl:Class .
+
+:TripWithAtLeastOneBicycleSpace a owl:Class .
+
+:TripWithAtLeastOneCarSpace a owl:Class .
+
+:TripWithAtLeastOneWheelchairSpace a owl:Class .
+
+:TripWithNoBicycleSpaces a owl:Class .
+
+:TripWithNoBikesAllowedInformation a owl:Class .
+
+:TripWithNoCarSpaces a owl:Class .
+
+:TripWithNoCarsAllowedInformation a owl:Class .
+
+:TripWithNoWheelchairAccessibility a owl:Class .
+
+:TripWithNoWheelchairAccessibilityInformation a owl:Class .
+
+:TrolleybusRoute a owl:Class .
+
+:date a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :CalendarDateService ;
+    rdfs:range xsd:string .
 
 :hasParentStation a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -228,35 +558,44 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:range :Stop ;
     owl:inverseOf :isParentStationOf .
 
+:hasTrip a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range :Trip .
+
 :isParentStationOf a owl:ObjectProperty ;
     rdfs:domain :Stop ;
     rdfs:range :Stop ;
     owl:inverseOf :hasParentStation .
+
+:operatedBy a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Route ;
+    rdfs:range :Agency ;
+    owl:inverseOf :operatesRoute .
+
+:operatesRoute a owl:ObjectProperty ;
+    owl:inverseOf :operatedBy .
+
+:route_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Route ;
+    rdfs:range xsd:string .
 
 :stop_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Stop ;
     rdfs:range xsd:string .
 
-:BookingRule a owl:Class .
+:stop_sequence a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :StopTime ;
+    rdfs:range xsd:nonNegativeInteger .
 
-:Location a owl:Class .
-
-:LocationGroup a owl:Class .
-
-:Route a owl:Class .
-
-:Shape a owl:Class .
-
-:StopOrPlatform a owl:Class ;
-    rdfs:subClassOf :Stop .
-
-:StopTime a owl:Class .
-
-:StopWithStopAccessInformation a owl:Class ;
-    rdfs:subClassOf :Stop .
-
-:Trip a owl:Class .
+:trip_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Trip ;
+    rdfs:range xsd:string .
 
 :agency_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -265,37 +604,79 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :Agency ;
     rdfs:range xsd:string .
 
+:service_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Service ;
+    rdfs:range xsd:string .
+
+:CalendarDateService a owl:Class ;
+    owl:hasKey ( :service_id :date ) .
+
 :Level a owl:Class .
 
-:ChildStop a owl:Class ;
-    rdfs:subClassOf :Stop .
+:Location a owl:Class .
+
+:LocationGroup a owl:Class .
+
+:Shape a owl:Class .
+
+:BookingRule a owl:Class .
 
 :Service a owl:Class .
 
-:RecordWithAccessibilityInformation a owl:Class .
+:CalendarService a owl:Class ;
+    owl:disjointWith :CalendarDateService ;
+    owl:hasKey ( :service_id ) .
 
 :Agency a owl:Class ;
     owl:hasKey ( :agency_id ),
         ( :agency_id ) .
 
+:Trip a owl:Class ;
+    owl:hasKey ( :trip_id ) .
+
+:Route a owl:Class ;
+    owl:hasKey ( :route_id ) .
+
+:StopTime a owl:Class ;
+    owl:hasKey ( :stop_sequence :hasTrip ) .
+
 :Stop a owl:Class ;
     owl:hasKey ( :stop_id ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :RouteWithNoCEMVInformation :RouteWithCEMVSupport :RouteWithNoCEMVSupport ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ContinuousStoppingPickup :NoContinuousStoppingPickup :AgencyCoordinationRequiredForContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :EntranceInheritingAccessibilityFromStation :EntranceWithWheelchairAccessibility :EntranceWithNoAccessiblePathToPlatforms ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :StopLocation :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithPartialWheelchairAccessibility :ParentlessStopWithNoWheelchairAccessibility ) .
+    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :ChildStopInheritingAccessibilityFromParent :ChildStopWithNoAccessiblePathFromOutsideStation :ChildStopWithAccessiblePathFromOutsideStation ) .
 
 [] a owl:AllDisjointClasses ;
+    owl:members ( :TripWithNoWheelchairAccessibilityInformation :TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility ) .
+
+[] a owl:AllDisjointClasses ;
     owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :EntranceInheritingAccessibilityFromStation :EntranceWithWheelchairAccessibility :EntranceWithNoAccessiblePathToPlatforms ) .
+    owl:members ( :TripWithNoBikesAllowedInformation :TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithPartialWheelchairAccessibility :ParentlessStopWithNoWheelchairAccessibility ) .
 
