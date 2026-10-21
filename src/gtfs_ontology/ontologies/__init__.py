@@ -1,1324 +1,1324 @@
-import pandas as pd
-import yaml
-from rdflib.collection import Collection
-from pathlib import Path
-
-from owlready2 import *
-from rdflib import Namespace, Graph, OWL, DCTERMS, VANN, URIRef, Literal, XSD, BNode, \
-    RDF, RDFS
-
-from gtfs_ontology import gtfs_owl_iri, ONTOLOGY_FILE, ONTOLOGY_PREFIX
-
-# Set the ontology version
-ONTOLOGY_VERSION = "0.1.0"
-
-# Set the creation date
-creation_date = datetime.date(2026, 6 ,19)
-
-# Import the definitions and WIDOCO documentation
-FILE_DIR = Path(__file__).resolve()
-DEFINITIONS = FILE_DIR / ".." / "definitions.yaml"
-ABSTRACT = FILE_DIR / ".." / "abstract.md"
-INTRODUCTION = FILE_DIR / ".." / "intro.md"
-DESCRIPTION = FILE_DIR / ".." / "description.md"
-
-with open(DEFINITIONS.resolve(), "r") as f:
-    definitions = yaml.safe_load(f)
-
-# with open(INTRODUCTION.resolve(), "r", encoding="utf-8") as f:
-#     intro_text = f.read()
+# import pandas as pd
+# import yaml
+# from rdflib.collection import Collection
+# from pathlib import Path
 #
-# with open(ABSTRACT.resolve(), "r", encoding="utf-8") as f:
-#     abstract_text = f.read()
+# from owlready2 import *
+# from rdflib import Namespace, Graph, OWL, DCTERMS, VANN, URIRef, Literal, XSD, BNode, \
+#     RDF, RDFS
 #
-# with open(DESCRIPTION.resolve(), "r", encoding="utf-8") as f:
-#     description_text = f.read()
-
-# Create additional namespaces required for the ontology
-GTFS = Namespace(f"{gtfs_owl_iri}#")
-SCHEMA = Namespace("https://schema.org/")
-BIBO = Namespace("http://purl.org/ontology/bibo/")
-WIDOCO = Namespace("https://w3id.org/widoco/vocab#")
-
-gtfs = get_ontology(gtfs_owl_iri)
-gtfs_uri_ref = URIRef(gtfs_owl_iri)
-
-# region Ontology metadata
-with gtfs:
-
-    g = default_world.as_rdflib_graph()
-
-    gtfs.metadata.label = [locstr(ONTOLOGY_PREFIX, "en")]
-    
-    g.add((gtfs_uri_ref, OWL.versionIRI, URIRef(f"{gtfs_owl_iri}/{ONTOLOGY_VERSION}")))
-    g.add((gtfs_uri_ref, OWL.versionInfo, Literal(ONTOLOGY_VERSION)))
-    g.add((gtfs_uri_ref, DCTERMS.title, Literal("A GTFS Application Ontology")))
-    g.add((gtfs_uri_ref, DCTERMS.source, URIRef("https://gtfs.org/documentation/overview/")))
-    g.add((gtfs_uri_ref, DCTERMS.license, URIRef("https://creativecommons.org/licenses/by/4.0")))
-    g.add((gtfs_uri_ref, DCTERMS.created, Literal(creation_date, datatype=XSD.date)))
-    g.add((gtfs_uri_ref, VANN.preferredNamespaceUri, gtfs_uri_ref))
-    g.add((gtfs_uri_ref, VANN.preferredNamespacePrefix, Literal("gtfs")))
-    # g.add((bustimes_uri_ref, BIBO.doi, Literal("10.5281/zenodo.6940891"))) # TODO Change before release
-    # g.add((gtfs_uri_ref, WIDOCO.introduction, Literal(intro_text)))
-    # g.add((gtfs_uri_ref, DCTERMS.abstract, Literal(abstract_text)))
-    # g.add((gtfs_uri_ref, DCTERMS.description, Literal(description_text)))
-
-    # Add the annotation properties to comply with DL profile.
-    g.add((DCTERMS.title, RDF.type, OWL.AnnotationProperty))
-    g.add((DCTERMS.source, RDF.type, OWL.AnnotationProperty))
-    g.add((DCTERMS.license, RDF.type, OWL.AnnotationProperty))
-    g.add((DCTERMS.created, RDF.type, OWL.AnnotationProperty))
-    g.add((VANN.preferredNamespaceUri, RDF.type, OWL.AnnotationProperty))
-    g.add((VANN.preferredNamespacePrefix, RDF.type, OWL.AnnotationProperty))
-
-# region Define the classes
-with gtfs:
-
-    class Agency(Thing):
-        pass
-
-    class Stop(Thing):
-        pass
-
-    class Route(Thing):
-        pass
-
-    class Trip(Thing):
-        pass
-
-    class StopTime(Thing):
-        pass
-
-    class Service(Thing):
-        pass
-
-    class CalendarService(Service):
-        pass
-
-    class CalendarDateService(Service):
-        pass
-
-    class Level(Thing):
-        pass
-
-    class Shape(Thing):
-        pass
-
-    class LocationGroup(Thing):
-        pass
-
-    class Location(Thing):
-        pass
-
-    class BookingRule(Thing):
-        pass
-
-    class RecordWithCEMVInformation(Thing):
-        pass
-
-    AllDisjoint([Agency, Stop, Route, Trip, StopTime, Service, Level, Shape, LocationGroup, Location, BookingRule])
-
-    AllDisjoint(
-        [CalendarService, CalendarDateService])
-
-# region Agency
-with gtfs:
-
-    class agency_id(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_id"], "en")]
-        label = [locstr("agency ID", "en")]
-        domain = [Agency]
-        range = [str]
-
-    # Add the agency_id as the primary key
-    list_node = BNode()
-    Collection(g, list_node, [URIRef(agency_id.iri)])
-    g.add((URIRef(Agency.iri), OWL.hasKey, list_node))
-
-    class agency_name(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_name"], "en")]
-        label = [locstr("agency name", "en")]
-        domain = [Agency]
-        range = [str]
-
-    class agency_url(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_url"], "en")]
-        label = [locstr("agency URL", "en")]
-        domain = [Agency]
-        range = [str]
-
-    class agency_timezone(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_timezone"], "en")]
-        label = [locstr("agency timezone", "en")]
-        domain = [Agency]
-        range = [str]
-
-    class agency_lang(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_lang"], "en")]
-        label = [locstr("agency language", "en")]
-        domain = [Agency]
-        range = [str]
-
-    class agency_phone(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_phone"], "en")]
-        label = [locstr("agency phone number", "en")]
-        domain = [Agency]
-        range = [str]
-
-    class agency_fare_url(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_fare_url"], "en")]
-        label = [locstr("agency fare URL", "en")]
-        domain = [Agency]
-        range = [str]
-
-    class agency_email(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["agency_email"], "en")]
-        label = [locstr("agency email address", "en")]
-        domain = [Agency]
-        range = [str]
-
-    class cemv_support(DataProperty, FunctionalProperty):
-        comment = [locstr(definitions["cemv_support"], "en")]
-        label = [locstr("CEMV Support", "en")]
-        domain = [Agency]
-        range = [int]
-
-# region Stops
+# from gtfs_ontology import gtfs_owl_iri, ONTOLOGY_FILE, ONTOLOGY_PREFIX
 #
+# # Set the ontology version
+# ONTOLOGY_VERSION = "0.1.0"
+#
+# # Set the creation date
+# creation_date = datetime.date(2026, 6 ,19)
+#
+# # Import the definitions and WIDOCO documentation
+# FILE_DIR = Path(__file__).resolve()
+# DEFINITIONS = FILE_DIR / ".." / "definitions.yaml"
+# ABSTRACT = FILE_DIR / ".." / "abstract.md"
+# INTRODUCTION = FILE_DIR / ".." / "intro.md"
+# DESCRIPTION = FILE_DIR / ".." / "description.md"
+#
+# with open(DEFINITIONS.resolve(), "r") as f:
+#     definitions = yaml.safe_load(f)
+#
+# # with open(INTRODUCTION.resolve(), "r", encoding="utf-8") as f:
+# #     intro_text = f.read()
+# #
+# # with open(ABSTRACT.resolve(), "r", encoding="utf-8") as f:
+# #     abstract_text = f.read()
+# #
+# # with open(DESCRIPTION.resolve(), "r", encoding="utf-8") as f:
+# #     description_text = f.read()
+#
+# # Create additional namespaces required for the ontology
+# GTFS = Namespace(f"{gtfs_owl_iri}#")
+# SCHEMA = Namespace("https://schema.org/")
+# BIBO = Namespace("http://purl.org/ontology/bibo/")
+# WIDOCO = Namespace("https://w3id.org/widoco/vocab#")
+#
+# gtfs = get_ontology(gtfs_owl_iri)
+# gtfs_uri_ref = URIRef(gtfs_owl_iri)
+#
+# # region Ontology metadata
 # with gtfs:
 #
-#     class stop_id(DataProperty, FunctionalProperty):
-#         # comment = [locstr(definitions["stop_id"], "en")]
-#         domain = [Stop]
-#         range = [str]
-#
-#     # Add the stop_id as the primary key
-#     list_node = BNode()
-#     Collection(g, list_node, [URIRef(stop_id.iri)])
-#     g.add((URIRef(Stop.iri), OWL.hasKey, list_node))
-#
-#     class stop_code(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [text]
-#
-#     class stop_name(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [text]
-#
-#     class tts_stop_name(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [text]
-#
-#     class stop_desc(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [text]
-#
-#     class stop_lat(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [latitude]
-#
-#     class stop_lon(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [longitude]
-#
-#     class zone_id(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [id]
-#
-#     class stop_url(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [url]
-#
-#     class location_type(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [OneOf([0, 1, 2, 3, 4])]
-#
-#     class hasParentStation(ObjectProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [Stop]
-#
-#     class isParentStationOf(ObjectProperty):
-#         domain = [Stop]
-#         range = [Stop]
-#         inverse_property = hasParentStation
-#
-#     class stop_timezone(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [timezone]
-#
-#     class wheelchair_boarding(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [OneOf([0, 1, 2])]
-#
-#     class hasLevel(ObjectProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [Level]
-#
-#     class platform_code(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [text]
-#
-#     class stop_access(DataProperty, FunctionalProperty):
-#         domain = [Stop]
-#         range = [OneOf([0, 1])]
-#
-# # region Stop DL
-#
-#     # Requirements
-#     Stop.is_a.extend([
-#         stop_id.exactly(1),
-#         stop_code.max(1),
-#         stop_name.max(1),
-#         tts_stop_name.max(1),
-#         stop_desc.max(1),
-#         stop_lat.max(1),
-#         stop_lon.max(1),
-#         zone_id.max(1),
-#         stop_url.max(1),
-#         location_type.max(1),
-#         hasParentStation.max(1),
-#         stop_timezone.max(1),
-#         wheelchair_boarding.max(1),
-#         hasLevel.max(1),
-#         platform_code.max(1),
-#         stop_access.max(1)
-#     ])
-#
-#     class OrphanStop(Stop):
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 hasParentStation.exactly(0)
-#             ])
-#         ]
-#
-#     class ChildStop(Stop):
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 hasParentStation.exactly(1)
-#             ])
-#         ]
-#
-#     class ParentStop(Stop):
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 isParentStationOf.exactly(1)
-#             ])
-#         ]
-#
-#     AllDisjoint([OrphanStop, ChildStop])
-#
-#     # Stops or platforms
-#     class StopOrPlatform(Stop):
-#         is_a = [
-#             stop_name.exactly(1),
-#             stop_lat.exactly(1),
-#             stop_lon.exactly(1),
-#         ]
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 Or([
-#                     location_type.value(0),
-#                     location_type.exactly(0)
-#                 ])
-#             ])
-#         ]
-#
-#     class StopLocation(StopOrPlatform):
-#         equivalent_to = [
-#             And([
-#                 StopOrPlatform,
-#                 OrphanStop
-#             ])
-#         ]
-#
-#     class Platform(StopOrPlatform):
-#         equivalent_to = [
-#             And([
-#                 StopOrPlatform,
-#                 ChildStop
-#             ])
-#         ]
-#
-#     # Stations
-#     class Station(OrphanStop):
-#         is_a = [
-#             stop_name.exactly(1),
-#             stop_lat.exactly(1),
-#             stop_lon.exactly(1),
-#         ]
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 location_type.value(1)
-#             ])
-#         ]
-#
-#     # Entrances or exits
-#     class EntranceOrExit(ChildStop):
-#         is_a = [
-#             stop_name.exactly(1),
-#             stop_lat.exactly(1),
-#             stop_lon.exactly(1),
-#         ]
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 location_type.value(2),
-#             ])
-#         ]
-#
-#     # Generic nodes
-#     class GenericNode(ChildStop):
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 location_type.value(3),
-#             ])
-#         ]
-#
-#     # Boarding areas
-#     class BoardingArea(ChildStop):
-#         equivalent_to = [
-#             And([
-#                 Stop,
-#                 location_type.value(4),
-#             ])
-#         ]
-#
-#     AllDisjoint([StopLocation, Platform, Station, EntranceOrExit, GenericNode, BoardingArea])
-#
-#     # Wheelchair accessibility
-#     class RecordWithAccessibilityInformation(Thing):
-#         pass
-#
-#     class ParentlessStopWithNoAccessibilityInformation(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             And([
-#                 OrphanStop,
-#                 Or([
-#                     wheelchair_boarding.value(0),
-#                     wheelchair_boarding.exactly(0)
-#                 ])
-#             ])
-#         ]
-#
-#     class ParentlessStopWithPartialWheelchairAccessibility(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             And([
-#                 OrphanStop,
-#                 wheelchair_boarding.value(1)
-#             ])
-#         ]
-#
-#     class ParentlessStopWithNoWheelchairAccessibility(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             And([
-#                 OrphanStop,
-#                 wheelchair_boarding.value(2)
-#             ])
-#         ]
-#
-#
-#     class ChildStopInheritingAccessibilityFromParent(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             And([
-#                 ChildStop,
-#                 Or([
-#                     wheelchair_boarding.value(0),
-#                     wheelchair_boarding.exactly(0)
-#                 ])
-#             ])
-#         ]
-#
-#
-#     class ChildStopWithAccessiblePathFromOutsideStation(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             And([
-#                 ChildStop,
-#                 wheelchair_boarding.value(1)
-#             ])
-#         ]
-#
-#
-#     class ChildStopWithNoAccessiblePathFromOutsideStation(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             And([
-#                 ChildStop,
-#                 wheelchair_boarding.value(2)
-#             ])
-#         ]
-#
-#
-#     class EntranceInheritingAccessibilityFromStation(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             EntranceOrExit &
-#             (
-#                     wheelchair_boarding.value(0) |
-#                     wheelchair_boarding.exactly(0)
-#             )
-#         ]
-#
-#
-#     class EntranceWithWheelchairAccessibility(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             EntranceOrExit &
-#             wheelchair_boarding.value(1)
-#         ]
-#
-#
-#     class EntranceWithNoAccessiblePathToPlatforms(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             EntranceOrExit &
-#             wheelchair_boarding.value(2)
-#         ]
-#
-#     AllDisjoint([
-#         ParentlessStopWithNoAccessibilityInformation,
-#         ParentlessStopWithPartialWheelchairAccessibility,
-#         ParentlessStopWithNoWheelchairAccessibility,
-#     ])
-#
-#     AllDisjoint([
-#         ChildStopInheritingAccessibilityFromParent,
-#         ChildStopWithNoAccessiblePathFromOutsideStation,
-#         ChildStopWithAccessiblePathFromOutsideStation,
-#     ])
-#
-#     AllDisjoint([
-#         EntranceInheritingAccessibilityFromStation,
-#         EntranceWithWheelchairAccessibility,
-#         EntranceWithNoAccessiblePathToPlatforms,
-#     ])
-#
-#     # stop_access
-#     class StopWithStopAccessInformation(Stop):
-#         pass
-#
-#     class StopAccessibleViaStationOnly(StopWithStopAccessInformation):
-#         equivalent_to = [
-#             And([
-#                 ChildStop,
-#                 StopOrPlatform,
-#                 stop_access.value(0)
-#             ])
-#         ]
-#
-#     class StopDirectlyAccessibleFromStreet(StopWithStopAccessInformation):
-#         equivalent_to = [
-#             And([
-#                 ChildStop,
-#                 StopOrPlatform,
-#                 stop_access.value(1)
-#             ])
-#         ]
-#
-# # region Routes
-#
-# with gtfs:
-#
-#     class route_id(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [id]
-#
-#     # Add the route_id as the primary key
-#     list_node = BNode()
-#     Collection(g, list_node, [URIRef(route_id.iri)])
-#     g.add((URIRef(Route.iri), OWL.hasKey, list_node))
-#
-#     class operatedBy(ObjectProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [Agency]
-#
-#     class operatesRoute(ObjectProperty):
-#         inverse_property = operatedBy
-#
-#     class route_short_name(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [text]
-#
-#     class route_long_name(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [text]
-#
-#     class route_desc(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [text]
-#
-#     class route_type(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [OneOf([0, 1, 2, 3, 4, 5, 6, 7, 11, 12])]
-#
-#     class route_url(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [url]
-#
-#     class route_color(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [color]
-#
-#     class route_text_color(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [color]
-#
-#     class route_sort_order(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#     g.add((URIRef(route_sort_order.iri), RDFS.range, XSD.nonNegativeInteger))
-#
-#     class continuous_pickup(DataProperty, FunctionalProperty):
-#         domain = [Or([Route, StopTime])]
-#         range = [OneOf([0, 1, 2, 3])]
-#
-#     class continuous_drop_off(DataProperty, FunctionalProperty):
-#         domain = [Or([Route, StopTime])]
-#         range = [OneOf([0, 1, 2, 3])]
-#
-#     class network_id(DataProperty, FunctionalProperty):
-#         domain = [Route]
-#         range = [id]
-#
-# # region Routes DL
-#
-#     Route.is_a.extend([
-#         route_id.exactly(1),
-#         agency_id.max(1),
-#         route_short_name.max(1),
-#         route_long_name.max(1),
-#         route_desc.max(1),
-#         route_type.exactly(1),
-#         route_url.max(1),
-#         route_color.max(1),
-#         route_text_color.max(1),
-#         route_sort_order.max(1),
-#         continuous_pickup.max(1),
-#         continuous_drop_off.max(1),
-#         network_id.max(1),
-#         cemv_support.max(1)
-#     ])
-#
-#     class TramRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(0)
-#         ]
-#
-#     class SubwayRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(1)
-#         ]
-#
-#     class RailRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(2)
-#         ]
-#
-#     class BusRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(3)
-#         ]
-#
-#     class FerryRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(4)
-#         ]
-#
-#     class CableTramRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(5)
-#         ]
-#
-#     class AerialLiftRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(6)
-#         ]
-#
-#     class FunicularRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(7)
-#         ]
-#
-#     class TrolleybusRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(11)
-#         ]
-#
-#     class MonorailRoute(Route):
-#         equivalent_to = [
-#             Route &
-#             route_type.value(12)
-#         ]
-#
-#     AllDisjoint([
-#         TramRoute,
-#         SubwayRoute,
-#         RailRoute,
-#         BusRoute,
-#         FerryRoute,
-#         CableTramRoute,
-#         AerialLiftRoute,
-#         FunicularRoute,
-#         TrolleybusRoute,
-#         MonorailRoute,
-#     ])
-#
-#     # Pickup and dropoff
-#
-#     class RecordWithPickupInformation(Thing):
-#         pass
-#
-#     class ContinuousStoppingPickup(RecordWithPickupInformation):
-#         equivalent_to = [
-#             And([
-#                 Or([
-#                     Route,
-#                     StopTime
-#                 ]),
-#                 continuous_pickup.value(0)
-#             ])
-#         ]
-#
-#     class NoContinuousStoppingPickup(RecordWithPickupInformation):
-#         equivalent_to = [
-#             And([
-#                 Or([
-#                     Route,
-#                     StopTime
-#                 ]),
-#                 Or([
-#                     continuous_pickup.value(1),
-#                     continuous_pickup.exactly(0)
-#                 ])
-#             ])
-#         ]
-#
-#     class AgencyCoordinationRequiredForContinuousStoppingPickup(RecordWithPickupInformation):
-#         equivalent_to = [
-#             And([
-#                 Or([
-#                     Route,
-#                     StopTime
-#                 ]),
-#                 continuous_pickup.value(2)
-#             ])
-#         ]
-#
-#     class DriverCoordinationRequiredForContinuousStoppingPickup(RecordWithPickupInformation):
-#         equivalent_to = [
-#             And([
-#                 Or([
-#                     Route,
-#                     StopTime
-#                 ]),
-#                 continuous_pickup.value(3)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ContinuousStoppingPickup,
-#         NoContinuousStoppingPickup,
-#         AgencyCoordinationRequiredForContinuousStoppingPickup,
-#         DriverCoordinationRequiredForContinuousStoppingPickup,
-#     ])
-#
-#     # CEMV informations
-#     class RouteWithNoCEMVInformation(RecordWithCEMVInformation):
-#         equivalent_to = [
-#             Route &
-#             cemv_support.value(0)
-#         ]
-#
-#     class RouteWithCEMVSupport(RecordWithCEMVInformation):
-#         equivalent_to = [
-#             Route &
-#             cemv_support.value(1)
-#         ]
-#
-#     class RouteWithNoCEMVSupport(RecordWithCEMVInformation):
-#         equivalent_to = [
-#             Route &
-#             cemv_support.value(2)
-#         ]
-#
-#     AllDisjoint([
-#         RouteWithNoCEMVInformation,
-#         RouteWithCEMVSupport,
-#         RouteWithNoCEMVSupport,
-#     ])
-#
-# # region Trips
-#
-# with gtfs:
-#
-#     class hasRoute(ObjectProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [Route]
-#
-#     class hasService(ObjectProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [Service]
-#
-#     class trip_id(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [id]
-#
-#     # Add the trip_id as the primary key
-#     list_node = BNode()
-#     Collection(g, list_node, [URIRef(trip_id.iri)])
-#     g.add((URIRef(Trip.iri), OWL.hasKey, list_node))
-#
-#     class trip_headsign(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [text]
-#
-#     class trip_short_name(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [text]
-#
-#     class direction_id(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [OneOf([0, 1])]
-#
-#     class block_id(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [id]
-#
-#     class hasShape(ObjectProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [Shape]
-#
-#     class wheelchair_accessible(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [OneOf([0, 1, 2])]
-#
-#     class bikes_allowed(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [OneOf([0, 1, 2])]
-#
-#     class cars_allowed(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [OneOf([0, 1, 2])]
-#
-#     class safe_duration_factor(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [float]
-#
-#     class safe_duration_offset(DataProperty, FunctionalProperty):
-#         domain = [Trip]
-#         range = [float]
-#
-# # region Trips DL
-#
-#     Trip.is_a.extend([
-#         hasRoute.exactly(1),
-#         hasService.exactly(1),
-#         trip_id.exactly(1),
-#         trip_headsign.max(1),
-#         trip_short_name.max(1),
-#         direction_id.max(1),
-#         block_id.max(1),
-#         hasShape.max(1),
-#         wheelchair_accessible.max(1),
-#         bikes_allowed.max(1),
-#         cars_allowed.max(1)
-#     ])
-#
-#     class TripInDirectionA(Trip):
-#         equivalent_to = [
-#             Trip &
-#             direction_id.value(0)
-#         ]
-#
-#     class TripInDirectionB(Trip):
-#         equivalent_to = [
-#             Trip &
-#             direction_id.value(1)
-#         ]
-#
-#     AllDisjoint([
-#         TripInDirectionA,
-#         TripInDirectionB,
-#     ])
-#
-#     class TripWithNoWheelchairAccessibilityInformation(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             Trip &
-#             (
-#                 wheelchair_accessible.value(0) |
-#                 wheelchair_accessible.exactly(0)
-#             )
-#         ]
-#
-#     class TripWithAtLeastOneWheelchairSpace(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             Trip &
-#             wheelchair_accessible.value(1)
-#         ]
-#
-#     class TripWithNoWheelchairAccessibility(RecordWithAccessibilityInformation):
-#         equivalent_to = [
-#             Trip &
-#             wheelchair_accessible.value(2)
-#         ]
-#
-#     AllDisjoint([
-#         TripWithNoWheelchairAccessibilityInformation,
-#         TripWithAtLeastOneWheelchairSpace,
-#         TripWithNoWheelchairAccessibility
-#     ])
-#
-#     # bikes_allowed
-#
-#     class TripWithNoBikesAllowedInformation(Trip):
-#         equivalent_to = [
-#             Trip &
-#             (
-#                 bikes_allowed.value(0) |
-#                 bikes_allowed.exactly(0)
-#             )
-#         ]
-#
-#     class TripWithAtLeastOneBicycleSpace(Trip):
-#         equivalent_to = [
-#             Trip &
-#             bikes_allowed.value(1)
-#         ]
-#
-#     class TripWithNoBicycleSpaces(Trip):
-#         equivalent_to = [
-#             Trip &
-#             bikes_allowed.value(2)
-#         ]
-#
-#     AllDisjoint([
-#         TripWithNoBikesAllowedInformation,
-#         TripWithAtLeastOneBicycleSpace,
-#         TripWithNoBicycleSpaces
-#     ])
-#
-#     # cars_allowed
-#
-#     class TripWithNoCarsAllowedInformation(Trip):
-#         equivalent_to = [
-#             Trip &
-#             (
-#                 cars_allowed.value(0) |
-#                 cars_allowed.exactly(0)
-#             )
-#         ]
-#
-#     class TripWithAtLeastOneCarSpace(Trip):
-#         equivalent_to = [
-#             Trip &
-#             cars_allowed.value(1)
-#         ]
-#
-#     class TripWithNoCarSpaces(Trip):
-#         equivalent_to = [
-#             Trip &
-#             cars_allowed.value(2)
-#         ]
-#
-#     AllDisjoint([
-#         TripWithNoCarsAllowedInformation,
-#         TripWithAtLeastOneCarSpace,
-#         TripWithNoCarSpaces
-#     ])
-#
-# # region Stop Times
-#
-# with gtfs:
-#
-#     class hasTrip(ObjectProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [Trip]
-#
-#     class arrival_time(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [time]
-#
-#     class departure_time(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [time]
-#
-#     class hasStop(ObjectProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [Stop]
-#
-#     class hasLocationGroup(ObjectProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [LocationGroup]
-#
-#     class hasLocation(ObjectProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [Location]
-#
-#     class stop_sequence(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#     g.add((URIRef(stop_sequence.iri), RDFS.range, XSD.nonNegativeInteger))
-#
-#     # Add the trip_id and stop_sequence as the primary key
-#     list_node = BNode()
-#     Collection(g, list_node, [URIRef(stop_sequence.iri), URIRef(hasTrip.iri)])
-#     g.add((URIRef(StopTime.iri), OWL.hasKey, list_node))
-#
-#     class stop_headsign(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [text]
-#
-#     class start_pickup_drop_off_window(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [time]
-#
-#     class end_pickup_drop_off_window(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [time]
-#
-#     class pickup_type(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [OneOf([0, 1, 2, 3])]
-#
-#     class drop_off_type(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [OneOf([0, 1, 2, 3])]
-#
-#     class shape_dist_traveled(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [nonNegativeFloat]
-#
-#     class timepoint(DataProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [OneOf([0, 1])]
-#
-#     class pickup_booking_rule_id(ObjectProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [BookingRule]
-#
-#     class drop_off_booking_rule_id(ObjectProperty, FunctionalProperty):
-#         domain = [StopTime]
-#         range = [BookingRule]
-
-# region Stop Times DL
-
-    # StopTime.is_a.extend([
-    #     trip_id.exactly(1),
-    #     arrival_time.max(1),
-    #     departure_time.max(1),
-    #     stop_id.max(1),
-    #     hasLocationGroup.max(1),
-    #     hasLocation.max(1),
-    #     stop_sequence.exactly(1),
-    #     stop_headsign.max(1),
-    #     start_pickup_drop_off_window.max(1),
-    #     end_pickup_drop_off_window.max(1),
-    #     pickup_type.max(1),
-    #     drop_off_type.max(1),
-    #     continuous_pickup.max(1),
-    #     continuous_drop_off.max(1),
-    #     shape_dist_traveled.max(1),
-    #     timepoint.max(1),
-    #     pickup_booking_rule_id.max(1),
-    #     drop_off_booking_rule_id.max(1)
-    # ])
-    #
-    # class ApproximatedStopTime(StopTime):
-    #     equivalent_to = [
-    #         And([
-    #             StopTime,
-    #             timepoint.value(0)
-    #         ])
-    #     ]
-    #
-    # class ExactStopTime(StopTime):
-    #     equivalent_to = [
-    #         And([
-    #             StopTime,
-    #             timepoint.value(1)
-    #         ])
-    #     ]
-
-
-# # region Services
-#
-# with gtfs:
-#
-#     class service_id(DataProperty, FunctionalProperty):
-#         domain = [Service]
-#         range = [id]
-#
-#     # Add the trip_id and stop_sequence as the primary key
-#     list_node = BNode()
-#     Collection(g, list_node, [URIRef(service_id.iri)])
-#     g.add((URIRef(CalendarService.iri), OWL.hasKey, list_node))
-#
-#     class monday(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [OneOf([0, 1])]
-#
-#     class tuesday(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [OneOf([0, 1])]
-#
-#     class wednesday(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [OneOf([0, 1])]
-#
-#     class thursday(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [OneOf([0, 1])]
-#
-#     class friday(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [OneOf([0, 1])]
-#
-#     class saturday(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [OneOf([0, 1])]
-#
-#     class sunday(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [OneOf([0, 1])]
-#
-#     class start_date(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [dateType]
-#
-#     class end_date(DataProperty, FunctionalProperty):
-#         domain = [CalendarService]
-#         range = [dateType]
-#
-#     class date(DataProperty, FunctionalProperty):
-#         domain = [CalendarDateService]
-#         range = [dateType]
-#
-#     # Add the trip_id and stop_sequence as the primary key
-#     list_node = BNode()
-#     Collection(g, list_node, [URIRef(service_id.iri), URIRef(date.iri)])
-#     g.add((URIRef(CalendarDateService.iri), OWL.hasKey, list_node))
-#
-#     class exception_type(DataProperty, FunctionalProperty):
-#         domain = [CalendarDateService]
-#         range = [OneOf([1, 2])]
-#
-# # region Service DL
-#
-#
-#     Service.is_a.extend([
-#         service_id.exactly(1),
-#     ])
-#
-#     CalendarService.is_a.extend([
-#         monday.exactly(1),
-#         tuesday.exactly(1),
-#         wednesday.exactly(1),
-#         thursday.exactly(1),
-#         friday.exactly(1),
-#         saturday.exactly(1),
-#         sunday.exactly(1),
-#         start_date.exactly(1),
-#         end_date.exactly(1),
-#     ])
-#
-#     class ServiceAvailableMonday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 monday.value(1)
-#             ])
-#         ]
-#
-#     class ServiceNotAvailableMonday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 monday.value(0)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServiceAvailableMonday,
-#         ServiceNotAvailableMonday,
-#     ])
-#
-#     class ServiceAvailableTuesday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 tuesday.value(1)
-#             ])
-#         ]
-#
-#     class ServiceNotAvailableTuesday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 tuesday.value(0)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServiceAvailableTuesday,
-#         ServiceNotAvailableTuesday,
-#     ])
-#
-#     class ServiceAvailableWednesday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 wednesday.value(1)
-#             ])
-#         ]
-#
-#     class ServiceNotAvailableWednesday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 wednesday.value(0)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServiceAvailableWednesday,
-#         ServiceNotAvailableWednesday,
-#     ])
-#
-#     class ServiceAvailableThursday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 thursday.value(1)
-#             ])
-#         ]
-#
-#     class ServiceNotAvailableThursday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 thursday.value(0)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServiceAvailableThursday,
-#         ServiceNotAvailableThursday,
-#     ])
-#
-#     class ServiceAvailableFriday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 friday.value(1)
-#             ])
-#         ]
-#
-#     class ServiceNotAvailableFriday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 friday.value(0)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServiceAvailableFriday,
-#         ServiceNotAvailableFriday,
-#     ])
-#
-#     class ServiceAvailableSaturday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 saturday.value(1)
-#             ])
-#         ]
-#
-#     class ServiceNotAvailableSaturday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 saturday.value(0)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServiceAvailableSaturday,
-#         ServiceNotAvailableSaturday,
-#     ])
-#
-#     class ServiceAvailableSunday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 sunday.value(1)
-#             ])
-#         ]
-#
-#     class ServiceNotAvailableSunday(CalendarService):
-#         equivalent_to = [
-#             And([
-#                 CalendarService,
-#                 sunday.value(0)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServiceAvailableSunday,
-#         ServiceNotAvailableSunday,
-#     ])
-#
-#     CalendarDateService.is_a.extend([
-#         date.exactly(1),
-#         exception_type.exactly(1),
-#     ])
-#
-#     class ServicedAdded(CalendarDateService):
-#         equivalent_to = [
-#             And([
-#                 CalendarDateService,
-#                 exception_type.value(1)
-#             ])
-#         ]
-#
-#     class ServicedRemoved(CalendarDateService):
-#         equivalent_to = [
-#             And([
-#                 CalendarDateService,
-#                 exception_type.value(2)
-#             ])
-#         ]
-#
-#     AllDisjoint([
-#         ServicedAdded,
-#         ServicedRemoved,
-#     ])
-
-for cls in gtfs.classes():
-    # Only remove Thing if there's either another parent class,
-    # or leave it as an implicit owl:Class without an explicit SubClassOf owl:Thing axiom
-    if Thing in cls.is_a:
-        cls.is_a.remove(Thing)
-
-def build_ontology():
-
-    with tempfile.NamedTemporaryFile(suffix=".rdf", delete=True) as tmp:
-        gtfs.save(file=tmp.name)
-
-        g = Graph()
-        g.parse(tmp.name, format="xml")
-
-        g.bind("", GTFS)
-        g.bind("widoco", WIDOCO)
-
-        g.serialize(ONTOLOGY_FILE.resolve(), format="ttl")
-
-    return gtfs
+#     g = default_world.as_rdflib_graph()
+#
+#     gtfs.metadata.label = [locstr(ONTOLOGY_PREFIX, "en")]
+#
+#     g.add((gtfs_uri_ref, OWL.versionIRI, URIRef(f"{gtfs_owl_iri}/{ONTOLOGY_VERSION}")))
+#     g.add((gtfs_uri_ref, OWL.versionInfo, Literal(ONTOLOGY_VERSION)))
+#     g.add((gtfs_uri_ref, DCTERMS.title, Literal("A GTFS Application Ontology")))
+#     g.add((gtfs_uri_ref, DCTERMS.source, URIRef("https://gtfs.org/documentation/overview/")))
+#     g.add((gtfs_uri_ref, DCTERMS.license, URIRef("https://creativecommons.org/licenses/by/4.0")))
+#     g.add((gtfs_uri_ref, DCTERMS.created, Literal(creation_date, datatype=XSD.date)))
+#     g.add((gtfs_uri_ref, VANN.preferredNamespaceUri, gtfs_uri_ref))
+#     g.add((gtfs_uri_ref, VANN.preferredNamespacePrefix, Literal("gtfs")))
+#     # g.add((bustimes_uri_ref, BIBO.doi, Literal("10.5281/zenodo.6940891"))) # TODO Change before release
+#     # g.add((gtfs_uri_ref, WIDOCO.introduction, Literal(intro_text)))
+#     # g.add((gtfs_uri_ref, DCTERMS.abstract, Literal(abstract_text)))
+#     # g.add((gtfs_uri_ref, DCTERMS.description, Literal(description_text)))
+#
+#     # Add the annotation properties to comply with DL profile.
+#     g.add((DCTERMS.title, RDF.type, OWL.AnnotationProperty))
+#     g.add((DCTERMS.source, RDF.type, OWL.AnnotationProperty))
+#     g.add((DCTERMS.license, RDF.type, OWL.AnnotationProperty))
+#     g.add((DCTERMS.created, RDF.type, OWL.AnnotationProperty))
+#     g.add((VANN.preferredNamespaceUri, RDF.type, OWL.AnnotationProperty))
+#     g.add((VANN.preferredNamespacePrefix, RDF.type, OWL.AnnotationProperty))
+#
+# # # region Define the classes
+# # with gtfs:
+# #
+# #     class Agency(Thing):
+# #         pass
+# #
+# #     class Stop(Thing):
+# #         pass
+# #
+# #     class Route(Thing):
+# #         pass
+# #
+# #     class Trip(Thing):
+# #         pass
+# #
+# #     class StopTime(Thing):
+# #         pass
+# #
+# #     class Service(Thing):
+# #         pass
+# #
+# #     class CalendarService(Service):
+# #         pass
+# #
+# #     class CalendarDateService(Service):
+# #         pass
+# #
+# #     class Level(Thing):
+# #         pass
+# #
+# #     class Shape(Thing):
+# #         pass
+# #
+# #     class LocationGroup(Thing):
+# #         pass
+# #
+# #     class Location(Thing):
+# #         pass
+# #
+# #     class BookingRule(Thing):
+# #         pass
+# #
+# #     class RecordWithCEMVInformation(Thing):
+# #         pass
+# #
+# #     AllDisjoint([Agency, Stop, Route, Trip, StopTime, Service, Level, Shape, LocationGroup, Location, BookingRule])
+# #
+# #     AllDisjoint(
+# #         [CalendarService, CalendarDateService])
+# #
+# # # region Agency
+# # with gtfs:
+# #
+# #     class agency_id(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_id"], "en")]
+# #         label = [locstr("agency ID", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     # Add the agency_id as the primary key
+# #     list_node = BNode()
+# #     Collection(g, list_node, [URIRef(agency_id.iri)])
+# #     g.add((URIRef(Agency.iri), OWL.hasKey, list_node))
+# #
+# #     class agency_name(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_name"], "en")]
+# #         label = [locstr("agency name", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     class agency_url(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_url"], "en")]
+# #         label = [locstr("agency URL", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     class agency_timezone(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_timezone"], "en")]
+# #         label = [locstr("agency timezone", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     class agency_lang(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_lang"], "en")]
+# #         label = [locstr("agency language", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     class agency_phone(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_phone"], "en")]
+# #         label = [locstr("agency phone number", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     class agency_fare_url(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_fare_url"], "en")]
+# #         label = [locstr("agency fare URL", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     class agency_email(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["agency_email"], "en")]
+# #         label = [locstr("agency email address", "en")]
+# #         domain = [Agency]
+# #         range = [str]
+# #
+# #     class cemv_support(DataProperty, FunctionalProperty):
+# #         comment = [locstr(definitions["cemv_support"], "en")]
+# #         label = [locstr("CEMV Support", "en")]
+# #         domain = [Agency]
+# #         range = [int]
+#
+# # region Stops
+# #
+# # with gtfs:
+# #
+# #     class stop_id(DataProperty, FunctionalProperty):
+# #         # comment = [locstr(definitions["stop_id"], "en")]
+# #         domain = [Stop]
+# #         range = [str]
+# #
+# #     # Add the stop_id as the primary key
+# #     list_node = BNode()
+# #     Collection(g, list_node, [URIRef(stop_id.iri)])
+# #     g.add((URIRef(Stop.iri), OWL.hasKey, list_node))
+# #
+# #     class stop_code(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [text]
+# #
+# #     class stop_name(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [text]
+# #
+# #     class tts_stop_name(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [text]
+# #
+# #     class stop_desc(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [text]
+# #
+# #     class stop_lat(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [latitude]
+# #
+# #     class stop_lon(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [longitude]
+# #
+# #     class zone_id(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [id]
+# #
+# #     class stop_url(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [url]
+# #
+# #     class location_type(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [OneOf([0, 1, 2, 3, 4])]
+# #
+# #     class hasParentStation(ObjectProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [Stop]
+# #
+# #     class isParentStationOf(ObjectProperty):
+# #         domain = [Stop]
+# #         range = [Stop]
+# #         inverse_property = hasParentStation
+# #
+# #     class stop_timezone(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [timezone]
+# #
+# #     class wheelchair_boarding(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [OneOf([0, 1, 2])]
+# #
+# #     class hasLevel(ObjectProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [Level]
+# #
+# #     class platform_code(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [text]
+# #
+# #     class stop_access(DataProperty, FunctionalProperty):
+# #         domain = [Stop]
+# #         range = [OneOf([0, 1])]
+# #
+# # # region Stop DL
+# #
+# #     # Requirements
+# #     Stop.is_a.extend([
+# #         stop_id.exactly(1),
+# #         stop_code.max(1),
+# #         stop_name.max(1),
+# #         tts_stop_name.max(1),
+# #         stop_desc.max(1),
+# #         stop_lat.max(1),
+# #         stop_lon.max(1),
+# #         zone_id.max(1),
+# #         stop_url.max(1),
+# #         location_type.max(1),
+# #         hasParentStation.max(1),
+# #         stop_timezone.max(1),
+# #         wheelchair_boarding.max(1),
+# #         hasLevel.max(1),
+# #         platform_code.max(1),
+# #         stop_access.max(1)
+# #     ])
+# #
+# #     class OrphanStop(Stop):
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 hasParentStation.exactly(0)
+# #             ])
+# #         ]
+# #
+# #     class ChildStop(Stop):
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 hasParentStation.exactly(1)
+# #             ])
+# #         ]
+# #
+# #     class ParentStop(Stop):
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 isParentStationOf.exactly(1)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([OrphanStop, ChildStop])
+# #
+# #     # Stops or platforms
+# #     class StopOrPlatform(Stop):
+# #         is_a = [
+# #             stop_name.exactly(1),
+# #             stop_lat.exactly(1),
+# #             stop_lon.exactly(1),
+# #         ]
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 Or([
+# #                     location_type.value(0),
+# #                     location_type.exactly(0)
+# #                 ])
+# #             ])
+# #         ]
+# #
+# #     class StopLocation(StopOrPlatform):
+# #         equivalent_to = [
+# #             And([
+# #                 StopOrPlatform,
+# #                 OrphanStop
+# #             ])
+# #         ]
+# #
+# #     class Platform(StopOrPlatform):
+# #         equivalent_to = [
+# #             And([
+# #                 StopOrPlatform,
+# #                 ChildStop
+# #             ])
+# #         ]
+# #
+# #     # Stations
+# #     class Station(OrphanStop):
+# #         is_a = [
+# #             stop_name.exactly(1),
+# #             stop_lat.exactly(1),
+# #             stop_lon.exactly(1),
+# #         ]
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 location_type.value(1)
+# #             ])
+# #         ]
+# #
+# #     # Entrances or exits
+# #     class EntranceOrExit(ChildStop):
+# #         is_a = [
+# #             stop_name.exactly(1),
+# #             stop_lat.exactly(1),
+# #             stop_lon.exactly(1),
+# #         ]
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 location_type.value(2),
+# #             ])
+# #         ]
+# #
+# #     # Generic nodes
+# #     class GenericNode(ChildStop):
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 location_type.value(3),
+# #             ])
+# #         ]
+# #
+# #     # Boarding areas
+# #     class BoardingArea(ChildStop):
+# #         equivalent_to = [
+# #             And([
+# #                 Stop,
+# #                 location_type.value(4),
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([StopLocation, Platform, Station, EntranceOrExit, GenericNode, BoardingArea])
+# #
+# #     # Wheelchair accessibility
+# #     class RecordWithAccessibilityInformation(Thing):
+# #         pass
+# #
+# #     class ParentlessStopWithNoAccessibilityInformation(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 OrphanStop,
+# #                 Or([
+# #                     wheelchair_boarding.value(0),
+# #                     wheelchair_boarding.exactly(0)
+# #                 ])
+# #             ])
+# #         ]
+# #
+# #     class ParentlessStopWithPartialWheelchairAccessibility(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 OrphanStop,
+# #                 wheelchair_boarding.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ParentlessStopWithNoWheelchairAccessibility(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 OrphanStop,
+# #                 wheelchair_boarding.value(2)
+# #             ])
+# #         ]
+# #
+# #
+# #     class ChildStopInheritingAccessibilityFromParent(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 ChildStop,
+# #                 Or([
+# #                     wheelchair_boarding.value(0),
+# #                     wheelchair_boarding.exactly(0)
+# #                 ])
+# #             ])
+# #         ]
+# #
+# #
+# #     class ChildStopWithAccessiblePathFromOutsideStation(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 ChildStop,
+# #                 wheelchair_boarding.value(1)
+# #             ])
+# #         ]
+# #
+# #
+# #     class ChildStopWithNoAccessiblePathFromOutsideStation(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 ChildStop,
+# #                 wheelchair_boarding.value(2)
+# #             ])
+# #         ]
+# #
+# #
+# #     class EntranceInheritingAccessibilityFromStation(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             EntranceOrExit &
+# #             (
+# #                     wheelchair_boarding.value(0) |
+# #                     wheelchair_boarding.exactly(0)
+# #             )
+# #         ]
+# #
+# #
+# #     class EntranceWithWheelchairAccessibility(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             EntranceOrExit &
+# #             wheelchair_boarding.value(1)
+# #         ]
+# #
+# #
+# #     class EntranceWithNoAccessiblePathToPlatforms(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             EntranceOrExit &
+# #             wheelchair_boarding.value(2)
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ParentlessStopWithNoAccessibilityInformation,
+# #         ParentlessStopWithPartialWheelchairAccessibility,
+# #         ParentlessStopWithNoWheelchairAccessibility,
+# #     ])
+# #
+# #     AllDisjoint([
+# #         ChildStopInheritingAccessibilityFromParent,
+# #         ChildStopWithNoAccessiblePathFromOutsideStation,
+# #         ChildStopWithAccessiblePathFromOutsideStation,
+# #     ])
+# #
+# #     AllDisjoint([
+# #         EntranceInheritingAccessibilityFromStation,
+# #         EntranceWithWheelchairAccessibility,
+# #         EntranceWithNoAccessiblePathToPlatforms,
+# #     ])
+# #
+# #     # stop_access
+# #     class StopWithStopAccessInformation(Stop):
+# #         pass
+# #
+# #     class StopAccessibleViaStationOnly(StopWithStopAccessInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 ChildStop,
+# #                 StopOrPlatform,
+# #                 stop_access.value(0)
+# #             ])
+# #         ]
+# #
+# #     class StopDirectlyAccessibleFromStreet(StopWithStopAccessInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 ChildStop,
+# #                 StopOrPlatform,
+# #                 stop_access.value(1)
+# #             ])
+# #         ]
+# #
+# # # region Routes
+# #
+# # with gtfs:
+# #
+# #     class route_id(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [id]
+# #
+# #     # Add the route_id as the primary key
+# #     list_node = BNode()
+# #     Collection(g, list_node, [URIRef(route_id.iri)])
+# #     g.add((URIRef(Route.iri), OWL.hasKey, list_node))
+# #
+# #     class operatedBy(ObjectProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [Agency]
+# #
+# #     class operatesRoute(ObjectProperty):
+# #         inverse_property = operatedBy
+# #
+# #     class route_short_name(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [text]
+# #
+# #     class route_long_name(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [text]
+# #
+# #     class route_desc(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [text]
+# #
+# #     class route_type(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [OneOf([0, 1, 2, 3, 4, 5, 6, 7, 11, 12])]
+# #
+# #     class route_url(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [url]
+# #
+# #     class route_color(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [color]
+# #
+# #     class route_text_color(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [color]
+# #
+# #     class route_sort_order(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #     g.add((URIRef(route_sort_order.iri), RDFS.range, XSD.nonNegativeInteger))
+# #
+# #     class continuous_pickup(DataProperty, FunctionalProperty):
+# #         domain = [Or([Route, StopTime])]
+# #         range = [OneOf([0, 1, 2, 3])]
+# #
+# #     class continuous_drop_off(DataProperty, FunctionalProperty):
+# #         domain = [Or([Route, StopTime])]
+# #         range = [OneOf([0, 1, 2, 3])]
+# #
+# #     class network_id(DataProperty, FunctionalProperty):
+# #         domain = [Route]
+# #         range = [id]
+# #
+# # # region Routes DL
+# #
+# #     Route.is_a.extend([
+# #         route_id.exactly(1),
+# #         agency_id.max(1),
+# #         route_short_name.max(1),
+# #         route_long_name.max(1),
+# #         route_desc.max(1),
+# #         route_type.exactly(1),
+# #         route_url.max(1),
+# #         route_color.max(1),
+# #         route_text_color.max(1),
+# #         route_sort_order.max(1),
+# #         continuous_pickup.max(1),
+# #         continuous_drop_off.max(1),
+# #         network_id.max(1),
+# #         cemv_support.max(1)
+# #     ])
+# #
+# #     class TramRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(0)
+# #         ]
+# #
+# #     class SubwayRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(1)
+# #         ]
+# #
+# #     class RailRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(2)
+# #         ]
+# #
+# #     class BusRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(3)
+# #         ]
+# #
+# #     class FerryRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(4)
+# #         ]
+# #
+# #     class CableTramRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(5)
+# #         ]
+# #
+# #     class AerialLiftRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(6)
+# #         ]
+# #
+# #     class FunicularRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(7)
+# #         ]
+# #
+# #     class TrolleybusRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(11)
+# #         ]
+# #
+# #     class MonorailRoute(Route):
+# #         equivalent_to = [
+# #             Route &
+# #             route_type.value(12)
+# #         ]
+# #
+# #     AllDisjoint([
+# #         TramRoute,
+# #         SubwayRoute,
+# #         RailRoute,
+# #         BusRoute,
+# #         FerryRoute,
+# #         CableTramRoute,
+# #         AerialLiftRoute,
+# #         FunicularRoute,
+# #         TrolleybusRoute,
+# #         MonorailRoute,
+# #     ])
+# #
+# #     # Pickup and dropoff
+# #
+# #     class RecordWithPickupInformation(Thing):
+# #         pass
+# #
+# #     class ContinuousStoppingPickup(RecordWithPickupInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 Or([
+# #                     Route,
+# #                     StopTime
+# #                 ]),
+# #                 continuous_pickup.value(0)
+# #             ])
+# #         ]
+# #
+# #     class NoContinuousStoppingPickup(RecordWithPickupInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 Or([
+# #                     Route,
+# #                     StopTime
+# #                 ]),
+# #                 Or([
+# #                     continuous_pickup.value(1),
+# #                     continuous_pickup.exactly(0)
+# #                 ])
+# #             ])
+# #         ]
+# #
+# #     class AgencyCoordinationRequiredForContinuousStoppingPickup(RecordWithPickupInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 Or([
+# #                     Route,
+# #                     StopTime
+# #                 ]),
+# #                 continuous_pickup.value(2)
+# #             ])
+# #         ]
+# #
+# #     class DriverCoordinationRequiredForContinuousStoppingPickup(RecordWithPickupInformation):
+# #         equivalent_to = [
+# #             And([
+# #                 Or([
+# #                     Route,
+# #                     StopTime
+# #                 ]),
+# #                 continuous_pickup.value(3)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ContinuousStoppingPickup,
+# #         NoContinuousStoppingPickup,
+# #         AgencyCoordinationRequiredForContinuousStoppingPickup,
+# #         DriverCoordinationRequiredForContinuousStoppingPickup,
+# #     ])
+# #
+# #     # CEMV informations
+# #     class RouteWithNoCEMVInformation(RecordWithCEMVInformation):
+# #         equivalent_to = [
+# #             Route &
+# #             cemv_support.value(0)
+# #         ]
+# #
+# #     class RouteWithCEMVSupport(RecordWithCEMVInformation):
+# #         equivalent_to = [
+# #             Route &
+# #             cemv_support.value(1)
+# #         ]
+# #
+# #     class RouteWithNoCEMVSupport(RecordWithCEMVInformation):
+# #         equivalent_to = [
+# #             Route &
+# #             cemv_support.value(2)
+# #         ]
+# #
+# #     AllDisjoint([
+# #         RouteWithNoCEMVInformation,
+# #         RouteWithCEMVSupport,
+# #         RouteWithNoCEMVSupport,
+# #     ])
+# #
+# # # region Trips
+# #
+# # with gtfs:
+# #
+# #     class hasRoute(ObjectProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [Route]
+# #
+# #     class hasService(ObjectProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [Service]
+# #
+# #     class trip_id(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [id]
+# #
+# #     # Add the trip_id as the primary key
+# #     list_node = BNode()
+# #     Collection(g, list_node, [URIRef(trip_id.iri)])
+# #     g.add((URIRef(Trip.iri), OWL.hasKey, list_node))
+# #
+# #     class trip_headsign(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [text]
+# #
+# #     class trip_short_name(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [text]
+# #
+# #     class direction_id(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class block_id(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [id]
+# #
+# #     class hasShape(ObjectProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [Shape]
+# #
+# #     class wheelchair_accessible(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [OneOf([0, 1, 2])]
+# #
+# #     class bikes_allowed(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [OneOf([0, 1, 2])]
+# #
+# #     class cars_allowed(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [OneOf([0, 1, 2])]
+# #
+# #     class safe_duration_factor(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [float]
+# #
+# #     class safe_duration_offset(DataProperty, FunctionalProperty):
+# #         domain = [Trip]
+# #         range = [float]
+# #
+# # # region Trips DL
+# #
+# #     Trip.is_a.extend([
+# #         hasRoute.exactly(1),
+# #         hasService.exactly(1),
+# #         trip_id.exactly(1),
+# #         trip_headsign.max(1),
+# #         trip_short_name.max(1),
+# #         direction_id.max(1),
+# #         block_id.max(1),
+# #         hasShape.max(1),
+# #         wheelchair_accessible.max(1),
+# #         bikes_allowed.max(1),
+# #         cars_allowed.max(1)
+# #     ])
+# #
+# #     class TripInDirectionA(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             direction_id.value(0)
+# #         ]
+# #
+# #     class TripInDirectionB(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             direction_id.value(1)
+# #         ]
+# #
+# #     AllDisjoint([
+# #         TripInDirectionA,
+# #         TripInDirectionB,
+# #     ])
+# #
+# #     class TripWithNoWheelchairAccessibilityInformation(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             Trip &
+# #             (
+# #                 wheelchair_accessible.value(0) |
+# #                 wheelchair_accessible.exactly(0)
+# #             )
+# #         ]
+# #
+# #     class TripWithAtLeastOneWheelchairSpace(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             Trip &
+# #             wheelchair_accessible.value(1)
+# #         ]
+# #
+# #     class TripWithNoWheelchairAccessibility(RecordWithAccessibilityInformation):
+# #         equivalent_to = [
+# #             Trip &
+# #             wheelchair_accessible.value(2)
+# #         ]
+# #
+# #     AllDisjoint([
+# #         TripWithNoWheelchairAccessibilityInformation,
+# #         TripWithAtLeastOneWheelchairSpace,
+# #         TripWithNoWheelchairAccessibility
+# #     ])
+# #
+# #     # bikes_allowed
+# #
+# #     class TripWithNoBikesAllowedInformation(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             (
+# #                 bikes_allowed.value(0) |
+# #                 bikes_allowed.exactly(0)
+# #             )
+# #         ]
+# #
+# #     class TripWithAtLeastOneBicycleSpace(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             bikes_allowed.value(1)
+# #         ]
+# #
+# #     class TripWithNoBicycleSpaces(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             bikes_allowed.value(2)
+# #         ]
+# #
+# #     AllDisjoint([
+# #         TripWithNoBikesAllowedInformation,
+# #         TripWithAtLeastOneBicycleSpace,
+# #         TripWithNoBicycleSpaces
+# #     ])
+# #
+# #     # cars_allowed
+# #
+# #     class TripWithNoCarsAllowedInformation(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             (
+# #                 cars_allowed.value(0) |
+# #                 cars_allowed.exactly(0)
+# #             )
+# #         ]
+# #
+# #     class TripWithAtLeastOneCarSpace(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             cars_allowed.value(1)
+# #         ]
+# #
+# #     class TripWithNoCarSpaces(Trip):
+# #         equivalent_to = [
+# #             Trip &
+# #             cars_allowed.value(2)
+# #         ]
+# #
+# #     AllDisjoint([
+# #         TripWithNoCarsAllowedInformation,
+# #         TripWithAtLeastOneCarSpace,
+# #         TripWithNoCarSpaces
+# #     ])
+# #
+# # # region Stop Times
+# #
+# # with gtfs:
+# #
+# #     class hasTrip(ObjectProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [Trip]
+# #
+# #     class arrival_time(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [time]
+# #
+# #     class departure_time(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [time]
+# #
+# #     class hasStop(ObjectProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [Stop]
+# #
+# #     class hasLocationGroup(ObjectProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [LocationGroup]
+# #
+# #     class hasLocation(ObjectProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [Location]
+# #
+# #     class stop_sequence(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #     g.add((URIRef(stop_sequence.iri), RDFS.range, XSD.nonNegativeInteger))
+# #
+# #     # Add the trip_id and stop_sequence as the primary key
+# #     list_node = BNode()
+# #     Collection(g, list_node, [URIRef(stop_sequence.iri), URIRef(hasTrip.iri)])
+# #     g.add((URIRef(StopTime.iri), OWL.hasKey, list_node))
+# #
+# #     class stop_headsign(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [text]
+# #
+# #     class start_pickup_drop_off_window(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [time]
+# #
+# #     class end_pickup_drop_off_window(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [time]
+# #
+# #     class pickup_type(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [OneOf([0, 1, 2, 3])]
+# #
+# #     class drop_off_type(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [OneOf([0, 1, 2, 3])]
+# #
+# #     class shape_dist_traveled(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [nonNegativeFloat]
+# #
+# #     class timepoint(DataProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class pickup_booking_rule_id(ObjectProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [BookingRule]
+# #
+# #     class drop_off_booking_rule_id(ObjectProperty, FunctionalProperty):
+# #         domain = [StopTime]
+# #         range = [BookingRule]
+#
+# # region Stop Times DL
+#
+#     # StopTime.is_a.extend([
+#     #     trip_id.exactly(1),
+#     #     arrival_time.max(1),
+#     #     departure_time.max(1),
+#     #     stop_id.max(1),
+#     #     hasLocationGroup.max(1),
+#     #     hasLocation.max(1),
+#     #     stop_sequence.exactly(1),
+#     #     stop_headsign.max(1),
+#     #     start_pickup_drop_off_window.max(1),
+#     #     end_pickup_drop_off_window.max(1),
+#     #     pickup_type.max(1),
+#     #     drop_off_type.max(1),
+#     #     continuous_pickup.max(1),
+#     #     continuous_drop_off.max(1),
+#     #     shape_dist_traveled.max(1),
+#     #     timepoint.max(1),
+#     #     pickup_booking_rule_id.max(1),
+#     #     drop_off_booking_rule_id.max(1)
+#     # ])
+#     #
+#     # class ApproximatedStopTime(StopTime):
+#     #     equivalent_to = [
+#     #         And([
+#     #             StopTime,
+#     #             timepoint.value(0)
+#     #         ])
+#     #     ]
+#     #
+#     # class ExactStopTime(StopTime):
+#     #     equivalent_to = [
+#     #         And([
+#     #             StopTime,
+#     #             timepoint.value(1)
+#     #         ])
+#     #     ]
+#
+#
+# # # region Services
+# #
+# # with gtfs:
+# #
+# #     class service_id(DataProperty, FunctionalProperty):
+# #         domain = [Service]
+# #         range = [id]
+# #
+# #     # Add the trip_id and stop_sequence as the primary key
+# #     list_node = BNode()
+# #     Collection(g, list_node, [URIRef(service_id.iri)])
+# #     g.add((URIRef(CalendarService.iri), OWL.hasKey, list_node))
+# #
+# #     class monday(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class tuesday(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class wednesday(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class thursday(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class friday(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class saturday(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class sunday(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [OneOf([0, 1])]
+# #
+# #     class start_date(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [dateType]
+# #
+# #     class end_date(DataProperty, FunctionalProperty):
+# #         domain = [CalendarService]
+# #         range = [dateType]
+# #
+# #     class date(DataProperty, FunctionalProperty):
+# #         domain = [CalendarDateService]
+# #         range = [dateType]
+# #
+# #     # Add the trip_id and stop_sequence as the primary key
+# #     list_node = BNode()
+# #     Collection(g, list_node, [URIRef(service_id.iri), URIRef(date.iri)])
+# #     g.add((URIRef(CalendarDateService.iri), OWL.hasKey, list_node))
+# #
+# #     class exception_type(DataProperty, FunctionalProperty):
+# #         domain = [CalendarDateService]
+# #         range = [OneOf([1, 2])]
+# #
+# # # region Service DL
+# #
+# #
+# #     Service.is_a.extend([
+# #         service_id.exactly(1),
+# #     ])
+# #
+# #     CalendarService.is_a.extend([
+# #         monday.exactly(1),
+# #         tuesday.exactly(1),
+# #         wednesday.exactly(1),
+# #         thursday.exactly(1),
+# #         friday.exactly(1),
+# #         saturday.exactly(1),
+# #         sunday.exactly(1),
+# #         start_date.exactly(1),
+# #         end_date.exactly(1),
+# #     ])
+# #
+# #     class ServiceAvailableMonday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 monday.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServiceNotAvailableMonday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 monday.value(0)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServiceAvailableMonday,
+# #         ServiceNotAvailableMonday,
+# #     ])
+# #
+# #     class ServiceAvailableTuesday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 tuesday.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServiceNotAvailableTuesday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 tuesday.value(0)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServiceAvailableTuesday,
+# #         ServiceNotAvailableTuesday,
+# #     ])
+# #
+# #     class ServiceAvailableWednesday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 wednesday.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServiceNotAvailableWednesday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 wednesday.value(0)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServiceAvailableWednesday,
+# #         ServiceNotAvailableWednesday,
+# #     ])
+# #
+# #     class ServiceAvailableThursday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 thursday.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServiceNotAvailableThursday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 thursday.value(0)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServiceAvailableThursday,
+# #         ServiceNotAvailableThursday,
+# #     ])
+# #
+# #     class ServiceAvailableFriday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 friday.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServiceNotAvailableFriday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 friday.value(0)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServiceAvailableFriday,
+# #         ServiceNotAvailableFriday,
+# #     ])
+# #
+# #     class ServiceAvailableSaturday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 saturday.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServiceNotAvailableSaturday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 saturday.value(0)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServiceAvailableSaturday,
+# #         ServiceNotAvailableSaturday,
+# #     ])
+# #
+# #     class ServiceAvailableSunday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 sunday.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServiceNotAvailableSunday(CalendarService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarService,
+# #                 sunday.value(0)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServiceAvailableSunday,
+# #         ServiceNotAvailableSunday,
+# #     ])
+# #
+# #     CalendarDateService.is_a.extend([
+# #         date.exactly(1),
+# #         exception_type.exactly(1),
+# #     ])
+# #
+# #     class ServicedAdded(CalendarDateService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarDateService,
+# #                 exception_type.value(1)
+# #             ])
+# #         ]
+# #
+# #     class ServicedRemoved(CalendarDateService):
+# #         equivalent_to = [
+# #             And([
+# #                 CalendarDateService,
+# #                 exception_type.value(2)
+# #             ])
+# #         ]
+# #
+# #     AllDisjoint([
+# #         ServicedAdded,
+# #         ServicedRemoved,
+# #     ])
+# #
+# # for cls in gtfs.classes():
+# #     # Only remove Thing if there's either another parent class,
+# #     # or leave it as an implicit owl:Class without an explicit SubClassOf owl:Thing axiom
+# #     if Thing in cls.is_a:
+# #         cls.is_a.remove(Thing)
+#
+# def build_ontology():
+#
+#     with tempfile.NamedTemporaryFile(suffix=".rdf", delete=True) as tmp:
+#         gtfs.save(file=tmp.name)
+#
+#         g = Graph()
+#         g.parse(tmp.name, format="xml")
+#
+#         g.bind("", GTFS)
+#         g.bind("widoco", WIDOCO)
+#
+#         g.serialize(ONTOLOGY_FILE.resolve(), format="ttl")
+#
+#     return gtfs

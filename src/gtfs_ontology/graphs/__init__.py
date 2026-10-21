@@ -12,6 +12,10 @@ from gtfs_ontology import AGENCY_RML_FILE, DATA_DIR, AGENCY_FILE, GTFS, AGENCY_K
 
 
 def pull_tfwm_gtfs_data():
+    """
+    Pulls the Transport for West Midlands GTFS data from the API.
+    :return:
+    """
     load_dotenv()
     url = "http://api.tfwm.org.uk/gtfs/tfwm_gtfs.zip"
 

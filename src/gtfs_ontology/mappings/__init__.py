@@ -5,8 +5,8 @@ from rdflib import Namespace, URIRef, Graph, RDF, BNode, Literal
 
 from gtfs_ontology import gtfs_rml_iri, gtfs_owl_iri, gtfs_kg_iri, MAPPINGS_DIR, \
     AGENCY_RML_FILE, STOP_RML_FILE, ROUTE_RML_FILE, TRIP_RML_FILE, STOP_TIME_RML_FILE, \
-    GTFS, GTFS_RML
-from gtfs_ontology.ontologies import Agency, agency_id, agency_name, agency_url, \
+    GTFS, GTFS_RML, CALENDAR_DATE_SERVICE_RML_FILE, CALENDAR_SERVICE_RML_FILE
+from gtfs_ontology.ontologies.dl import Agency, agency_id, agency_name, agency_url, \
     agency_timezone, agency_lang, agency_phone, agency_fare_url, agency_email, \
     cemv_support, Stop, stop_id, stop_code, stop_name, tts_stop_name, stop_desc, \
     stop_lat, stop_lon, zone_id, stop_url, \
@@ -21,7 +21,9 @@ from gtfs_ontology.ontologies import Agency, agency_id, agency_name, agency_url,
     arrival_time, departure_time, stop_sequence, stop_headsign, \
     start_pickup_drop_off_window, end_pickup_drop_off_window, pickup_type, \
     drop_off_type, shape_dist_traveled, timepoint, pickup_booking_rule_id, \
-    drop_off_booking_rule_id, hasParentStation
+    drop_off_booking_rule_id, hasParentStation, CalendarService, service_id, monday, \
+    tuesday, wednesday, thursday, friday, saturday, sunday, start_date, end_date, date, \
+    exception_type
 
 gtfs_rml_uri_ref = URIRef(gtfs_rml_iri)
 
@@ -392,3 +394,81 @@ def build_stop_time_mapping():
         )
 
     g.serialize((STOP_TIME_RML_FILE).resolve(), format="ttl")
+
+
+def build_calendar_service_mapping():
+
+    g = create_graph()
+
+    triples_map = create_triples_map("CalendarServiceMapping", g)
+
+    add_logical_source(
+        g=g,
+        triples_map=triples_map,
+        csv_name="calendar.txt",
+    )
+
+    add_subject_map(
+        g=g,
+        triples_map=triples_map,
+        template=f"{gtfs_kg_iri}/CalendarService/{{service_id}}",
+        cost_model_classes=[CalendarService],
+    )
+
+    data_properties = [
+        ("service_id", service_id),
+        ("monday", monday),
+        ("tuesday", tuesday),
+        ("wednesday", wednesday),
+        ("thursday", thursday),
+        ("friday", friday),
+        ("saturday", saturday),
+        ("sunday", sunday),
+        ("start_date", start_date),
+        ("end_date", end_date),
+    ]
+
+    for column_name, data_property in data_properties:
+        add_predicate_object_map_data_property(
+            g=g,
+            triples_map=triples_map,
+            column_name=column_name,
+            data_property=data_property,
+        )
+
+    g.serialize((CALENDAR_SERVICE_RML_FILE).resolve(), format="ttl")
+
+def build_calendar_date_service_mapping():
+
+    g = create_graph()
+
+    triples_map = create_triples_map("CalendarDateServiceMapping", g)
+
+    add_logical_source(
+        g=g,
+        triples_map=triples_map,
+        csv_name="calendar_dates.txt",
+    )
+
+    add_subject_map(
+        g=g,
+        triples_map=triples_map,
+        template=f"{gtfs_kg_iri}/CalendarDateService/{{service_id}}",
+        cost_model_classes=[CalendarService],
+    )
+
+    data_properties = [
+        ("service_id", service_id),
+        ("date", date),
+        ("exception_type", exception_type),
+    ]
+
+    for column_name, data_property in data_properties:
+        add_predicate_object_map_data_property(
+            g=g,
+            triples_map=triples_map,
+            column_name=column_name,
+            data_property=data_property,
+        )
+
+    g.serialize((CALENDAR_DATE_SERVICE_RML_FILE).resolve(), format="ttl")

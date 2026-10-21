@@ -50,6 +50,12 @@ STOP_TIME_FILE = DATA_DIR / "stop_times.txt"
 STOP_TIME_RML_FILE = MAPPINGS_DIR / "stop_times.rml.ttl"
 STOP_TIME_KG_FILE = GRAPHS_DIR / "stop_times.nt"
 
+CALENDAR_SERVICE_FILE = DATA_DIR / "calendar.txt"
+CALENDAR_SERVICE_RML_FILE = MAPPINGS_DIR / "calendar.rml.ttl"
+
+CALENDAR_DATE_SERVICE_FILE = DATA_DIR / "calendar_dates.txt"
+CALENDAR_DATE_SERVICE_RML_FILE = MAPPINGS_DIR / "calendar_dates.rml.ttl"
+
 # Namespaces
 ONTOLOGY_PREFIX = "gtfs"
 GTFS = Namespace(f"{gtfs_owl_iri}#")

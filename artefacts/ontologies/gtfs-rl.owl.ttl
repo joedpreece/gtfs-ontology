@@ -547,6 +547,13 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :TrolleybusRoute a owl:Class .
 
+:agency_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "agency ID"@en ;
+    rdfs:comment "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en ;
+    rdfs:domain :Agency ;
+    rdfs:range xsd:string .
+
 :date a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :CalendarDateService ;
@@ -597,21 +604,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :Trip ;
     rdfs:range xsd:string .
 
-:agency_id a owl:DatatypeProperty,
-        owl:FunctionalProperty ;
-    rdfs:label "agency ID"@en ;
-    rdfs:comment "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en ;
-    rdfs:domain :Agency ;
-    rdfs:range xsd:string .
-
-:service_id a owl:DatatypeProperty,
-        owl:FunctionalProperty ;
-    rdfs:domain :Service ;
-    rdfs:range xsd:string .
-
-:CalendarDateService a owl:Class ;
-    owl:hasKey ( :service_id :date ) .
-
 :Level a owl:Class .
 
 :Location a owl:Class .
@@ -620,7 +612,15 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :Shape a owl:Class .
 
+:service_id a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Service ;
+    rdfs:range xsd:string .
+
 :BookingRule a owl:Class .
+
+:CalendarDateService a owl:Class ;
+    owl:hasKey ( :service_id :date ) .
 
 :Service a owl:Class .
 
@@ -629,8 +629,7 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:hasKey ( :service_id ) .
 
 :Agency a owl:Class ;
-    owl:hasKey ( :agency_id ),
-        ( :agency_id ) .
+    owl:hasKey ( :agency_id ) .
 
 :Trip a owl:Class ;
     owl:hasKey ( :trip_id ) .
@@ -645,10 +644,28 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:hasKey ( :stop_id ) .
 
 [] a owl:AllDisjointClasses ;
+    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ChildStopInheritingAccessibilityFromParent :ChildStopWithNoAccessiblePathFromOutsideStation :ChildStopWithAccessiblePathFromOutsideStation ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
+
+[] a owl:AllDisjointClasses ;
     owl:members ( :RouteWithNoCEMVInformation :RouteWithCEMVSupport :RouteWithNoCEMVSupport ) .
 
 [] a owl:AllDisjointClasses ;
+    owl:members ( :TripWithNoWheelchairAccessibilityInformation :TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility ) .
+
+[] a owl:AllDisjointClasses ;
     owl:members ( :ContinuousStoppingPickup :NoContinuousStoppingPickup :AgencyCoordinationRequiredForContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithPartialWheelchairAccessibility :ParentlessStopWithNoWheelchairAccessibility ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :StopLocation :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :EntranceInheritingAccessibilityFromStation :EntranceWithWheelchairAccessibility :EntranceWithNoAccessiblePathToPlatforms ) .
@@ -657,26 +674,5 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :StopLocation :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :ChildStopInheritingAccessibilityFromParent :ChildStopWithNoAccessiblePathFromOutsideStation :ChildStopWithAccessiblePathFromOutsideStation ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :TripWithNoWheelchairAccessibilityInformation :TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
-
-[] a owl:AllDisjointClasses ;
     owl:members ( :TripWithNoBikesAllowedInformation :TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithPartialWheelchairAccessibility :ParentlessStopWithNoWheelchairAccessibility ) .
 
