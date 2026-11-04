@@ -1,0 +1,5 @@
+@prefix gtfs: <https://transit.ac.uk/ontologies/gtfs#> .
+@prefix ex:   <http://example.org/> .
+
+ex:r1 a gtfs:Route ;
+    gtfs:route_type 3 .

@@ -23,7 +23,9 @@ from gtfs_ontology.ontologies.dl import Agency, agency_id, agency_name, agency_u
     drop_off_type, shape_dist_traveled, timepoint, pickup_booking_rule_id, \
     drop_off_booking_rule_id, hasParentStation, CalendarService, service_id, monday, \
     tuesday, wednesday, thursday, friday, saturday, sunday, start_date, end_date, date, \
-    exception_type
+    exception_type, agency_cemv_support
+
+import gtfs_ontology.ontologies.rl
 
 gtfs_rml_uri_ref = URIRef(gtfs_rml_iri)
 
@@ -148,7 +150,7 @@ def build_agency_mapping():
         ("agency_phone", agency_phone),
         ("agency_fare_url", agency_fare_url),
         ("agency_email", agency_email),
-        ("cemv_support", cemv_support),
+        ("cemv_support", agency_cemv_support),
     ]
 
     for column_name, data_property in data_properties:

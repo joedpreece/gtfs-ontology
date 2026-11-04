@@ -222,3 +222,4 @@ __marimo__/
 /artifacts/gtfs.rdf
 /data
 /artefacts/graphs
+/artefacts/ontologies/gtfs_madrid.ttl

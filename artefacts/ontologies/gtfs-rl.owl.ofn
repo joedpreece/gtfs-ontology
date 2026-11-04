@@ -1,0 +1,934 @@
+Prefix(:=<https://transit.ac.uk/ontologies/gtfs#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(vann:=<http://purl.org/vocab/vann/>)
+Prefix(dcterms:=<http://purl.org/dc/terms/>)
+
+
+Ontology(<https://transit.ac.uk/ontologies/gtfs>
+<https://transit.ac.uk/ontologies/gtfs/0.1.0>
+Annotation(dcterms:created "2026-06-19"^^xsd:date)
+Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0>)
+Annotation(dcterms:source <https://gtfs.org/documentation/overview/>)
+Annotation(dcterms:title "A GTFS Application Ontology")
+Annotation(vann:preferredNamespacePrefix "gtfs")
+Annotation(vann:preferredNamespaceUri <https://transit.ac.uk/ontologies/gtfs>)
+Annotation(rdfs:label "gtfs"@en)
+Annotation(owl:versionInfo "0.1.0")
+
+Declaration(Class(:AerialLiftRoute))
+Declaration(Class(:Agency))
+Declaration(Class(:AgencyCoordinationRequiredForContinuousStoppingPickup))
+Declaration(Class(:AgencyWithCEMVSupport))
+Declaration(Class(:AgencyWithNoCEMVInformation))
+Declaration(Class(:AgencyWithoutCEMVSupport))
+Declaration(Class(:BoardingArea))
+Declaration(Class(:BookingRule))
+Declaration(Class(:BusRoute))
+Declaration(Class(:CableTramRoute))
+Declaration(Class(:CalendarDateService))
+Declaration(Class(:CalendarService))
+Declaration(Class(:ChildStop))
+Declaration(Class(:ChildStopInheritingAccessibilityFromParent))
+Declaration(Class(:ChildStopWithAccessiblePathFromOutsideStation))
+Declaration(Class(:ChildStopWithNoAccessiblePathFromOutsideStation))
+Declaration(Class(:ContinuousStoppingPickup))
+Declaration(Class(:DriverCoordinationRequiredForContinuousStoppingPickup))
+Declaration(Class(:EntranceInheritingAccessibilityFromStation))
+Declaration(Class(:EntranceOrExit))
+Declaration(Class(:EntranceWithNoAccessiblePathToPlatforms))
+Declaration(Class(:EntranceWithWheelchairAccessibility))
+Declaration(Class(:FerryRoute))
+Declaration(Class(:FunicularRoute))
+Declaration(Class(:GenericNode))
+Declaration(Class(:Level))
+Declaration(Class(:Location))
+Declaration(Class(:LocationGroup))
+Declaration(Class(:MonorailRoute))
+Declaration(Class(:NoContinuousStoppingPickup))
+Declaration(Class(:OrphanStop))
+Declaration(Class(:ParentStop))
+Declaration(Class(:ParentlessStopWithNoAccessibilityInformation))
+Declaration(Class(:ParentlessStopWithNoWheelchairAccessibility))
+Declaration(Class(:ParentlessStopWithPartialWheelchairAccessibility))
+Declaration(Class(:Platform))
+Declaration(Class(:RailRoute))
+Declaration(Class(:RecordWithAccessibilityInformation))
+Declaration(Class(:RecordWithCEMVInformation))
+Declaration(Class(:RecordWithPickupInformation))
+Declaration(Class(:Route))
+Declaration(Class(:RouteWithCEMVSupport))
+Declaration(Class(:RouteWithNoCEMVInformation))
+Declaration(Class(:RouteWithNoCEMVSupport))
+Declaration(Class(:Service))
+Declaration(Class(:ServiceAvailableFriday))
+Declaration(Class(:ServiceAvailableMonday))
+Declaration(Class(:ServiceAvailableSaturday))
+Declaration(Class(:ServiceAvailableSunday))
+Declaration(Class(:ServiceAvailableThursday))
+Declaration(Class(:ServiceAvailableTuesday))
+Declaration(Class(:ServiceAvailableWednesday))
+Declaration(Class(:ServiceNotAvailableFriday))
+Declaration(Class(:ServiceNotAvailableMonday))
+Declaration(Class(:ServiceNotAvailableSaturday))
+Declaration(Class(:ServiceNotAvailableSunday))
+Declaration(Class(:ServiceNotAvailableThursday))
+Declaration(Class(:ServiceNotAvailableTuesday))
+Declaration(Class(:ServiceNotAvailableWednesday))
+Declaration(Class(:ServicedAdded))
+Declaration(Class(:ServicedRemoved))
+Declaration(Class(:Shape))
+Declaration(Class(:Station))
+Declaration(Class(:Stop))
+Declaration(Class(:StopAccessibleViaStationOnly))
+Declaration(Class(:StopDirectlyAccessibleFromStreet))
+Declaration(Class(:StopLocation))
+Declaration(Class(:StopOrPlatform))
+Declaration(Class(:StopTime))
+Declaration(Class(:StopWithStopAccessInformation))
+Declaration(Class(:SubwayRoute))
+Declaration(Class(:TramRoute))
+Declaration(Class(:Trip))
+Declaration(Class(:TripInDirectionA))
+Declaration(Class(:TripInDirectionB))
+Declaration(Class(:TripWithAtLeastOneBicycleSpace))
+Declaration(Class(:TripWithAtLeastOneCarSpace))
+Declaration(Class(:TripWithAtLeastOneWheelchairSpace))
+Declaration(Class(:TripWithNoBicycleSpaces))
+Declaration(Class(:TripWithNoBikesAllowedInformation))
+Declaration(Class(:TripWithNoCarSpaces))
+Declaration(Class(:TripWithNoCarsAllowedInformation))
+Declaration(Class(:TripWithNoWheelchairAccessibility))
+Declaration(Class(:TripWithNoWheelchairAccessibilityInformation))
+Declaration(Class(:TrolleybusRoute))
+Declaration(ObjectProperty(:drop_off_booking_rule_id))
+Declaration(ObjectProperty(:hasLevel))
+Declaration(ObjectProperty(:hasLocation))
+Declaration(ObjectProperty(:hasLocationGroup))
+Declaration(ObjectProperty(:hasParentStation))
+Declaration(ObjectProperty(:hasRoute))
+Declaration(ObjectProperty(:hasService))
+Declaration(ObjectProperty(:hasShape))
+Declaration(ObjectProperty(:hasStop))
+Declaration(ObjectProperty(:hasTrip))
+Declaration(ObjectProperty(:isParentStationOf))
+Declaration(ObjectProperty(:operatedBy))
+Declaration(ObjectProperty(:operatesRoute))
+Declaration(ObjectProperty(:pickup_booking_rule_id))
+Declaration(DataProperty(:agency_cemv_support))
+Declaration(DataProperty(:agency_email))
+Declaration(DataProperty(:agency_fare_url))
+Declaration(DataProperty(:agency_id))
+Declaration(DataProperty(:agency_lang))
+Declaration(DataProperty(:agency_name))
+Declaration(DataProperty(:agency_phone))
+Declaration(DataProperty(:agency_timezone))
+Declaration(DataProperty(:agency_url))
+Declaration(DataProperty(:arrival_time))
+Declaration(DataProperty(:bikes_allowed))
+Declaration(DataProperty(:block_id))
+Declaration(DataProperty(:cars_allowed))
+Declaration(DataProperty(:cemv_support))
+Declaration(DataProperty(:continuous_drop_off))
+Declaration(DataProperty(:continuous_pickup))
+Declaration(DataProperty(:date))
+Declaration(DataProperty(:departure_time))
+Declaration(DataProperty(:direction_id))
+Declaration(DataProperty(:drop_off_type))
+Declaration(DataProperty(:end_date))
+Declaration(DataProperty(:end_pickup_drop_off_window))
+Declaration(DataProperty(:exception_type))
+Declaration(DataProperty(:friday))
+Declaration(DataProperty(:location_type))
+Declaration(DataProperty(:monday))
+Declaration(DataProperty(:network_id))
+Declaration(DataProperty(:pickup_type))
+Declaration(DataProperty(:platform_code))
+Declaration(DataProperty(:route_color))
+Declaration(DataProperty(:route_desc))
+Declaration(DataProperty(:route_id))
+Declaration(DataProperty(:route_long_name))
+Declaration(DataProperty(:route_short_name))
+Declaration(DataProperty(:route_sort_order))
+Declaration(DataProperty(:route_text_color))
+Declaration(DataProperty(:route_type))
+Declaration(DataProperty(:route_url))
+Declaration(DataProperty(:safe_duration_factor))
+Declaration(DataProperty(:safe_duration_offset))
+Declaration(DataProperty(:saturday))
+Declaration(DataProperty(:service_id))
+Declaration(DataProperty(:shape_dist_traveled))
+Declaration(DataProperty(:start_date))
+Declaration(DataProperty(:start_pickup_drop_off_window))
+Declaration(DataProperty(:stop_access))
+Declaration(DataProperty(:stop_code))
+Declaration(DataProperty(:stop_desc))
+Declaration(DataProperty(:stop_headsign))
+Declaration(DataProperty(:stop_id))
+Declaration(DataProperty(:stop_lat))
+Declaration(DataProperty(:stop_lon))
+Declaration(DataProperty(:stop_name))
+Declaration(DataProperty(:stop_sequence))
+Declaration(DataProperty(:stop_timezone))
+Declaration(DataProperty(:stop_url))
+Declaration(DataProperty(:sunday))
+Declaration(DataProperty(:thursday))
+Declaration(DataProperty(:timepoint))
+Declaration(DataProperty(:trip_headsign))
+Declaration(DataProperty(:trip_id))
+Declaration(DataProperty(:trip_short_name))
+Declaration(DataProperty(:tts_stop_name))
+Declaration(DataProperty(:tuesday))
+Declaration(DataProperty(:wednesday))
+Declaration(DataProperty(:wheelchair_accessible))
+Declaration(DataProperty(:wheelchair_boarding))
+Declaration(DataProperty(:zone_id))
+Declaration(AnnotationProperty(dcterms:created))
+Declaration(AnnotationProperty(dcterms:license))
+Declaration(AnnotationProperty(dcterms:source))
+Declaration(AnnotationProperty(dcterms:title))
+Declaration(AnnotationProperty(vann:preferredNamespacePrefix))
+Declaration(AnnotationProperty(vann:preferredNamespaceUri))
+Declaration(Datatype(xsd:date))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: :drop_off_booking_rule_id (:drop_off_booking_rule_id)
+
+FunctionalObjectProperty(:drop_off_booking_rule_id)
+ObjectPropertyDomain(:drop_off_booking_rule_id :StopTime)
+ObjectPropertyRange(:drop_off_booking_rule_id :BookingRule)
+
+# Object Property: :hasLevel (:hasLevel)
+
+FunctionalObjectProperty(:hasLevel)
+ObjectPropertyDomain(:hasLevel :Stop)
+ObjectPropertyRange(:hasLevel :Level)
+
+# Object Property: :hasLocation (:hasLocation)
+
+FunctionalObjectProperty(:hasLocation)
+ObjectPropertyDomain(:hasLocation :StopTime)
+ObjectPropertyRange(:hasLocation :Location)
+
+# Object Property: :hasLocationGroup (:hasLocationGroup)
+
+FunctionalObjectProperty(:hasLocationGroup)
+ObjectPropertyDomain(:hasLocationGroup :StopTime)
+ObjectPropertyRange(:hasLocationGroup :LocationGroup)
+
+# Object Property: :hasParentStation (:hasParentStation)
+
+InverseObjectProperties(:hasParentStation :isParentStationOf)
+FunctionalObjectProperty(:hasParentStation)
+ObjectPropertyDomain(:hasParentStation :Stop)
+ObjectPropertyRange(:hasParentStation :Stop)
+
+# Object Property: :hasRoute (:hasRoute)
+
+FunctionalObjectProperty(:hasRoute)
+ObjectPropertyDomain(:hasRoute :Trip)
+ObjectPropertyRange(:hasRoute :Route)
+
+# Object Property: :hasService (:hasService)
+
+FunctionalObjectProperty(:hasService)
+ObjectPropertyDomain(:hasService :Trip)
+ObjectPropertyRange(:hasService :Service)
+
+# Object Property: :hasShape (:hasShape)
+
+FunctionalObjectProperty(:hasShape)
+ObjectPropertyDomain(:hasShape :Trip)
+ObjectPropertyRange(:hasShape :Shape)
+
+# Object Property: :hasStop (:hasStop)
+
+FunctionalObjectProperty(:hasStop)
+ObjectPropertyDomain(:hasStop :StopTime)
+ObjectPropertyRange(:hasStop :Stop)
+
+# Object Property: :hasTrip (:hasTrip)
+
+FunctionalObjectProperty(:hasTrip)
+ObjectPropertyDomain(:hasTrip :StopTime)
+ObjectPropertyRange(:hasTrip :Trip)
+
+# Object Property: :isParentStationOf (:isParentStationOf)
+
+ObjectPropertyDomain(:isParentStationOf :Stop)
+ObjectPropertyRange(:isParentStationOf :Stop)
+
+# Object Property: :operatedBy (:operatedBy)
+
+InverseObjectProperties(:operatedBy :operatesRoute)
+FunctionalObjectProperty(:operatedBy)
+ObjectPropertyDomain(:operatedBy :Route)
+ObjectPropertyRange(:operatedBy :Agency)
+
+# Object Property: :pickup_booking_rule_id (:pickup_booking_rule_id)
+
+FunctionalObjectProperty(:pickup_booking_rule_id)
+ObjectPropertyDomain(:pickup_booking_rule_id :StopTime)
+ObjectPropertyRange(:pickup_booking_rule_id :BookingRule)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: :agency_cemv_support (Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#)
+
+AnnotationAssertion(rdfs:label :agency_cemv_support "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en)
+SubDataPropertyOf(:agency_cemv_support :cemv_support)
+DataPropertyDomain(:agency_cemv_support :Agency)
+DataPropertyRange(:agency_cemv_support xsd:integer)
+
+# Data Property: :agency_email (agency email address)
+
+AnnotationAssertion(rdfs:comment :agency_email "Email address actively monitored by the agency’s customer service department. This email address should be a direct contact point where transit riders can reach a customer service representative at the agency."@en)
+AnnotationAssertion(rdfs:label :agency_email "agency email address"@en)
+FunctionalDataProperty(:agency_email)
+DataPropertyDomain(:agency_email :Agency)
+DataPropertyRange(:agency_email xsd:string)
+
+# Data Property: :agency_fare_url (agency fare URL)
+
+AnnotationAssertion(rdfs:comment :agency_fare_url "URL of a web page where a rider can purchase tickets or other fare instruments for that agency, or a web page containing information about that agency's fares."@en)
+AnnotationAssertion(rdfs:label :agency_fare_url "agency fare URL"@en)
+FunctionalDataProperty(:agency_fare_url)
+DataPropertyDomain(:agency_fare_url :Agency)
+DataPropertyRange(:agency_fare_url xsd:string)
+
+# Data Property: :agency_id (agency ID)
+
+AnnotationAssertion(rdfs:comment :agency_id "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en)
+AnnotationAssertion(rdfs:label :agency_id "agency ID"@en)
+FunctionalDataProperty(:agency_id)
+DataPropertyDomain(:agency_id :Agency)
+DataPropertyRange(:agency_id xsd:string)
+
+# Data Property: :agency_lang (agency language)
+
+AnnotationAssertion(rdfs:comment :agency_lang "Primary language used by this transit agency. Should be provided to help GTFS consumers choose capitalization rules and other language-specific settings for the dataset."@en)
+AnnotationAssertion(rdfs:label :agency_lang "agency language"@en)
+FunctionalDataProperty(:agency_lang)
+DataPropertyDomain(:agency_lang :Agency)
+DataPropertyRange(:agency_lang xsd:string)
+
+# Data Property: :agency_name (agency name)
+
+AnnotationAssertion(rdfs:comment :agency_name "Full name of the transit agency."@en)
+AnnotationAssertion(rdfs:label :agency_name "agency name"@en)
+FunctionalDataProperty(:agency_name)
+DataPropertyDomain(:agency_name :Agency)
+DataPropertyRange(:agency_name xsd:string)
+
+# Data Property: :agency_phone (agency phone number)
+
+AnnotationAssertion(rdfs:comment :agency_phone "A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency's service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet's \"503-238-RIDE\") is permitted, but the field must not contain any other descriptive text."@en)
+AnnotationAssertion(rdfs:label :agency_phone "agency phone number"@en)
+FunctionalDataProperty(:agency_phone)
+DataPropertyDomain(:agency_phone :Agency)
+DataPropertyRange(:agency_phone xsd:string)
+
+# Data Property: :agency_timezone (agency timezone)
+
+AnnotationAssertion(rdfs:comment :agency_timezone "Timezone where the transit agency is located. If multiple agencies are specified in the dataset, each must have the same agency_timezone."@en)
+AnnotationAssertion(rdfs:label :agency_timezone "agency timezone"@en)
+FunctionalDataProperty(:agency_timezone)
+DataPropertyDomain(:agency_timezone :Agency)
+DataPropertyRange(:agency_timezone xsd:string)
+
+# Data Property: :agency_url (agency URL)
+
+AnnotationAssertion(rdfs:comment :agency_url "URL of the transit agency."@en)
+AnnotationAssertion(rdfs:label :agency_url "agency URL"@en)
+FunctionalDataProperty(:agency_url)
+DataPropertyDomain(:agency_url :Agency)
+DataPropertyRange(:agency_url xsd:string)
+
+# Data Property: :arrival_time (:arrival_time)
+
+FunctionalDataProperty(:arrival_time)
+DataPropertyDomain(:arrival_time :StopTime)
+DataPropertyRange(:arrival_time xsd:string)
+
+# Data Property: :bikes_allowed (:bikes_allowed)
+
+FunctionalDataProperty(:bikes_allowed)
+DataPropertyDomain(:bikes_allowed :Trip)
+DataPropertyRange(:bikes_allowed xsd:integer)
+
+# Data Property: :block_id (:block_id)
+
+FunctionalDataProperty(:block_id)
+DataPropertyDomain(:block_id :Trip)
+DataPropertyRange(:block_id xsd:string)
+
+# Data Property: :cars_allowed (:cars_allowed)
+
+FunctionalDataProperty(:cars_allowed)
+DataPropertyDomain(:cars_allowed :Trip)
+DataPropertyRange(:cars_allowed xsd:integer)
+
+# Data Property: :cemv_support (CEMV Support)
+
+AnnotationAssertion(rdfs:comment :cemv_support "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en)
+AnnotationAssertion(rdfs:label :cemv_support "CEMV Support"@en)
+FunctionalDataProperty(:cemv_support)
+DataPropertyRange(:cemv_support xsd:integer)
+
+# Data Property: :continuous_drop_off (:continuous_drop_off)
+
+FunctionalDataProperty(:continuous_drop_off)
+DataPropertyRange(:continuous_drop_off xsd:integer)
+
+# Data Property: :continuous_pickup (:continuous_pickup)
+
+FunctionalDataProperty(:continuous_pickup)
+DataPropertyRange(:continuous_pickup xsd:integer)
+
+# Data Property: :date (:date)
+
+FunctionalDataProperty(:date)
+DataPropertyDomain(:date :CalendarDateService)
+DataPropertyRange(:date xsd:string)
+
+# Data Property: :departure_time (:departure_time)
+
+FunctionalDataProperty(:departure_time)
+DataPropertyDomain(:departure_time :StopTime)
+DataPropertyRange(:departure_time xsd:string)
+
+# Data Property: :direction_id (:direction_id)
+
+FunctionalDataProperty(:direction_id)
+DataPropertyDomain(:direction_id :Trip)
+DataPropertyRange(:direction_id xsd:integer)
+
+# Data Property: :drop_off_type (:drop_off_type)
+
+FunctionalDataProperty(:drop_off_type)
+DataPropertyDomain(:drop_off_type :StopTime)
+DataPropertyRange(:drop_off_type xsd:integer)
+
+# Data Property: :end_date (:end_date)
+
+FunctionalDataProperty(:end_date)
+DataPropertyDomain(:end_date :CalendarService)
+DataPropertyRange(:end_date xsd:string)
+
+# Data Property: :end_pickup_drop_off_window (:end_pickup_drop_off_window)
+
+FunctionalDataProperty(:end_pickup_drop_off_window)
+DataPropertyDomain(:end_pickup_drop_off_window :StopTime)
+DataPropertyRange(:end_pickup_drop_off_window xsd:string)
+
+# Data Property: :exception_type (:exception_type)
+
+FunctionalDataProperty(:exception_type)
+DataPropertyDomain(:exception_type :CalendarDateService)
+DataPropertyRange(:exception_type xsd:integer)
+
+# Data Property: :friday (:friday)
+
+FunctionalDataProperty(:friday)
+DataPropertyDomain(:friday :CalendarService)
+DataPropertyRange(:friday xsd:integer)
+
+# Data Property: :location_type (:location_type)
+
+FunctionalDataProperty(:location_type)
+DataPropertyDomain(:location_type :Stop)
+DataPropertyRange(:location_type xsd:integer)
+
+# Data Property: :monday (:monday)
+
+FunctionalDataProperty(:monday)
+DataPropertyDomain(:monday :CalendarService)
+DataPropertyRange(:monday xsd:integer)
+
+# Data Property: :network_id (:network_id)
+
+FunctionalDataProperty(:network_id)
+DataPropertyDomain(:network_id :Route)
+DataPropertyRange(:network_id xsd:string)
+
+# Data Property: :pickup_type (:pickup_type)
+
+FunctionalDataProperty(:pickup_type)
+DataPropertyDomain(:pickup_type :StopTime)
+DataPropertyRange(:pickup_type xsd:integer)
+
+# Data Property: :platform_code (:platform_code)
+
+FunctionalDataProperty(:platform_code)
+DataPropertyDomain(:platform_code :Stop)
+DataPropertyRange(:platform_code xsd:string)
+
+# Data Property: :route_color (:route_color)
+
+FunctionalDataProperty(:route_color)
+DataPropertyDomain(:route_color :Route)
+DataPropertyRange(:route_color xsd:string)
+
+# Data Property: :route_desc (:route_desc)
+
+FunctionalDataProperty(:route_desc)
+DataPropertyDomain(:route_desc :Route)
+DataPropertyRange(:route_desc xsd:string)
+
+# Data Property: :route_id (:route_id)
+
+FunctionalDataProperty(:route_id)
+DataPropertyDomain(:route_id :Route)
+DataPropertyRange(:route_id xsd:string)
+
+# Data Property: :route_long_name (:route_long_name)
+
+FunctionalDataProperty(:route_long_name)
+DataPropertyDomain(:route_long_name :Route)
+DataPropertyRange(:route_long_name xsd:string)
+
+# Data Property: :route_short_name (:route_short_name)
+
+FunctionalDataProperty(:route_short_name)
+DataPropertyDomain(:route_short_name :Route)
+DataPropertyRange(:route_short_name xsd:string)
+
+# Data Property: :route_sort_order (:route_sort_order)
+
+FunctionalDataProperty(:route_sort_order)
+DataPropertyDomain(:route_sort_order :Route)
+DataPropertyRange(:route_sort_order xsd:nonNegativeInteger)
+
+# Data Property: :route_text_color (:route_text_color)
+
+FunctionalDataProperty(:route_text_color)
+DataPropertyDomain(:route_text_color :Route)
+DataPropertyRange(:route_text_color xsd:string)
+
+# Data Property: :route_type (:route_type)
+
+FunctionalDataProperty(:route_type)
+DataPropertyDomain(:route_type :Route)
+DataPropertyRange(:route_type xsd:integer)
+
+# Data Property: :route_url (:route_url)
+
+FunctionalDataProperty(:route_url)
+DataPropertyDomain(:route_url :Route)
+DataPropertyRange(:route_url xsd:string)
+
+# Data Property: :safe_duration_factor (:safe_duration_factor)
+
+FunctionalDataProperty(:safe_duration_factor)
+DataPropertyDomain(:safe_duration_factor :Trip)
+DataPropertyRange(:safe_duration_factor xsd:decimal)
+
+# Data Property: :safe_duration_offset (:safe_duration_offset)
+
+FunctionalDataProperty(:safe_duration_offset)
+DataPropertyDomain(:safe_duration_offset :Trip)
+DataPropertyRange(:safe_duration_offset xsd:decimal)
+
+# Data Property: :saturday (:saturday)
+
+FunctionalDataProperty(:saturday)
+DataPropertyDomain(:saturday :CalendarService)
+DataPropertyRange(:saturday xsd:integer)
+
+# Data Property: :service_id (:service_id)
+
+FunctionalDataProperty(:service_id)
+DataPropertyDomain(:service_id :Service)
+DataPropertyRange(:service_id xsd:string)
+
+# Data Property: :shape_dist_traveled (:shape_dist_traveled)
+
+FunctionalDataProperty(:shape_dist_traveled)
+DataPropertyDomain(:shape_dist_traveled :StopTime)
+DataPropertyRange(:shape_dist_traveled xsd:double)
+
+# Data Property: :start_date (:start_date)
+
+FunctionalDataProperty(:start_date)
+DataPropertyDomain(:start_date :CalendarService)
+DataPropertyRange(:start_date xsd:string)
+
+# Data Property: :start_pickup_drop_off_window (:start_pickup_drop_off_window)
+
+FunctionalDataProperty(:start_pickup_drop_off_window)
+DataPropertyDomain(:start_pickup_drop_off_window :StopTime)
+DataPropertyRange(:start_pickup_drop_off_window xsd:string)
+
+# Data Property: :stop_access (:stop_access)
+
+FunctionalDataProperty(:stop_access)
+DataPropertyDomain(:stop_access :Stop)
+DataPropertyRange(:stop_access xsd:integer)
+
+# Data Property: :stop_code (:stop_code)
+
+FunctionalDataProperty(:stop_code)
+DataPropertyDomain(:stop_code :Stop)
+DataPropertyRange(:stop_code xsd:string)
+
+# Data Property: :stop_desc (:stop_desc)
+
+FunctionalDataProperty(:stop_desc)
+DataPropertyDomain(:stop_desc :Stop)
+DataPropertyRange(:stop_desc xsd:string)
+
+# Data Property: :stop_headsign (:stop_headsign)
+
+FunctionalDataProperty(:stop_headsign)
+DataPropertyDomain(:stop_headsign :StopTime)
+DataPropertyRange(:stop_headsign xsd:string)
+
+# Data Property: :stop_id (:stop_id)
+
+FunctionalDataProperty(:stop_id)
+DataPropertyDomain(:stop_id :Stop)
+DataPropertyRange(:stop_id xsd:string)
+
+# Data Property: :stop_lat (:stop_lat)
+
+FunctionalDataProperty(:stop_lat)
+DataPropertyDomain(:stop_lat :Stop)
+DataPropertyRange(:stop_lat xsd:decimal)
+
+# Data Property: :stop_lon (:stop_lon)
+
+FunctionalDataProperty(:stop_lon)
+DataPropertyDomain(:stop_lon :Stop)
+DataPropertyRange(:stop_lon xsd:decimal)
+
+# Data Property: :stop_name (:stop_name)
+
+FunctionalDataProperty(:stop_name)
+DataPropertyDomain(:stop_name :Stop)
+DataPropertyRange(:stop_name xsd:string)
+
+# Data Property: :stop_sequence (:stop_sequence)
+
+FunctionalDataProperty(:stop_sequence)
+DataPropertyDomain(:stop_sequence :StopTime)
+DataPropertyRange(:stop_sequence xsd:nonNegativeInteger)
+
+# Data Property: :stop_timezone (:stop_timezone)
+
+FunctionalDataProperty(:stop_timezone)
+DataPropertyDomain(:stop_timezone :Stop)
+DataPropertyRange(:stop_timezone xsd:string)
+
+# Data Property: :stop_url (:stop_url)
+
+FunctionalDataProperty(:stop_url)
+DataPropertyDomain(:stop_url :Stop)
+DataPropertyRange(:stop_url xsd:string)
+
+# Data Property: :sunday (:sunday)
+
+FunctionalDataProperty(:sunday)
+DataPropertyDomain(:sunday :CalendarService)
+DataPropertyRange(:sunday xsd:integer)
+
+# Data Property: :thursday (:thursday)
+
+FunctionalDataProperty(:thursday)
+DataPropertyDomain(:thursday :CalendarService)
+DataPropertyRange(:thursday xsd:integer)
+
+# Data Property: :timepoint (:timepoint)
+
+FunctionalDataProperty(:timepoint)
+DataPropertyDomain(:timepoint :StopTime)
+DataPropertyRange(:timepoint xsd:integer)
+
+# Data Property: :trip_headsign (:trip_headsign)
+
+FunctionalDataProperty(:trip_headsign)
+DataPropertyDomain(:trip_headsign :Trip)
+DataPropertyRange(:trip_headsign xsd:string)
+
+# Data Property: :trip_id (:trip_id)
+
+FunctionalDataProperty(:trip_id)
+DataPropertyDomain(:trip_id :Trip)
+DataPropertyRange(:trip_id xsd:string)
+
+# Data Property: :trip_short_name (:trip_short_name)
+
+FunctionalDataProperty(:trip_short_name)
+DataPropertyDomain(:trip_short_name :Trip)
+DataPropertyRange(:trip_short_name xsd:string)
+
+# Data Property: :tts_stop_name (:tts_stop_name)
+
+FunctionalDataProperty(:tts_stop_name)
+DataPropertyDomain(:tts_stop_name :Stop)
+DataPropertyRange(:tts_stop_name xsd:string)
+
+# Data Property: :tuesday (:tuesday)
+
+FunctionalDataProperty(:tuesday)
+DataPropertyDomain(:tuesday :CalendarService)
+DataPropertyRange(:tuesday xsd:integer)
+
+# Data Property: :wednesday (:wednesday)
+
+FunctionalDataProperty(:wednesday)
+DataPropertyDomain(:wednesday :CalendarService)
+DataPropertyRange(:wednesday xsd:integer)
+
+# Data Property: :wheelchair_accessible (:wheelchair_accessible)
+
+FunctionalDataProperty(:wheelchair_accessible)
+DataPropertyDomain(:wheelchair_accessible :Trip)
+DataPropertyRange(:wheelchair_accessible xsd:integer)
+
+# Data Property: :wheelchair_boarding (:wheelchair_boarding)
+
+FunctionalDataProperty(:wheelchair_boarding)
+DataPropertyDomain(:wheelchair_boarding :Stop)
+DataPropertyRange(:wheelchair_boarding xsd:integer)
+
+# Data Property: :zone_id (:zone_id)
+
+FunctionalDataProperty(:zone_id)
+DataPropertyDomain(:zone_id :Stop)
+DataPropertyRange(:zone_id xsd:string)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: :AerialLiftRoute (:AerialLiftRoute)
+
+
+# Class: :Agency (:Agency)
+
+
+# Class: :AgencyCoordinationRequiredForContinuousStoppingPickup (:AgencyCoordinationRequiredForContinuousStoppingPickup)
+
+
+# Class: :BoardingArea (:BoardingArea)
+
+
+# Class: :BookingRule (:BookingRule)
+
+
+# Class: :BusRoute (:BusRoute)
+
+
+# Class: :CableTramRoute (:CableTramRoute)
+
+
+# Class: :CalendarDateService (:CalendarDateService)
+
+DisjointClasses(:CalendarDateService :CalendarService)
+
+# Class: :ChildStop (:ChildStop)
+
+DisjointClasses(:ChildStop :OrphanStop)
+
+# Class: :ChildStopInheritingAccessibilityFromParent (:ChildStopInheritingAccessibilityFromParent)
+
+
+# Class: :ChildStopWithAccessiblePathFromOutsideStation (:ChildStopWithAccessiblePathFromOutsideStation)
+
+
+# Class: :ChildStopWithNoAccessiblePathFromOutsideStation (:ChildStopWithNoAccessiblePathFromOutsideStation)
+
+
+# Class: :ContinuousStoppingPickup (:ContinuousStoppingPickup)
+
+
+# Class: :DriverCoordinationRequiredForContinuousStoppingPickup (:DriverCoordinationRequiredForContinuousStoppingPickup)
+
+
+# Class: :EntranceInheritingAccessibilityFromStation (:EntranceInheritingAccessibilityFromStation)
+
+
+# Class: :EntranceOrExit (:EntranceOrExit)
+
+
+# Class: :EntranceWithNoAccessiblePathToPlatforms (:EntranceWithNoAccessiblePathToPlatforms)
+
+
+# Class: :EntranceWithWheelchairAccessibility (:EntranceWithWheelchairAccessibility)
+
+
+# Class: :FerryRoute (:FerryRoute)
+
+
+# Class: :FunicularRoute (:FunicularRoute)
+
+
+# Class: :GenericNode (:GenericNode)
+
+
+# Class: :Level (:Level)
+
+
+# Class: :Location (:Location)
+
+
+# Class: :LocationGroup (:LocationGroup)
+
+
+# Class: :MonorailRoute (:MonorailRoute)
+
+
+# Class: :NoContinuousStoppingPickup (:NoContinuousStoppingPickup)
+
+
+# Class: :ParentlessStopWithNoAccessibilityInformation (:ParentlessStopWithNoAccessibilityInformation)
+
+
+# Class: :ParentlessStopWithNoWheelchairAccessibility (:ParentlessStopWithNoWheelchairAccessibility)
+
+
+# Class: :ParentlessStopWithPartialWheelchairAccessibility (:ParentlessStopWithPartialWheelchairAccessibility)
+
+
+# Class: :Platform (:Platform)
+
+
+# Class: :RailRoute (:RailRoute)
+
+
+# Class: :Route (:Route)
+
+
+# Class: :RouteWithCEMVSupport (:RouteWithCEMVSupport)
+
+
+# Class: :RouteWithNoCEMVInformation (:RouteWithNoCEMVInformation)
+
+
+# Class: :RouteWithNoCEMVSupport (:RouteWithNoCEMVSupport)
+
+
+# Class: :Service (:Service)
+
+
+# Class: :ServiceAvailableFriday (:ServiceAvailableFriday)
+
+DisjointClasses(:ServiceAvailableFriday :ServiceNotAvailableFriday)
+
+# Class: :ServiceAvailableMonday (:ServiceAvailableMonday)
+
+DisjointClasses(:ServiceAvailableMonday :ServiceNotAvailableMonday)
+
+# Class: :ServiceAvailableSaturday (:ServiceAvailableSaturday)
+
+DisjointClasses(:ServiceAvailableSaturday :ServiceNotAvailableSaturday)
+
+# Class: :ServiceAvailableSunday (:ServiceAvailableSunday)
+
+DisjointClasses(:ServiceAvailableSunday :ServiceNotAvailableSunday)
+
+# Class: :ServiceAvailableThursday (:ServiceAvailableThursday)
+
+DisjointClasses(:ServiceAvailableThursday :ServiceNotAvailableThursday)
+
+# Class: :ServiceAvailableTuesday (:ServiceAvailableTuesday)
+
+DisjointClasses(:ServiceAvailableTuesday :ServiceNotAvailableTuesday)
+
+# Class: :ServiceAvailableWednesday (:ServiceAvailableWednesday)
+
+DisjointClasses(:ServiceAvailableWednesday :ServiceNotAvailableWednesday)
+
+# Class: :ServicedAdded (:ServicedAdded)
+
+DisjointClasses(:ServicedAdded :ServicedRemoved)
+
+# Class: :Shape (:Shape)
+
+
+# Class: :Station (:Station)
+
+
+# Class: :Stop (:Stop)
+
+
+# Class: :StopLocation (:StopLocation)
+
+
+# Class: :StopTime (:StopTime)
+
+
+# Class: :SubwayRoute (:SubwayRoute)
+
+
+# Class: :TramRoute (:TramRoute)
+
+
+# Class: :Trip (:Trip)
+
+
+# Class: :TripInDirectionA (:TripInDirectionA)
+
+DisjointClasses(:TripInDirectionA :TripInDirectionB)
+
+# Class: :TripWithAtLeastOneBicycleSpace (:TripWithAtLeastOneBicycleSpace)
+
+
+# Class: :TripWithAtLeastOneCarSpace (:TripWithAtLeastOneCarSpace)
+
+
+# Class: :TripWithAtLeastOneWheelchairSpace (:TripWithAtLeastOneWheelchairSpace)
+
+
+# Class: :TripWithNoBicycleSpaces (:TripWithNoBicycleSpaces)
+
+
+# Class: :TripWithNoBikesAllowedInformation (:TripWithNoBikesAllowedInformation)
+
+
+# Class: :TripWithNoCarSpaces (:TripWithNoCarSpaces)
+
+
+# Class: :TripWithNoCarsAllowedInformation (:TripWithNoCarsAllowedInformation)
+
+
+# Class: :TripWithNoWheelchairAccessibility (:TripWithNoWheelchairAccessibility)
+
+
+# Class: :TripWithNoWheelchairAccessibilityInformation (:TripWithNoWheelchairAccessibilityInformation)
+
+
+# Class: :TrolleybusRoute (:TrolleybusRoute)
+
+
+
+DisjointClasses(:AerialLiftRoute :BusRoute :CableTramRoute :FerryRoute :FunicularRoute :MonorailRoute :RailRoute :SubwayRoute :TramRoute :TrolleybusRoute)
+DisjointClasses(:Agency :BookingRule :Level :Location :LocationGroup :Route :Service :Shape :Stop :StopTime :Trip)
+DisjointClasses(:AgencyCoordinationRequiredForContinuousStoppingPickup :ContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup :NoContinuousStoppingPickup)
+DisjointClasses(:BoardingArea :EntranceOrExit :GenericNode :Platform :Station :StopLocation)
+DisjointClasses(:ChildStopInheritingAccessibilityFromParent :ChildStopWithAccessiblePathFromOutsideStation :ChildStopWithNoAccessiblePathFromOutsideStation)
+DisjointClasses(:EntranceInheritingAccessibilityFromStation :EntranceWithNoAccessiblePathToPlatforms :EntranceWithWheelchairAccessibility)
+DisjointClasses(:ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithNoWheelchairAccessibility :ParentlessStopWithPartialWheelchairAccessibility)
+DisjointClasses(:RouteWithCEMVSupport :RouteWithNoCEMVInformation :RouteWithNoCEMVSupport)
+DisjointClasses(:TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces :TripWithNoBikesAllowedInformation)
+DisjointClasses(:TripWithAtLeastOneCarSpace :TripWithNoCarSpaces :TripWithNoCarsAllowedInformation)
+DisjointClasses(:TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility :TripWithNoWheelchairAccessibilityInformation)
+HasKey(:Agency () (:agency_id))
+HasKey(:CalendarDateService () (:date :service_id))
+HasKey(:CalendarService () (:service_id))
+HasKey(:Route () (:route_id))
+HasKey(:Stop () (:stop_id))
+HasKey(:StopTime (:hasTrip) (:stop_sequence))
+HasKey(:Trip () (:trip_id))
+)

@@ -1,7 +1,7 @@
 from owlready2 import *
-from rdflib import Namespace, Graph
+from rdflib import Namespace, Graph, XSD, URIRef, OWL, RDFS
 
-from gtfs_ontology.ontologies.dl import gtfs, agency_id
+from gtfs_ontology.ontologies.dl import gtfs, agency_id, shape_dist_traveled
 
 from gtfs_ontology import gtfs_owl_iri, ONTOLOGY_PREFIX, ONTOLOGY_RL_FILE
 
@@ -38,52 +38,56 @@ WIDOCO = Namespace("https://w3id.org/widoco/vocab#")
 
 with gtfs:
 
+    # Create a mapping of the custom datatypes.
+    custom_datatypes = {
+        gtfs["color"]: str,
+        gtfs["currency_code"]: str,
+        gtfs["currency_amount"]: str,
+        gtfs["dateType"]: str,
+        gtfs["email"]: str,
+        gtfs["id"]: str,
+        gtfs["language_code"]: str,
+        gtfs["latitude"]: float,
+        gtfs["longitude"]: float,
+        gtfs["nonNegativeFloat"]: float,
+        gtfs["phone_number"]: str,
+        gtfs["time"]: str,
+        gtfs["local_time"]: str,
+        gtfs["text"]: str,
+        gtfs["timezone"]: str,
+        gtfs["url"]: str,
+    }
 
+    # Iterate through each property in the ontology
     for prop in gtfs.properties():
 
-        custom_datatypes = {
-            gtfs["color"]: str,
-            gtfs["currency_code"]: str,
-            gtfs["currency_amount"]: str,
-            gtfs["dateType"]: str,
-            gtfs["email"]: str,
-            gtfs["id"]: str,
-            gtfs["language_code"]: str,
-            gtfs["latitude"]: float,
-            gtfs["longitude"]: float,
-            gtfs["nonNegativeFloat"]: float,
-            gtfs["phone_number"]: str,
-            gtfs["time"]: str,
-            gtfs["local_time"]: str,
-            gtfs["text"]: str,
-            gtfs["timezone"]: str,
-            gtfs["url"]: str,
-        }
+        # Create an empty list for the new data ranges
+        new_range = []
 
-        for prop in gtfs.properties():
+        # For each range in the property ranges
+        for r in prop.range:
 
-            new_range = []
 
-            for r in prop.range:
+            if isinstance(r, OneOf):
 
-                if isinstance(r, OneOf):
-                    # Check whether all enumeration values are integers
-                    if all(isinstance(v, int) for v in r.instances):
-                        new_range.append(int)
-                    else:
-                        new_range.append(r)
-
+                # Check whether all enumeration values are integers
+                if all(isinstance(v, int) for v in r.instances):
+                    new_range.append(int)
                 else:
-                    new_range.append(custom_datatypes.get(r, r))
+                    new_range.append(r)
 
-                prop.range = new_range
+            else:
+                new_range.append(custom_datatypes.get(r, r))
+
+            prop.range = new_range
 
     for prop in gtfs.properties():
         new_domain = []
 
         for d in prop.domain:
             if isinstance(d, Or):
-                new_domain.extend(d.Classes)
+                # new_domain.extend(d.Classes)
+                pass
             else:
                 new_domain.append(d)
 
@@ -108,8 +112,13 @@ with gtfs:
 
     gtfs.metadata.label = [locstr(ONTOLOGY_PREFIX, "en")]
 
+    shape_dist_traveled.range = None
+    g.add((URIRef(shape_dist_traveled.iri), RDFS.range, XSD.double))
+
     # g.add((XSD.date, RDF.type, RDFS.Datatype))
     # g.add((XSD.time, RDF.type, RDFS.Datatype))
+
+    # g.add((gtfs_uri_ref.date, RDF.type, RDFS.Datatype))
 
     # g.add((gtfs_uri_ref, OWL.versionIRI, URIRef(f"{gtfs_owl_iri}/{ONTOLOGY_VERSION}")))
     # g.add((gtfs_uri_ref, OWL.versionInfo, Literal(ONTOLOGY_VERSION)))

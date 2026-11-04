@@ -75,8 +75,6 @@ with gtfs:
 # region Add the datatypes to comply with DL profile.
 
 with gtfs:
-    # g.add((XSD.date, RDF.type, RDFS.Datatype))
-    # g.add((XSD.time, RDF.type, RDFS.Datatype))
 
     class color(Datatype):
         equivalent_to = [
@@ -355,11 +353,15 @@ with gtfs:
         domain = [Agency]
         range = [email]
 
-
     class cemv_support(DataProperty, FunctionalProperty):
         comment = [locstr(definitions["cemv_support"], "en")]
-        label = [locstr("CEMV Support", "en")]
+        label = [locstr("CEMV support", "en")]
         domain = [Or([Agency, Route])]
+        range = [OneOf([0, 1, 2])]
+
+    class agency_cemv_support(cemv_support):
+        label = [locstr(definitions["cemv_support"], "en")]
+        domain = [Agency]
         range = [OneOf([0, 1, 2])]
 
 

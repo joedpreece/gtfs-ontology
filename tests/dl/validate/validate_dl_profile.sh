@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
 IMAGE="obolibrary/robot:v1.9.8"
 
 echo "Pulling ROBOT image from $IMAGE..."
@@ -16,6 +16,6 @@ docker run --rm \
   robot validate-profile \
   --profile DL \
   --input /data/artefacts/ontologies/gtfs.owl.ttl \
-  --output /data/artefacts/ontologies/gtfs-dl-report.txt
+  --output /data/tests/dl/validate/gtfs-dl-validation-report.txt
 
 echo "Done."

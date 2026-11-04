@@ -1,0 +1,44 @@
+@prefix : <https://transit.ac.uk/mappings/gtfs#> .
+@prefix gtfs: <https://transit.ac.uk/ontologies/gtfs#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix sd: <https://w3id.org/okn/o/sd#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:CalendarServiceMapping a rr:TriplesMap ;
+    rml:logicalSource [ rml:referenceFormulation rml:CSV ;
+            rml:source [ a sd:DatasetSpecification ;
+                    sd:name "calendar.txt" ] ] ;
+    rr:predicateObjectMap [ rr:objectMap [ rml:reference "thursday" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:thursday ],
+        [ rr:objectMap [ rml:reference "tuesday" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:tuesday ],
+        [ rr:objectMap [ rml:reference "start_date" ;
+                    rr:datatype xsd:string ] ;
+            rr:predicate gtfs:start_date ],
+        [ rr:objectMap [ rml:reference "friday" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:friday ],
+        [ rr:objectMap [ rml:reference "sunday" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:sunday ],
+        [ rr:objectMap [ rml:reference "monday" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:monday ],
+        [ rr:objectMap [ rml:reference "end_date" ;
+                    rr:datatype xsd:string ] ;
+            rr:predicate gtfs:end_date ],
+        [ rr:objectMap [ rml:reference "wednesday" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:wednesday ],
+        [ rr:objectMap [ rml:reference "service_id" ;
+                    rr:datatype xsd:string ] ;
+            rr:predicate gtfs:service_id ],
+        [ rr:objectMap [ rml:reference "saturday" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:saturday ] ;
+    rr:subjectMap [ rr:class gtfs:CalendarService ;
+            rr:template "https://transit.ac.uk/graphs/gtfs/CalendarService/{service_id}" ] .
+

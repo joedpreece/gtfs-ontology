@@ -14,7 +14,7 @@
                                          dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
                                          dcterms:source <https://gtfs.org/documentation/overview/> ;
                                          dcterms:title "A GTFS Application Ontology" ;
-                                         vann:preferredNamespacePrefix "dvla" ;
+                                         vann:preferredNamespacePrefix "gtfs" ;
                                          vann:preferredNamespaceUri <https://transit.ac.uk/ontologies/gtfs> ;
                                          rdfs:label "gtfs"@en ;
                                          owl:versionInfo "0.1.0" .
@@ -717,7 +717,8 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#text
 :text rdf:type rdfs:Datatype ;
-      rdfs:label "text"@en .
+      rdfs:label "text"@en ;
+      owl:equivalentClass xsd:string .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#time
@@ -2647,6 +2648,25 @@ xsd:date rdf:type rdfs:Datatype .
 #################################################################
 #    Data properties
 #################################################################
+
+###  https://transit.ac.uk/ontologies/gtfs#agency_cemv_support
+:agency_cemv_support rdf:type owl:DatatypeProperty ;
+                     rdfs:subPropertyOf :cemv_support ;
+                     rdfs:domain :Agency ;
+                     rdfs:range [ rdf:type rdfs:Datatype ;
+                                  owl:oneOf [ rdf:type rdf:List ;
+                                              rdf:first 0 ;
+                                              rdf:rest [ rdf:type rdf:List ;
+                                                         rdf:first 1 ;
+                                                         rdf:rest [ rdf:type rdf:List ;
+                                                                    rdf:first 2 ;
+                                                                    rdf:rest rdf:nil
+                                                                  ]
+                                                       ]
+                                            ]
+                                ] ;
+                     rdfs:label "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en .
+
 
 ###  https://transit.ac.uk/ontologies/gtfs#agency_email
 :agency_email rdf:type owl:DatatypeProperty ,

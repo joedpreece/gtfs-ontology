@@ -1,0 +1,11 @@
+[?a, rdf:type, gtfs:AgencyWithCEMVSupport] :-
+    [?a, gtfs:cemv_support, "1"^^xsd:integer],
+    [?a, rdf:type, gtfs:Agency].
+
+[?a, rdf:type, gtfs:AgencyWithoutCEMVSupport] :-
+    [?a, gtfs:cemv_support, "2"^^xsd:integer],
+    [?a, rdf:type, gtfs:Agency].
+
+[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
+    [?a, gtfs:cemv_support, "0"^^xsd:integer],
+    [?a, rdf:type, gtfs:Agency].
