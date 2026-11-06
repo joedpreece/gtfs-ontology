@@ -70,12 +70,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :TripInDirectionA a owl:Class ;
     owl:disjointWith :TripInDirectionB .
 
-:agency_cemv_support a owl:DatatypeProperty ;
-    rdfs:label "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en ;
-    rdfs:domain :Agency ;
-    rdfs:range xsd:integer ;
-    rdfs:subPropertyOf :cemv_support .
-
 :agency_email a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "agency email address"@en ;
@@ -143,6 +137,12 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :cars_allowed a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Trip ;
+    rdfs:range xsd:integer .
+
+:cemv_support a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "CEMV support"@en ;
+    rdfs:comment "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en ;
     rdfs:range xsd:integer .
 
 :continuous_drop_off a owl:DatatypeProperty,
@@ -430,14 +430,14 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 <https://transit.ac.uk/ontologies/gtfs> a owl:Ontology ;
     rdfs:label "gtfs"@en ;
-    dcterms:created "2026-06-19"^^xsd:date ;
+    dcterms:created "2026-11-04"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
     dcterms:source <https://gtfs.org/documentation/overview/> ;
     dcterms:title "A GTFS Application Ontology" ;
     vann:preferredNamespacePrefix "gtfs" ;
     vann:preferredNamespaceUri <https://transit.ac.uk/ontologies/gtfs> ;
-    owl:versionIRI <https://transit.ac.uk/ontologies/gtfs/0.1.0> ;
-    owl:versionInfo "0.1.0" .
+    owl:versionIRI <https://transit.ac.uk/ontologies/gtfs/0.4.0> ;
+    owl:versionInfo "0.4.0" .
 
 :AerialLiftRoute a owl:Class .
 
@@ -548,12 +548,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :Agency ;
     rdfs:range xsd:string .
 
-:cemv_support a owl:DatatypeProperty,
-        owl:FunctionalProperty ;
-    rdfs:label "CEMV Support"@en ;
-    rdfs:comment "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en ;
-    rdfs:range xsd:integer .
-
 :date a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :CalendarDateService ;
@@ -604,53 +598,88 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :Trip ;
     rdfs:range xsd:string .
 
-:Level a owl:Class .
+:Level a owl:Class ;
+    rdfs:label "Level"@en ;
+    rdfs:comment "A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure."@en .
 
-:Location a owl:Class .
+:Location a owl:Class ;
+    rdfs:label "Location"@en ;
+    rdfs:comment "A geographical place, area, or point of interest relevant to transport operations or passenger movements."@en .
 
-:LocationGroup a owl:Class .
+:LocationGroup a owl:Class ;
+    rdfs:label "LocationGroup"@en ;
+    rdfs:comment "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."@en .
 
-:Shape a owl:Class .
+:Shape a owl:Class ;
+    rdfs:label "Shape"@en ;
+    rdfs:comment "A geometric representation of the physical path travelled by a transport service."@en .
 
 :service_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Service ;
     rdfs:range xsd:string .
 
-:BookingRule a owl:Class .
+:BookingRule a owl:Class ;
+    rdfs:label "BookingRule"@en ;
+    rdfs:comment "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."@en .
 
 :CalendarDateService a owl:Class ;
+    rdfs:label "CalendarDateService"@en ;
+    rdfs:comment "A service definition or exception that applies to one or more specific dates."@en ;
     owl:hasKey ( :service_id :date ) .
 
-:Service a owl:Class .
+:Service a owl:Class ;
+    rdfs:label "Service"@en ;
+    rdfs:comment "A specification of the dates and times on which transport operations are available to passengers."@en .
 
 :CalendarService a owl:Class ;
+    rdfs:label "CalendarService"@en ;
+    rdfs:comment "A regularly recurring service defined by a pattern of operation across days of the week within a specified date range."@en ;
     owl:disjointWith :CalendarDateService ;
     owl:hasKey ( :service_id ) .
 
 :Agency a owl:Class ;
+    rdfs:label "Agency"@en ;
+    rdfs:comment "An organisation responsible for planning, operating, or managing one or more public transport services."@en ;
     owl:hasKey ( :agency_id ) .
 
 :Route a owl:Class ;
+    rdfs:label "Route"@en ;
+    rdfs:comment "A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity."@en ;
     owl:hasKey ( :route_id ) .
 
 :Trip a owl:Class ;
+    rdfs:label "Trip"@en ;
+    rdfs:comment "A specific vehicle journey that operates according to a defined route and service schedule."@en ;
     owl:hasKey ( :trip_id ) .
 
 :StopTime a owl:Class ;
+    rdfs:label "StopTime"@en ;
+    rdfs:comment "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."@en ;
     owl:hasKey ( :stop_sequence :hasTrip ) .
 
 :Stop a owl:Class ;
+    rdfs:label "Stop"@en ;
+    rdfs:comment "A passenger access point where travellers may board, alight, or transfer between transport services."@en ;
     owl:hasKey ( :stop_id ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ContinuousStoppingPickup :NoContinuousStoppingPickup :AgencyCoordinationRequiredForContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :ChildStopInheritingAccessibilityFromParent :ChildStopWithNoAccessiblePathFromOutsideStation :ChildStopWithAccessiblePathFromOutsideStation ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
+    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
+    owl:members ( :StopLocation :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithPartialWheelchairAccessibility :ParentlessStopWithNoWheelchairAccessibility ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :RouteWithNoCEMVInformation :RouteWithCEMVSupport :RouteWithNoCEMVSupport ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :EntranceInheritingAccessibilityFromStation :EntranceWithWheelchairAccessibility :EntranceWithNoAccessiblePathToPlatforms ) .
@@ -662,16 +691,7 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:members ( :Agency :Stop :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :RouteWithNoCEMVInformation :RouteWithCEMVSupport :RouteWithNoCEMVSupport ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :StopLocation :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :ParentlessStopWithNoAccessibilityInformation :ParentlessStopWithPartialWheelchairAccessibility :ParentlessStopWithNoWheelchairAccessibility ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :ContinuousStoppingPickup :NoContinuousStoppingPickup :AgencyCoordinationRequiredForContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup ) .
+    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :TripWithNoBikesAllowedInformation :TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces ) .

@@ -1,0 +1,62 @@
+[?s, rdf:type, gtfs:OrphanStop] :-
+    [?s, rdf:type, gtfs:Stop],
+    NOT EXISTS ?p IN [?s, gtfs:hasParentStation, ?p].
+
+[?s, rdf:type, gtfs:ChildStop] :-
+    [?s, rdf:type, gtfs:Stop],
+    [?s, gtfs:hasParentStation, ?p].
+
+[?s, rdf:type, gtfs:ParentStop] :-
+    [?s, rdf:type, gtfs:Stop],
+    [?s, gtfs:isParentStationOf, ?p].
+
+
+[?s, rdf:type, gtfs:StopOrPlatform] :-
+    [?s, rdf:type, gtfs:Stop],
+    [?s, gtfs:location_type, "0"^^xsd:integer].
+
+[?s, rdf:type, gtfs:StopOrPlatform] :-
+    [?s, rdf:type, gtfs:Stop],
+    NOT EXISTS ?lt IN [?s, gtfs:location_type, ?lt].
+
+
+[?s, rdf:type, gtfs:StopLocation] :-
+    [?s, rdf:type, gtfs:StopOrPlatform],
+    [?s, rdf:type, gtfs:OrphanStop].
+
+
+[?s, rdf:type, gtfs:Platform] :-
+    [?s, rdf:type, gtfs:StopOrPlatform],
+    [?s, rdf:type, gtfs:ChildStop].
+
+
+[?s, rdf:type, gtfs:Station] :-
+    [?s, rdf:type, gtfs:OrphanStop],
+    [?s, gtfs:location_type, "1"^^xsd:integer].
+
+
+[?s, rdf:type, gtfs:EntranceOrExit] :-
+    [?s, rdf:type, gtfs:ChildStop],
+    [?s, gtfs:location_type, "2"^^xsd:integer].
+
+
+[?s, rdf:type, gtfs:GenericNode] :-
+    [?s, rdf:type, gtfs:ChildStop],
+    [?s, gtfs:location_type, "3"^^xsd:integer].
+
+
+[?s, rdf:type, gtfs:BoardingArea] :-
+    [?s, rdf:type, gtfs:ChildStop],
+    [?s, gtfs:location_type, "4"^^xsd:integer].
+
+
+
+[?s, rdf:type, gtfs:ParentlessStopWithNoAccessibilityInformation] :-
+    [?s, rdf:type, gtfs:OrphanStop],
+    [?s, gtfs:wheelchair_boarding, "0"^^xsd:integer].
+
+[?s, rdf:type, gtfs:ParentlessStopWithNoAccessibilityInformation] :-
+    [?s, rdf:type, gtfs:OrphanStop],
+    NOT EXISTS ?w IN [?s, gtfs:wheelchair_boarding, ?w].
+
+

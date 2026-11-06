@@ -7,7 +7,7 @@
       "undefined" : "A GTFS Application Ontology"
     },
     "iri" : "https://transit.ac.uk/ontologies/gtfs",
-    "version" : "0.1.0",
+    "version" : "0.4.0",
     "labels" : {
       "en" : "gtfs"
     },
@@ -21,13 +21,13 @@
       "created" : [ {
         "identifier" : "created",
         "language" : "undefined",
-        "value" : "2026-06-19",
+        "value" : "2026-11-04",
         "type" : "label"
       } ],
       "preferredNamespacePrefix" : [ {
         "identifier" : "preferredNamespacePrefix",
         "language" : "undefined",
-        "value" : "dvla",
+        "value" : "gtfs",
         "type" : "label"
       } ],
       "preferredNamespaceUri" : [ {
@@ -45,7 +45,7 @@
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "0.1.0",
+        "value" : "0.4.0",
         "type" : "label"
       } ],
       "title" : [ {
@@ -58,338 +58,317 @@
   },
   "namespace" : [ ],
   "class" : [ {
-    "id" : "33",
+    "id" : "27",
     "type" : "owl:intersectionOf"
-  }, {
-    "id" : "9",
-    "type" : "owl:Class"
-  }, {
-    "id" : "52",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "88",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "42",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "89",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "107",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "108",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "109",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "110",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "20",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "111",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "112",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "113",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "114",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "115",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "118",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "123",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "126",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "127",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "130",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "133",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "135",
-    "type" : "rdfs:Datatype"
   }, {
     "id" : "5",
-    "type" : "owl:Class"
-  }, {
-    "id" : "137",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "140",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "143",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "68",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "146",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "149",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "66",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "154",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "157",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "160",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "162",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "164",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "7",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "165",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "168",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "171",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "173",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "176",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "179",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "41",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "51",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "129",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "32",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "156",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "18",
-    "type" : "owl:Class"
-  }, {
-    "id" : "45",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "284",
     "type" : "owl:Class"
   }, {
     "id" : "47",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "209",
+    "id" : "61",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "63",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "41",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "40",
+    "id" : "79",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "148",
+    "id" : "81",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "49",
+    "id" : "82",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "89",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "91",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "98",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "99",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "100",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "10",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "12",
+    "id" : "95",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "101",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "103",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "107",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "111",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "114",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "115",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "118",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "121",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "124",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "20",
     "type" : "owl:Class"
   }, {
-    "id" : "1",
+    "id" : "16",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "15",
-    "type" : "owl:Class"
-  }, {
-    "id" : "43",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "186",
-    "type" : "owl:Class"
+    "id" : "37",
+    "type" : "rdfs:Datatype"
   }, {
     "id" : "139",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "142",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "12",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "245",
+    "id" : "157",
     "type" : "owl:intersectionOf"
   }, {
     "id" : "39",
-    "type" : "owl:Class"
-  }, {
-    "id" : "34",
-    "type" : "owl:Class"
-  }, {
-    "id" : "54",
-    "type" : "owl:Class"
-  }, {
-    "id" : "61",
-    "type" : "owl:Class"
-  }, {
-    "id" : "159",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "56",
-    "type" : "owl:Class"
-  }, {
-    "id" : "30",
+    "id" : "201",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "28",
-    "type" : "owl:Class"
-  }, {
-    "id" : "175",
+    "id" : "177",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "178",
+    "id" : "128",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "132",
-    "type" : "owl:Class"
-  }, {
-    "id" : "17",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "14",
+    "id" : "202",
     "type" : "owl:Class"
   }, {
     "id" : "44",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "77",
+    "id" : "282",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "227",
+    "id" : "190",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "287",
+    "id" : "38",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "123",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "45",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "31",
     "type" : "owl:Class"
   }, {
     "id" : "2",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "238",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "224",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "21",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "48",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "220",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "183",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "25",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "59",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "198",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "290",
+    "id" : "80",
     "type" : "owl:Class"
   }, {
-    "id" : "151",
+    "id" : "42",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "163",
+    "type" : "owl:Class"
+  }, {
+    "id" : "136",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "194",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "169",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "126",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "219",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "149",
     "type" : "owl:intersectionOf"
   }, {
     "id" : "153",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "142",
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "178",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "162",
+    "type" : "owl:Class"
+  }, {
+    "id" : "43",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "1",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "186",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "285",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "392",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "191",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "133",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "40",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "182",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "159",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "117",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "170",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "9",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "180",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "288",
+    "type" : "owl:Class"
+  }, {
+    "id" : "236",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "239",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "138",
     "type" : "owl:Class"
   }, {
     "id" : "46",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "103",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "122",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "395",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "398",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "195",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "233",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "407",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "269",
-    "type" : "rdfs:Literal"
-  }, {
     "id" : "408",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "281",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "80",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "211",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "117",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "57",
+    "id" : "384",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "125",
+    "id" : "390",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "64",
-    "type" : "owl:Class"
+    "id" : "409",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "106",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "113",
+    "type" : "rdfs:Datatype"
   }, {
     "id" : "361",
     "type" : "rdfs:Datatype"
@@ -400,124 +379,151 @@
     "id" : "359",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "105",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "369",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "372",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "193",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "389",
-    "type" : "rdfs:Datatype"
-  }, {
     "id" : "410",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "201",
+    "id" : "205",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "380",
+    "id" : "400",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "120",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "392",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "387",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "385",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "415",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "416",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "383",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "242",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "417",
+    "id" : "411",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "340",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "253",
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "250",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "235",
+    "id" : "381",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "109",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "394",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "388",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "386",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "147",
     "type" : "owl:intersectionOf"
-  }, {
-    "id" : "405",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "427",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "429",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "283",
-    "type" : "rdfs:Datatype"
   }, {
     "id" : "354",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "247",
+    "id" : "243",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "400",
+    "id" : "184",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "364",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "26",
+    "id" : "415",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "260",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "248",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "406",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "419",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "420",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "281",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "197",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "167",
+    "id" : "421",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "200",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "404",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "240",
-    "type" : "owl:intersectionOf"
+    "id" : "262",
+    "type" : "rdfs:Datatype"
   }, {
-    "id" : "170",
-    "type" : "owl:intersectionOf"
+    "id" : "376",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "433",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "426",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "279",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "296",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "371",
+    "type" : "rdfs:Datatype"
   }, {
     "id" : "216",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "230",
+    "id" : "151",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "4",
-    "type" : "owl:Class"
-  }, {
-    "id" : "214",
+    "id" : "227",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "37",
-    "type" : "owl:Class"
-  }, {
-    "id" : "212",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "23",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "145",
+    "id" : "131",
     "type" : "owl:intersectionOf"
   }, {
     "id" : "206",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "187",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "165",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "120",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "211",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "141",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "166",
     "type" : "owl:intersectionOf"
   } ],
   "classAttribute" : [ {
@@ -527,20 +533,23 @@
     "label" : {
       "IRI-based" : "TripWithNoBikesAllowedInformation"
     },
-    "intersection" : [ "34" ],
+    "intersection" : [ "28" ],
     "attributes" : [ "intersection" ],
-    "id" : "33",
-    "superClasses" : [ "34" ]
+    "id" : "27",
+    "superClasses" : [ "28" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Route",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "Route"
+      "IRI-based" : "Route",
+      "en" : "Route"
     },
-    "subClasses" : [ "40", "41", "42", "43", "23", "44", "45", "46", "47", "17", "48", "32", "49" ],
-    "id" : "9",
-    "superClasses" : [ "5" ]
+    "subClasses" : [ "38", "39", "40", "41", "42", "43", "44", "45", "46", "4" ],
+    "comment" : {
+      "en" : "A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity."
+    },
+    "id" : "5"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoWheelchairAccessibility",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -548,21 +557,24 @@
     "label" : {
       "IRI-based" : "TripWithNoWheelchairAccessibility"
     },
-    "intersection" : [ "34" ],
+    "intersection" : [ "28" ],
     "attributes" : [ "intersection" ],
-    "id" : "52",
-    "superClasses" : [ "34" ]
+    "id" : "47",
+    "superClasses" : [ "48" ]
   }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableThursday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "61",
     "label" : {
-      "IRI-based" : "ServiceNotAvailableThursday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "88",
-    "superClasses" : [ "15" ]
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "63",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#BusRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -570,10 +582,21 @@
     "label" : {
       "IRI-based" : "BusRoute"
     },
-    "intersection" : [ "9" ],
+    "intersection" : [ "5" ],
     "attributes" : [ "intersection" ],
-    "id" : "42",
-    "superClasses" : [ "9" ]
+    "id" : "41",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableThursday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceNotAvailableThursday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "79",
+    "superClasses" : [ "80" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneCarSpace",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -581,34 +604,119 @@
     "label" : {
       "IRI-based" : "TripWithAtLeastOneCarSpace"
     },
-    "intersection" : [ "34" ],
+    "intersection" : [ "28" ],
     "attributes" : [ "intersection" ],
+    "id" : "81",
+    "superClasses" : [ "28" ]
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "82",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "84",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "85",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "86",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "87",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "88",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
     "id" : "89",
-    "superClasses" : [ "34" ]
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "107",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
     }
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "108",
+    "id" : "90",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
     }
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "109",
+    "id" : "91",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
     }
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "110",
+    "id" : "92",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "93",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "98",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "97",
+    "label" : {
+      "IRI-based" : "id",
+      "en" : "id"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "99",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "100",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "71",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
@@ -620,811 +728,32 @@
     "label" : {
       "IRI-based" : "ChildStop"
     },
-    "subClasses" : [ "25", "59", "1", "77", "68", "26", "30" ],
-    "intersection" : [ "56" ],
+    "subClasses" : [ "9", "1", "16" ],
+    "intersection" : [ "51" ],
     "attributes" : [ "intersection" ],
-    "id" : "20",
-    "superClasses" : [ "56" ]
+    "id" : "10",
+    "superClasses" : [ "51" ]
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "111",
+    "id" : "95",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
     }
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "112",
+    "id" : "101",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
     }
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "113",
+    "id" : "102",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
     }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "114",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "115",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "118",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableTuesday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceNotAvailableTuesday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "123",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneBicycleSpace",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TripWithAtLeastOneBicycleSpace"
-    },
-    "intersection" : [ "34" ],
-    "attributes" : [ "intersection" ],
-    "id" : "126",
-    "superClasses" : [ "34" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "127",
-    "label" : {
-      "IRI-based" : "id",
-      "en" : "id"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "130",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#color",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "133",
-    "label" : {
-      "IRI-based" : "color",
-      "en" : "color"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "135",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "RecordWithPickupInformation"
-    },
-    "subClasses" : [ "54", "61", "64", "4", "9", "12" ],
-    "id" : "5"
-  }, {
-    "instances" : 0,
-    "union" : [ "9", "12" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "137"
-  }, {
-    "instances" : 0,
-    "union" : [ "9", "12" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "140"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#dateType",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "143",
-    "label" : {
-      "IRI-based" : "dateType",
-      "en" : "date"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#BoardingArea",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "BoardingArea"
-    },
-    "intersection" : [ "56" ],
-    "attributes" : [ "intersection" ],
-    "id" : "68",
-    "superClasses" : [ "20" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "146",
-    "label" : {
-      "IRI-based" : "time",
-      "en" : "time"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#dateType",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "149",
-    "label" : {
-      "IRI-based" : "dateType",
-      "en" : "date"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "66",
-    "label" : {
-      "IRI-based" : "time",
-      "en" : "time"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#timezone",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "154",
-    "label" : {
-      "IRI-based" : "timezone",
-      "en" : "timezone"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#url",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "157",
-    "label" : {
-      "IRI-based" : "url",
-      "en" : "url"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "160",
-    "label" : {
-      "IRI-based" : "time",
-      "en" : "time"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "162",
-    "label" : {
-      "IRI-based" : "id",
-      "en" : "id"
-    }
-  }, {
-    "instances" : 0,
-    "union" : [ "28", "9" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "164"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopLocation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "StopLocation"
-    },
-    "intersection" : [ "21", "145" ],
-    "attributes" : [ "intersection" ],
-    "id" : "7",
-    "superClasses" : [ "21", "145" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceInheritingAccessibilityFromStation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "EntranceInheritingAccessibilityFromStation"
-    },
-    "intersection" : [ "77" ],
-    "attributes" : [ "intersection" ],
-    "id" : "165",
-    "superClasses" : [ "25", "77" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#url",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "168",
-    "label" : {
-      "IRI-based" : "url",
-      "en" : "url"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "171",
-    "label" : {
-      "IRI-based" : "id",
-      "en" : "id"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#language_code",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "173",
-    "label" : {
-      "IRI-based" : "language_code",
-      "en" : "language code"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "176",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#phone_number",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "179",
-    "label" : {
-      "IRI-based" : "phone_number",
-      "en" : "phone number"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#FunicularRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "FunicularRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "41",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#email",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "51",
-    "label" : {
-      "IRI-based" : "email",
-      "en" : "email"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithCEMVSupport",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "AgencyWithCEMVSupport"
-    },
-    "intersection" : [ "28" ],
-    "attributes" : [ "intersection" ],
-    "id" : "129",
-    "superClasses" : [ "28" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVInformation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "RouteWithNoCEMVInformation"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "32",
-    "superClasses" : [ "18", "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneWheelchairSpace",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TripWithAtLeastOneWheelchairSpace"
-    },
-    "intersection" : [ "34" ],
-    "attributes" : [ "intersection" ],
-    "id" : "156",
-    "superClasses" : [ "34" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "RecordWithCEMVInformation"
-    },
-    "subClasses" : [ "17", "23", "28", "32" ],
-    "id" : "18"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#FerryRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "FerryRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "45",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Location",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Location"
-    },
-    "id" : "284"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#SubwayRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "SubwayRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "47",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSaturday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceAvailableSaturday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "209",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "AerialLiftRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "40",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceWithNoAccessiblePathToPlatforms",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "EntranceWithNoAccessiblePathToPlatforms"
-    },
-    "intersection" : [ "77" ],
-    "attributes" : [ "intersection" ],
-    "id" : "148",
-    "superClasses" : [ "77", "30" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TramRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TramRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "49",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopTime",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "StopTime"
-    },
-    "id" : "12",
-    "superClasses" : [ "5" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Platform",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Platform"
-    },
-    "subClasses" : [ "235", "238" ],
-    "intersection" : [ "20", "145" ],
-    "attributes" : [ "intersection" ],
-    "id" : "1",
-    "superClasses" : [ "20", "145" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#CalendarService",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "CalendarService"
-    },
-    "subClasses" : [ "242", "245", "214", "88", "220", "224", "227", "230", "198", "201", "123", "206", "209", "183" ],
-    "id" : "15",
-    "superClasses" : [ "186" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#CableTramRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "CableTramRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "43",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Service",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Service"
-    },
-    "subClasses" : [ "14", "15" ],
-    "id" : "186"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentStop",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ParentStop"
-    },
-    "intersection" : [ "56" ],
-    "attributes" : [ "intersection" ],
-    "id" : "139",
-    "superClasses" : [ "56" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSunday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceAvailableSunday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "245",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Shape",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Shape"
-    },
-    "id" : "39"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Trip",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Trip"
-    },
-    "subClasses" : [ "126", "193", "167", "170", "89", "175", "178", "33", "156", "159", "52" ],
-    "id" : "34",
-    "superClasses" : [ "132" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#NoContinuousStoppingPickup",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "NoContinuousStoppingPickup"
-    },
-    "id" : "54",
-    "superClasses" : [ "5" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ContinuousStoppingPickup",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ContinuousStoppingPickup"
-    },
-    "id" : "61",
-    "superClasses" : [ "5" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoCarsAllowedInformation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TripWithNoCarsAllowedInformation"
-    },
-    "intersection" : [ "34" ],
-    "attributes" : [ "intersection" ],
-    "id" : "159",
-    "superClasses" : [ "34" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Stop",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Stop"
-    },
-    "subClasses" : [ "20", "21", "139", "142", "145" ],
-    "id" : "56",
-    "superClasses" : [ "132" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ChildStopWithNoAccessiblePathFromOutsideStation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ChildStopWithNoAccessiblePathFromOutsideStation"
-    },
-    "subClasses" : [ "148" ],
-    "intersection" : [ "20" ],
-    "attributes" : [ "intersection" ],
-    "id" : "30",
-    "superClasses" : [ "20" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Agency",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Agency"
-    },
-    "subClasses" : [ "151", "153", "129" ],
-    "id" : "28",
-    "superClasses" : [ "18" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionB",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TripInDirectionB"
-    },
-    "intersection" : [ "34" ],
-    "attributes" : [ "intersection" ],
-    "id" : "175",
-    "superClasses" : [ "34" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionA",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TripInDirectionA"
-    },
-    "intersection" : [ "34" ],
-    "attributes" : [ "intersection" ],
-    "id" : "178",
-    "superClasses" : [ "34" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "RecordWithAccessibilityInformation"
-    },
-    "subClasses" : [ "34", "56" ],
-    "id" : "132"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVSupport",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "RouteWithNoCEMVSupport"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "17",
-    "superClasses" : [ "18", "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "CalendarDateService"
-    },
-    "id" : "14",
-    "superClasses" : [ "186" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TrolleybusRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "44",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "EntranceOrExit"
-    },
-    "subClasses" : [ "148", "165", "240" ],
-    "intersection" : [ "56" ],
-    "attributes" : [ "intersection" ],
-    "id" : "77",
-    "superClasses" : [ "20" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableMonday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceAvailableMonday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "227",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Level",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Level"
-    },
-    "id" : "287"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#Station",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Station"
-    },
-    "intersection" : [ "56" ],
-    "attributes" : [ "intersection" ],
-    "id" : "2",
-    "superClasses" : [ "21" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopAccessibleViaStationOnly",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "StopAccessibleViaStationOnly"
-    },
-    "intersection" : [ "20", "145" ],
-    "attributes" : [ "intersection" ],
-    "id" : "238",
-    "superClasses" : [ "142", "1" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSaturday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceNotAvailableSaturday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "224",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "OrphanStop"
-    },
-    "subClasses" : [ "212", "2", "7", "216", "211" ],
-    "intersection" : [ "56" ],
-    "attributes" : [ "intersection" ],
-    "id" : "21",
-    "superClasses" : [ "56" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#RailRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "RailRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "48",
-    "superClasses" : [ "9" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableFriday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceNotAvailableFriday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "220",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableTuesday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceAvailableTuesday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "183",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ChildStopInheritingAccessibilityFromParent",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ChildStopInheritingAccessibilityFromParent"
-    },
-    "subClasses" : [ "165" ],
-    "intersection" : [ "20" ],
-    "attributes" : [ "intersection" ],
-    "id" : "25",
-    "superClasses" : [ "20" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#GenericNode",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "GenericNode"
-    },
-    "intersection" : [ "56" ],
-    "attributes" : [ "intersection" ],
-    "id" : "59",
-    "superClasses" : [ "20" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableFriday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceAvailableFriday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "198",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#LocationGroup",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "LocationGroup"
-    },
-    "id" : "290"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithNoCEMVInformation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "AgencyWithNoCEMVInformation"
-    },
-    "intersection" : [ "28" ],
-    "attributes" : [ "intersection" ],
-    "id" : "151",
-    "superClasses" : [ "28" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithoutCEMVSupport",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "AgencyWithoutCEMVSupport"
-    },
-    "intersection" : [ "28" ],
-    "attributes" : [ "intersection" ],
-    "id" : "153",
-    "superClasses" : [ "28" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopWithStopAccessInformation",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "StopWithStopAccessInformation"
-    },
-    "subClasses" : [ "235", "238" ],
-    "id" : "142",
-    "superClasses" : [ "56" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#MonorailRoute",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "MonorailRoute"
-    },
-    "intersection" : [ "9" ],
-    "attributes" : [ "intersection" ],
-    "id" : "46",
-    "superClasses" : [ "9" ]
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
     "id" : "103",
@@ -1434,28 +763,7 @@
     }
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "122",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "395",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "398",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "195",
+    "id" : "104",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
@@ -1463,60 +771,756 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "233",
+    "id" : "107",
     "label" : {
       "undefined" : "Thing"
     }
   }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "407",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "269",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "408",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "281",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "80",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithNoAccessibilityInformation",
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableTuesday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "ParentlessStopWithNoAccessibilityInformation"
+      "IRI-based" : "ServiceNotAvailableTuesday"
     },
-    "intersection" : [ "21" ],
+    "intersection" : [ "80" ],
     "attributes" : [ "intersection" ],
-    "id" : "211",
-    "superClasses" : [ "21" ]
+    "id" : "111",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneBicycleSpace",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TripWithAtLeastOneBicycleSpace"
+    },
+    "intersection" : [ "28" ],
+    "attributes" : [ "intersection" ],
+    "id" : "114",
+    "superClasses" : [ "28" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#language_code",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "115",
+    "label" : {
+      "IRI-based" : "language_code",
+      "en" : "language code"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "118",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#phone_number",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "121",
+    "label" : {
+      "IRI-based" : "phone_number",
+      "en" : "phone number"
+    }
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#timezone",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "124",
+    "label" : {
+      "IRI-based" : "timezone",
+      "en" : "timezone"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RecordWithPickupInformation"
+    },
+    "subClasses" : [ "19", "23", "26", "60" ],
+    "id" : "20"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#BoardingArea",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "BoardingArea"
+    },
+    "intersection" : [ "51" ],
+    "attributes" : [ "intersection" ],
+    "id" : "16",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#email",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "email",
+      "en" : "email"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#url",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "139",
+    "label" : {
+      "IRI-based" : "url",
+      "en" : "url"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "142",
+    "label" : {
+      "IRI-based" : "id",
+      "en" : "id"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopLocation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StopLocation"
+    },
+    "intersection" : [ "133", "141" ],
+    "attributes" : [ "intersection" ],
+    "id" : "12",
+    "superClasses" : [ "141" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceInheritingAccessibilityFromStation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "EntranceInheritingAccessibilityFromStation"
+    },
+    "intersection" : [ "1" ],
+    "attributes" : [ "intersection" ],
+    "id" : "157",
+    "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#FunicularRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "FunicularRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "39",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithCEMVSupport",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AgencyWithCEMVSupport"
+    },
+    "intersection" : [ "36" ],
+    "attributes" : [ "intersection" ],
+    "id" : "201",
+    "superClasses" : [ "202" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVInformation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RouteWithNoCEMVInformation"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "177",
+    "superClasses" : [ "202" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneWheelchairSpace",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TripWithAtLeastOneWheelchairSpace"
+    },
+    "intersection" : [ "28" ],
+    "attributes" : [ "intersection" ],
+    "id" : "128",
+    "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RecordWithCEMVInformation"
+    },
+    "subClasses" : [ "236", "239", "178", "201", "211", "177" ],
+    "id" : "202"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#FerryRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "FerryRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "44",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Location",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Location",
+      "en" : "Location"
+    },
+    "comment" : {
+      "en" : "A geographical place, area, or point of interest relevant to transport operations or passenger movements."
+    },
+    "id" : "282"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#SubwayRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SubwayRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "4",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSaturday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceAvailableSaturday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "190",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AerialLiftRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "38",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceWithNoAccessiblePathToPlatforms",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "EntranceWithNoAccessiblePathToPlatforms"
+    },
+    "intersection" : [ "1" ],
+    "attributes" : [ "intersection" ],
+    "id" : "123",
+    "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TramRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TramRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "45",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopTime",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StopTime",
+      "en" : "StopTime"
+    },
+    "comment" : {
+      "en" : "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."
+    },
+    "id" : "31"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Platform",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Platform"
+    },
+    "intersection" : [ "10", "141" ],
+    "attributes" : [ "intersection" ],
+    "id" : "2",
+    "superClasses" : [ "141" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#CalendarService",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CalendarService",
+      "en" : "CalendarService"
+    },
+    "subClasses" : [ "197", "194", "165", "79", "182", "191", "186", "187", "180", "184", "111", "166", "190", "159" ],
+    "comment" : {
+      "en" : "A regularly recurring service defined by a pattern of operation across days of the week within a specified date range."
+    },
+    "id" : "80",
+    "superClasses" : [ "163" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#CableTramRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CableTramRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "42",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Service",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Service",
+      "en" : "Service"
+    },
+    "subClasses" : [ "162", "80" ],
+    "comment" : {
+      "en" : "A specification of the dates and times on which transport operations are available to passengers."
+    },
+    "id" : "163"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentStop",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ParentStop"
+    },
+    "intersection" : [ "51" ],
+    "attributes" : [ "intersection" ],
+    "id" : "136",
+    "superClasses" : [ "51" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSunday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceAvailableSunday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "194",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Shape",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Shape",
+      "en" : "Shape"
+    },
+    "comment" : {
+      "en" : "A geometric representation of the physical path travelled by a transport service."
+    },
+    "id" : "34"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServicedAdded",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServicedAdded"
+    },
+    "intersection" : [ "162" ],
+    "attributes" : [ "intersection" ],
+    "id" : "169",
+    "superClasses" : [ "162" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Trip",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Trip",
+      "en" : "Trip"
+    },
+    "subClasses" : [ "114", "147", "151", "81", "149", "153", "27", "126" ],
+    "comment" : {
+      "en" : "A specific vehicle journey that operates according to a defined route and service schedule."
+    },
+    "id" : "28"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#NoContinuousStoppingPickup",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NoContinuousStoppingPickup"
+    },
+    "id" : "19",
+    "superClasses" : [ "20" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ContinuousStoppingPickup",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ContinuousStoppingPickup"
+    },
+    "id" : "23",
+    "superClasses" : [ "20" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoCarsAllowedInformation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TripWithNoCarsAllowedInformation"
+    },
+    "intersection" : [ "28" ],
+    "attributes" : [ "intersection" ],
+    "id" : "126",
+    "superClasses" : [ "28" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Stop",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Stop",
+      "en" : "Stop"
+    },
+    "subClasses" : [ "10", "133", "136", "138", "141" ],
+    "comment" : {
+      "en" : "A passenger access point where travellers may board, alight, or transfer between transport services."
+    },
+    "id" : "51"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ChildStopWithNoAccessiblePathFromOutsideStation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ChildStopWithNoAccessiblePathFromOutsideStation"
+    },
+    "intersection" : [ "10" ],
+    "attributes" : [ "intersection" ],
+    "id" : "219",
+    "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Agency",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Agency",
+      "en" : "Agency"
+    },
+    "comment" : {
+      "en" : "An organisation responsible for planning, operating, or managing one or more public transport services."
+    },
+    "id" : "36"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionB",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TripInDirectionB"
+    },
+    "intersection" : [ "28" ],
+    "attributes" : [ "intersection" ],
+    "id" : "149",
+    "superClasses" : [ "28" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionA",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TripInDirectionA"
+    },
+    "intersection" : [ "28" ],
+    "attributes" : [ "intersection" ],
+    "id" : "153",
+    "superClasses" : [ "28" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RecordWithAccessibilityInformation"
+    },
+    "subClasses" : [ "131", "117", "120", "123", "128", "157", "47", "206", "216", "227", "219", "205" ],
+    "id" : "48"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVSupport",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RouteWithNoCEMVSupport"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "178",
+    "superClasses" : [ "202" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CalendarDateService",
+      "en" : "CalendarDateService"
+    },
+    "subClasses" : [ "169", "170" ],
+    "comment" : {
+      "en" : "A service definition or exception that applies to one or more specific dates."
+    },
+    "id" : "162",
+    "superClasses" : [ "163" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TrolleybusRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "43",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "EntranceOrExit"
+    },
+    "intersection" : [ "51" ],
+    "attributes" : [ "intersection" ],
+    "id" : "1",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableMonday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceAvailableMonday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "186",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Level",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Level",
+      "en" : "Level"
+    },
+    "comment" : {
+      "en" : "A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure."
+    },
+    "id" : "285"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#Station",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Station"
+    },
+    "intersection" : [ "51" ],
+    "attributes" : [ "intersection" ],
+    "id" : "7",
+    "superClasses" : [ "133" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopAccessibleViaStationOnly",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StopAccessibleViaStationOnly"
+    },
+    "intersection" : [ "10", "141" ],
+    "attributes" : [ "intersection" ],
+    "id" : "392",
+    "superClasses" : [ "138" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSaturday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceNotAvailableSaturday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "191",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "OrphanStop"
+    },
+    "subClasses" : [ "7" ],
+    "intersection" : [ "51" ],
+    "attributes" : [ "intersection" ],
+    "id" : "133",
+    "superClasses" : [ "51" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#RailRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RailRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "40",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableFriday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceNotAvailableFriday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "182",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableTuesday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceAvailableTuesday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "159",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ChildStopInheritingAccessibilityFromParent",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ChildStopInheritingAccessibilityFromParent"
+    },
+    "intersection" : [ "10" ],
+    "attributes" : [ "intersection" ],
     "id" : "117",
+    "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServicedRemoved",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServicedRemoved"
+    },
+    "intersection" : [ "162" ],
+    "attributes" : [ "intersection" ],
+    "id" : "170",
+    "superClasses" : [ "162" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#GenericNode",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "GenericNode"
+    },
+    "intersection" : [ "51" ],
+    "attributes" : [ "intersection" ],
+    "id" : "9",
+    "superClasses" : [ "10" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableFriday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceAvailableFriday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "180",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#LocationGroup",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "LocationGroup",
+      "en" : "LocationGroup"
+    },
+    "comment" : {
+      "en" : "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."
+    },
+    "id" : "288"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithNoCEMVInformation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AgencyWithNoCEMVInformation"
+    },
+    "intersection" : [ "36" ],
+    "attributes" : [ "intersection" ],
+    "id" : "236",
+    "superClasses" : [ "202" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithoutCEMVSupport",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AgencyWithoutCEMVSupport"
+    },
+    "intersection" : [ "36" ],
+    "attributes" : [ "intersection" ],
+    "id" : "239",
+    "superClasses" : [ "202" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopWithStopAccessInformation",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StopWithStopAccessInformation"
+    },
+    "subClasses" : [ "404", "392" ],
+    "id" : "138",
+    "superClasses" : [ "51" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#MonorailRoute",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MonorailRoute"
+    },
+    "intersection" : [ "5" ],
+    "attributes" : [ "intersection" ],
+    "id" : "46",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#latitude",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "408",
+    "label" : {
+      "IRI-based" : "latitude"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#longitude",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "384",
+    "label" : {
+      "IRI-based" : "longitude"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "390",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "409",
+    "label" : {
+      "IRI-based" : "nonNegativeInteger"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#timezone",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "106",
     "label" : {
       "IRI-based" : "timezone",
       "en" : "timezone"
@@ -1524,7 +1528,7 @@
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "57",
+    "id" : "52",
     "label" : {
       "IRI-based" : "url",
       "en" : "url"
@@ -1532,20 +1536,11 @@
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "125",
+    "id" : "113",
     "label" : {
       "IRI-based" : "text",
       "en" : "text"
     }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForContinuousStoppingPickup",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "AgencyCoordinationRequiredForContinuousStoppingPickup"
-    },
-    "id" : "64",
-    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1573,139 +1568,33 @@
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "105",
-    "label" : {
-      "IRI-based" : "id",
-      "en" : "id"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "369",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "372",
-    "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoBicycleSpaces",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TripWithNoBicycleSpaces"
-    },
-    "intersection" : [ "34" ],
-    "attributes" : [ "intersection" ],
-    "id" : "193",
-    "superClasses" : [ "34" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "389",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "410",
     "label" : {
-      "IRI-based" : "nonNegativeInteger"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSunday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ServiceNotAvailableSunday"
-    },
-    "intersection" : [ "15" ],
-    "attributes" : [ "intersection" ],
-    "id" : "201",
-    "superClasses" : [ "15" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#dateType",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "380",
-    "label" : {
-      "IRI-based" : "dateType",
-      "en" : "date"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "120",
-    "label" : {
-      "IRI-based" : "time",
-      "en" : "time"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "392",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "387",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "385",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "415",
-    "label" : {
       "IRI-based" : "id",
       "en" : "id"
     }
   }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#latitude",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "416",
-    "label" : {
-      "IRI-based" : "latitude"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#longitude",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "383",
-    "label" : {
-      "IRI-based" : "longitude"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableThursday",
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithNoAccessibilityInformation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "ServiceAvailableThursday"
+      "IRI-based" : "ParentlessStopWithNoAccessibilityInformation"
     },
-    "intersection" : [ "15" ],
+    "intersection" : [ "133" ],
     "attributes" : [ "intersection" ],
-    "id" : "242",
-    "superClasses" : [ "15" ]
+    "id" : "205",
+    "superClasses" : [ "48" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "417",
+    "id" : "400",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "411",
     "label" : {
       "IRI-based" : "decimal"
     }
@@ -1718,55 +1607,73 @@
       "en" : "id"
     }
   }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForContinuousStoppingPickup",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "AgencyCoordinationRequiredForContinuousStoppingPickup"
+    },
+    "id" : "26",
+    "superClasses" : [ "20" ]
+  }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#nonNegativeFloat",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "253",
+    "id" : "250",
     "label" : {
       "IRI-based" : "nonNegativeFloat",
       "en" : "non-negative float"
     }
   }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopDirectlyAccessibleFromStreet",
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#dateType",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "381",
+    "label" : {
+      "IRI-based" : "dateType",
+      "en" : "date"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "109",
+    "label" : {
+      "IRI-based" : "time",
+      "en" : "time"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "394",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "388",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "386",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoBicycleSpaces",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "StopDirectlyAccessibleFromStreet"
+      "IRI-based" : "TripWithNoBicycleSpaces"
     },
-    "intersection" : [ "20", "145" ],
+    "intersection" : [ "28" ],
     "attributes" : [ "intersection" ],
-    "id" : "235",
-    "superClasses" : [ "142", "1" ]
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "405",
-    "label" : {
-      "IRI-based" : "id",
-      "en" : "id"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "427",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "429",
-    "label" : {
-      "IRI-based" : "text",
-      "en" : "text"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "283",
-    "label" : {
-      "IRI-based" : "nonNegativeInteger"
-    }
+    "id" : "147",
+    "superClasses" : [ "28" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#color",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1778,17 +1685,177 @@
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "id" : "247",
+    "id" : "243",
     "label" : {
       "IRI-based" : "url",
       "en" : "url"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "400",
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSunday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
     "label" : {
-      "IRI-based" : "decimal"
+      "IRI-based" : "ServiceNotAvailableSunday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "184",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "364",
+    "label" : {
+      "IRI-based" : "id",
+      "en" : "id"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "415",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#color",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "260",
+    "label" : {
+      "IRI-based" : "color",
+      "en" : "color"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "248",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "406",
+    "label" : {
+      "IRI-based" : "id",
+      "en" : "id"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "419",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#text",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "420",
+    "label" : {
+      "IRI-based" : "text",
+      "en" : "text"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "281",
+    "label" : {
+      "IRI-based" : "nonNegativeInteger"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableThursday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ServiceAvailableThursday"
+    },
+    "intersection" : [ "80" ],
+    "attributes" : [ "intersection" ],
+    "id" : "197",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "421",
+    "label" : {
+      "IRI-based" : "time",
+      "en" : "time"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#dateType",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "200",
+    "label" : {
+      "IRI-based" : "dateType",
+      "en" : "date"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "58",
+    "label" : {
+      "IRI-based" : "time",
+      "en" : "time"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#StopDirectlyAccessibleFromStreet",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "StopDirectlyAccessibleFromStreet"
+    },
+    "intersection" : [ "10", "141" ],
+    "attributes" : [ "intersection" ],
+    "id" : "404",
+    "superClasses" : [ "138" ]
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#url",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "262",
+    "label" : {
+      "IRI-based" : "url",
+      "en" : "url"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#time",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "376",
+    "label" : {
+      "IRI-based" : "time",
+      "en" : "time"
+    }
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#id",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "433",
+    "label" : {
+      "IRI-based" : "id",
+      "en" : "id"
+    }
+  }, {
+    "instances" : 0,
+    "union" : [ "36", "5" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "426"
+  }, {
+    "instances" : 0,
+    "union" : [ "5", "31" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "279"
+  }, {
+    "instances" : 0,
+    "union" : [ "5", "31" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "296"
+  }, {
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#dateType",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "id" : "371",
+    "label" : {
+      "IRI-based" : "dateType",
+      "en" : "date"
     }
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ChildStopWithAccessiblePathFromOutsideStation",
@@ -1797,11 +1864,10 @@
     "label" : {
       "IRI-based" : "ChildStopWithAccessiblePathFromOutsideStation"
     },
-    "subClasses" : [ "240" ],
-    "intersection" : [ "20" ],
+    "intersection" : [ "10" ],
     "attributes" : [ "intersection" ],
-    "id" : "26",
-    "superClasses" : [ "20" ]
+    "id" : "216",
+    "superClasses" : [ "48" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoCarSpaces",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1809,10 +1875,10 @@
     "label" : {
       "IRI-based" : "TripWithNoCarSpaces"
     },
-    "intersection" : [ "34" ],
+    "intersection" : [ "28" ],
     "attributes" : [ "intersection" ],
-    "id" : "167",
-    "superClasses" : [ "34" ]
+    "id" : "151",
+    "superClasses" : [ "28" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceWithWheelchairAccessibility",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1820,10 +1886,10 @@
     "label" : {
       "IRI-based" : "EntranceWithWheelchairAccessibility"
     },
-    "intersection" : [ "77" ],
+    "intersection" : [ "1" ],
     "attributes" : [ "intersection" ],
-    "id" : "240",
-    "superClasses" : [ "77", "26" ]
+    "id" : "227",
+    "superClasses" : [ "48" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoWheelchairAccessibilityInformation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1831,10 +1897,10 @@
     "label" : {
       "IRI-based" : "TripWithNoWheelchairAccessibilityInformation"
     },
-    "intersection" : [ "34" ],
+    "intersection" : [ "28" ],
     "attributes" : [ "intersection" ],
-    "id" : "170",
-    "superClasses" : [ "34" ]
+    "id" : "131",
+    "superClasses" : [ "48" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithPartialWheelchairAccessibility",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1842,10 +1908,10 @@
     "label" : {
       "IRI-based" : "ParentlessStopWithPartialWheelchairAccessibility"
     },
-    "intersection" : [ "21" ],
+    "intersection" : [ "133" ],
     "attributes" : [ "intersection" ],
-    "id" : "216",
-    "superClasses" : [ "21" ]
+    "id" : "206",
+    "superClasses" : [ "48" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableMonday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1853,10 +1919,10 @@
     "label" : {
       "IRI-based" : "ServiceNotAvailableMonday"
     },
-    "intersection" : [ "15" ],
+    "intersection" : [ "80" ],
     "attributes" : [ "intersection" ],
-    "id" : "230",
-    "superClasses" : [ "15" ]
+    "id" : "187",
+    "superClasses" : [ "80" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForContinuousStoppingPickup",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1864,8 +1930,8 @@
     "label" : {
       "IRI-based" : "DriverCoordinationRequiredForContinuousStoppingPickup"
     },
-    "id" : "4",
-    "superClasses" : [ "5" ]
+    "id" : "60",
+    "superClasses" : [ "20" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableWednesday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1873,18 +1939,22 @@
     "label" : {
       "IRI-based" : "ServiceAvailableWednesday"
     },
-    "intersection" : [ "15" ],
+    "intersection" : [ "80" ],
     "attributes" : [ "intersection" ],
-    "id" : "214",
-    "superClasses" : [ "15" ]
+    "id" : "165",
+    "superClasses" : [ "80" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#BookingRule",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
     "label" : {
-      "IRI-based" : "BookingRule"
+      "IRI-based" : "BookingRule",
+      "en" : "BookingRule"
     },
-    "id" : "37"
+    "comment" : {
+      "en" : "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."
+    },
+    "id" : "32"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithNoWheelchairAccessibility",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1892,10 +1962,10 @@
     "label" : {
       "IRI-based" : "ParentlessStopWithNoWheelchairAccessibility"
     },
-    "intersection" : [ "21" ],
+    "intersection" : [ "133" ],
     "attributes" : [ "intersection" ],
-    "id" : "212",
-    "superClasses" : [ "21" ]
+    "id" : "120",
+    "superClasses" : [ "48" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#RouteWithCEMVSupport",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1903,10 +1973,10 @@
     "label" : {
       "IRI-based" : "RouteWithCEMVSupport"
     },
-    "intersection" : [ "9" ],
+    "intersection" : [ "5" ],
     "attributes" : [ "intersection" ],
-    "id" : "23",
-    "superClasses" : [ "18", "9" ]
+    "id" : "211",
+    "superClasses" : [ "202" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1914,11 +1984,11 @@
     "label" : {
       "IRI-based" : "StopOrPlatform"
     },
-    "subClasses" : [ "7", "1" ],
-    "intersection" : [ "56" ],
+    "subClasses" : [ "12", "2" ],
+    "intersection" : [ "51" ],
     "attributes" : [ "intersection" ],
-    "id" : "145",
-    "superClasses" : [ "56" ]
+    "id" : "141",
+    "superClasses" : [ "51" ]
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableWednesday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -1926,10 +1996,10 @@
     "label" : {
       "IRI-based" : "ServiceNotAvailableWednesday"
     },
-    "intersection" : [ "15" ],
+    "intersection" : [ "80" ],
     "attributes" : [ "intersection" ],
-    "id" : "206",
-    "superClasses" : [ "15" ]
+    "id" : "166",
+    "superClasses" : [ "80" ]
   } ],
   "property" : [ {
     "id" : "0",
@@ -1944,19 +2014,25 @@
     "id" : "8",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "10",
-    "type" : "owl:disjointWith"
-  }, {
     "id" : "11",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "13",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "16",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "19",
+    "id" : "14",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "15",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "17",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "21",
     "type" : "owl:disjointWith"
   }, {
     "id" : "22",
@@ -1965,59 +2041,68 @@
     "id" : "24",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "27",
+    "id" : "25",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "29",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "31",
-    "type" : "rdfs:SubClassOf"
+    "id" : "30",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "33",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "35",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
-    "id" : "36",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "38",
-    "type" : "owl:objectProperty"
+    "id" : "49",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "50",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "53",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "54",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "55",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "58",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "60",
+    "id" : "56",
     "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "57",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "59",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "62",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "63",
-    "type" : "rdfs:SubClassOf"
+    "id" : "64",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "65",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "66",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "67",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "68",
     "type" : "owl:disjointWith"
   }, {
     "id" : "69",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "70",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "71",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "72",
     "type" : "owl:disjointWith"
@@ -2034,163 +2119,145 @@
     "id" : "76",
     "type" : "owl:disjointWith"
   }, {
+    "id" : "77",
+    "type" : "rdfs:SubClassOf"
+  }, {
     "id" : "78",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "79",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "81",
     "type" : "owl:disjointWith"
-  }, {
-    "id" : "82",
-    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "83",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "84",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "85",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "86",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "87",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "90",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "91",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "92",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "93",
-    "type" : "rdfs:SubClassOf"
-  }, {
     "id" : "94",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "95",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "96",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "97",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "98",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "99",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "100",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "101",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "102",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "104",
+    "id" : "105",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "106",
-    "type" : "rdfs:SubClassOf"
+    "id" : "108",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "112",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "116",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "119",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "121",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "124",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "128",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "131",
+    "id" : "119",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "122",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "125",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "127",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "130",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "132",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "134",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "135",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "136",
+    "id" : "137",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "138",
+    "id" : "140",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "141",
+    "id" : "143",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "144",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "145",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "147",
+    "id" : "146",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "148",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "150",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "152",
     "type" : "rdfs:SubClassOf"
   }, {
+    "id" : "154",
+    "type" : "owl:disjointWith"
+  }, {
     "id" : "155",
     "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "156",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "158",
     "type" : "rdfs:SubClassOf"
   }, {
+    "id" : "160",
+    "type" : "owl:disjointWith"
+  }, {
     "id" : "161",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "163",
+    "id" : "164",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "167",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "166",
-    "type" : "rdfs:SubClassOf"
+    "id" : "168",
+    "type" : "owl:disjointWith"
   }, {
-    "id" : "169",
+    "id" : "171",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "172",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "173",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "174",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "175",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "177",
-    "type" : "rdfs:SubClassOf"
+    "id" : "176",
+    "type" : "owl:disjointWith"
   }, {
-    "id" : "180",
+    "id" : "179",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "181",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "182",
+    "id" : "183",
     "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "184",
-    "type" : "owl:disjointWith"
   }, {
     "id" : "185",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "187",
     "type" : "owl:disjointWith"
   }, {
     "id" : "188",
@@ -2199,32 +2266,23 @@
     "id" : "189",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "190",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "191",
-    "type" : "owl:disjointWith"
-  }, {
     "id" : "192",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "194",
-    "type" : "owl:datatypeProperty"
+    "id" : "193",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "195",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "196",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "198",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "197",
-    "type" : "rdfs:SubClassOf"
-  }, {
     "id" : "199",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "200",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "202",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "203",
     "type" : "rdfs:SubClassOf"
@@ -2232,19 +2290,25 @@
     "id" : "204",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "205",
+    "id" : "207",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "207",
+    "id" : "208",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "208",
+    "id" : "209",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "210",
     "type" : "owl:disjointWith"
   }, {
+    "id" : "212",
+    "type" : "rdfs:SubClassOf"
+  }, {
     "id" : "213",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "214",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "215",
@@ -2256,28 +2320,34 @@
     "id" : "218",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "219",
+    "id" : "220",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "221",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "222",
-    "type" : "owl:disjointWith"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "223",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "224",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "225",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "226",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "228",
+    "id" : "226",
     "type" : "owl:disjointWith"
   }, {
+    "id" : "228",
+    "type" : "rdfs:SubClassOf"
+  }, {
     "id" : "229",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "230",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "231",
@@ -2286,44 +2356,53 @@
     "id" : "232",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "234",
+    "id" : "233",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "236",
+    "id" : "234",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "237",
+    "id" : "235",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "239",
+    "id" : "237",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "238",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "240",
     "type" : "owl:disjointWith"
   }, {
     "id" : "241",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "243",
-    "type" : "owl:disjointWith"
+    "id" : "242",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "244",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "245",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "246",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "248",
     "type" : "owl:disjointWith"
+  }, {
+    "id" : "247",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "249",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "250",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "251",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "252",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "253",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "254",
     "type" : "owl:disjointWith"
@@ -2341,19 +2420,13 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "259",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "260",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "261",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "262",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "263",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "264",
     "type" : "owl:disjointWith"
@@ -2365,10 +2438,13 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "267",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "268",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "269",
+    "type" : "owl:disjointWith"
   }, {
     "id" : "270",
     "type" : "owl:disjointWith"
@@ -2392,30 +2468,30 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "277",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "278",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "279",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "280",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "282",
-    "type" : "owl:datatypeProperty"
+    "id" : "283",
+    "type" : "owl:disjointWith"
   }, {
-    "id" : "285",
+    "id" : "284",
     "type" : "owl:disjointWith"
   }, {
     "id" : "286",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "288",
+    "id" : "287",
     "type" : "owl:disjointWith"
   }, {
     "id" : "289",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "290",
     "type" : "owl:disjointWith"
   }, {
     "id" : "291",
@@ -2431,13 +2507,10 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "295",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "296",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "297",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "298",
     "type" : "owl:disjointWith"
@@ -2479,9 +2552,6 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "311",
-    "type" : "owl:disjointWith"
-  }, {
-    "id" : "312",
     "type" : "owl:objectProperty"
   }, {
     "id" : "313",
@@ -2622,9 +2692,6 @@
     "id" : "363",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "364",
-    "type" : "owl:disjointWith"
-  }, {
     "id" : "365",
     "type" : "owl:disjointWith"
   }, {
@@ -2635,12 +2702,15 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "368",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "369",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "370",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "371",
+    "id" : "372",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "373",
@@ -2652,9 +2722,6 @@
     "id" : "375",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "376",
-    "type" : "owl:disjointWith"
-  }, {
     "id" : "377",
     "type" : "owl:disjointWith"
   }, {
@@ -2662,39 +2729,42 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "379",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
-    "id" : "381",
-    "type" : "owl:objectProperty"
+    "id" : "380",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "382",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "383",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "384",
+    "id" : "385",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "386",
+    "id" : "387",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "388",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "390",
+    "id" : "389",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "391",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "393",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "394",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "396",
+    "id" : "395",
     "type" : "owl:objectProperty"
   }, {
+    "id" : "396",
+    "type" : "owl:datatypeProperty"
+  }, {
     "id" : "397",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "398",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "399",
@@ -2709,20 +2779,14 @@
     "id" : "403",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "404",
+    "id" : "405",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "406",
+    "id" : "407",
     "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "409",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "411",
-    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "412",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "413",
     "type" : "rdfs:SubClassOf"
@@ -2730,35 +2794,35 @@
     "id" : "414",
     "type" : "rdfs:SubClassOf"
   }, {
+    "id" : "416",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "417",
+    "type" : "rdfs:SubClassOf"
+  }, {
     "id" : "418",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "419",
+    "id" : "422",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "420",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "421",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "422",
-    "type" : "owl:datatypeProperty"
-  }, {
     "id" : "423",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "424",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "425",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
-    "id" : "426",
-    "type" : "rdfs:SubClassOf"
+    "id" : "427",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "428",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "429",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "430",
     "type" : "rdfs:SubClassOf"
@@ -2769,32 +2833,32 @@
     "id" : "432",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "433",
-    "type" : "rdfs:SubClassOf"
-  }, {
     "id" : "434",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "435",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "436",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "437",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "438",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "312",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "439",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "440",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "441",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "442",
     "type" : "owl:datatypeProperty"
@@ -2806,13 +2870,13 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "445",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "446",
     "type" : "owl:disjointWith"
   }, {
     "id" : "447",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "448",
     "type" : "owl:disjointWith"
@@ -2824,1113 +2888,1127 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "451",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "452",
     "type" : "owl:disjointWith"
   }, {
     "id" : "453",
-    "type" : "owl:disjointWith"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "454",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "455",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "456",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "457",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "458",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "459",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "460",
     "type" : "owl:datatypeProperty"
   } ],
   "propertyAttribute" : [ {
     "range" : "2",
     "domain" : "1",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "0"
   }, {
     "range" : "5",
     "domain" : "4",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "3"
   }, {
     "range" : "7",
     "domain" : "1",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "6"
   }, {
-    "range" : "5",
+    "range" : "10",
     "domain" : "9",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "8"
+  }, {
+    "range" : "12",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "11"
+  }, {
+    "range" : "10",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "13"
+  }, {
+    "range" : "2",
+    "domain" : "9",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "14"
+  }, {
+    "range" : "10",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "15"
+  }, {
+    "range" : "7",
+    "domain" : "9",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "17"
+  }, {
+    "range" : "20",
+    "domain" : "19",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "18"
+  }, {
+    "range" : "12",
+    "domain" : "9",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "21"
+  }, {
+    "range" : "20",
+    "domain" : "23",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "22"
   }, {
     "range" : "7",
     "domain" : "2",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "10"
-  }, {
-    "range" : "5",
-    "domain" : "12",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "11"
-  }, {
-    "range" : "15",
-    "domain" : "14",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "13"
-  }, {
-    "range" : "18",
-    "domain" : "17",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "16"
-  }, {
-    "range" : "21",
-    "domain" : "20",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "19"
-  }, {
-    "range" : "18",
-    "domain" : "23",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "22"
-  }, {
-    "range" : "26",
-    "domain" : "25",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "24"
   }, {
-    "range" : "18",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "27"
-  }, {
-    "range" : "30",
-    "domain" : "25",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "29"
-  }, {
-    "range" : "18",
-    "domain" : "32",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "31"
-  }, {
-    "range" : "30",
+    "range" : "20",
     "domain" : "26",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "35"
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "25"
+  }, {
+    "range" : "12",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "29"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#pickup_booking_rule_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "37",
+    "range" : "32",
     "label" : {
       "IRI-based" : "pickup_booking_rule_id"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "object", "functional" ],
-    "id" : "36"
+    "id" : "30"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasShape",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "39",
+    "range" : "34",
     "label" : {
       "IRI-based" : "hasShape"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "object", "functional" ],
-    "id" : "38"
+    "id" : "33"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_email",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "51",
+    "range" : "37",
     "label" : {
       "IRI-based" : "agency_email",
       "en" : "agency email address"
     },
     "maxCardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "Email address actively monitored by the agency’s customer service department. This email address should be a direct contact point where transit riders can reach a customer service representative at the agency."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "50"
+    "id" : "35"
   }, {
     "range" : "5",
-    "domain" : "54",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "53"
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "49"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "57",
+    "range" : "52",
     "label" : {
       "IRI-based" : "stop_url"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
+    "id" : "50"
+  }, {
+    "range" : "12",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "53"
+  }, {
+    "range" : "5",
+    "domain" : "45",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "54"
+  }, {
+    "range" : "9",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "55"
   }, {
-    "range" : "2",
-    "domain" : "59",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "58"
-  }, {
     "range" : "5",
-    "domain" : "61",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "60"
-  }, {
-    "range" : "7",
-    "domain" : "59",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "62"
-  }, {
-    "range" : "5",
-    "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "63"
+    "domain" : "46",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "56"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#end_pickup_drop_off_window",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "66",
+    "range" : "58",
     "label" : {
       "IRI-based" : "end_pickup_drop_off_window"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
+    "id" : "57"
+  }, {
+    "range" : "60",
+    "domain" : "26",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "59"
+  }, {
+    "range" : "19",
+    "domain" : "26",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "62"
+  }, {
+    "range" : "60",
+    "domain" : "23",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "64"
+  }, {
+    "range" : "5",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "65"
   }, {
-    "range" : "59",
-    "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "19",
+    "domain" : "23",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "66"
+  }, {
+    "range" : "5",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "67"
   }, {
-    "range" : "9",
-    "domain" : "49",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "19",
+    "domain" : "60",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "68"
+  }, {
+    "range" : "5",
+    "domain" : "40",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "69"
-  }, {
-    "range" : "1",
-    "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "70"
-  }, {
-    "range" : "20",
-    "domain" : "25",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "71"
-  }, {
-    "range" : "2",
-    "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "72"
-  }, {
-    "range" : "20",
-    "domain" : "59",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "73"
-  }, {
-    "range" : "7",
-    "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "74"
-  }, {
-    "range" : "20",
-    "domain" : "1",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "75"
-  }, {
-    "range" : "59",
-    "domain" : "77",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "76"
-  }, {
-    "range" : "20",
-    "domain" : "77",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "78"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#pickup_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "80",
+    "range" : "71",
     "label" : {
       "IRI-based" : "pickup_type"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "79"
+    "id" : "70"
   }, {
     "range" : "1",
-    "domain" : "77",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "81"
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "72"
   }, {
-    "range" : "20",
-    "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "82"
+    "range" : "5",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "73"
+  }, {
+    "range" : "9",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "74"
+  }, {
+    "range" : "5",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "75"
   }, {
     "range" : "2",
-    "domain" : "77",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "83"
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "76"
   }, {
-    "range" : "20",
-    "domain" : "26",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "84"
+    "range" : "5",
+    "domain" : "43",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "77"
   }, {
     "range" : "7",
-    "domain" : "77",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "85"
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "78"
   }, {
-    "range" : "20",
-    "domain" : "30",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "86"
-  }, {
-    "range" : "1",
-    "domain" : "59",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "87"
-  }, {
-    "range" : "9",
-    "domain" : "48",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "90"
-  }, {
-    "range" : "77",
-    "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "91"
-  }, {
-    "range" : "9",
-    "domain" : "32",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "92"
-  }, {
-    "range" : "9",
-    "domain" : "41",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "93"
-  }, {
-    "range" : "9",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "94"
-  }, {
-    "range" : "9",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "95"
-  }, {
-    "range" : "9",
-    "domain" : "23",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "96"
-  }, {
-    "range" : "9",
-    "domain" : "44",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "97"
-  }, {
-    "range" : "9",
-    "domain" : "45",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "98"
-  }, {
-    "range" : "9",
-    "domain" : "46",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "99"
-  }, {
-    "range" : "9",
-    "domain" : "47",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "100"
-  }, {
-    "range" : "9",
-    "domain" : "17",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "101"
+    "range" : "23",
+    "domain" : "26",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "83"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#saturday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "103",
+    "range" : "95",
     "label" : {
       "IRI-based" : "saturday"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "102"
+    "id" : "94"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#zone_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "105",
+    "range" : "97",
     "label" : {
       "IRI-based" : "zone_id"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "104"
-  }, {
-    "range" : "9",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "106"
+    "id" : "96"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_timezone",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "117",
+    "range" : "106",
     "label" : {
       "IRI-based" : "stop_timezone"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "116"
+    "id" : "105"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#start_pickup_drop_off_window",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "120",
+    "range" : "109",
     "label" : {
       "IRI-based" : "start_pickup_drop_off_window"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "119"
+    "id" : "108"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "122",
+    "range" : "101",
     "label" : {
       "IRI-based" : "route_type"
     },
     "cardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "121"
+    "id" : "110"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#trip_headsign",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "125",
+    "range" : "113",
     "label" : {
       "IRI-based" : "trip_headsign"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "124"
+    "id" : "112"
+  }, {
+    "range" : "48",
+    "domain" : "117",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "116"
+  }, {
+    "range" : "48",
+    "domain" : "120",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "119"
+  }, {
+    "range" : "48",
+    "domain" : "123",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "122"
   }, {
     "range" : "28",
-    "domain" : "129",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "128"
+    "domain" : "126",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "125"
   }, {
-    "range" : "132",
-    "domain" : "34",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "131"
+    "range" : "47",
+    "domain" : "128",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "127"
   }, {
-    "range" : "132",
-    "domain" : "56",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "10",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "129"
+  }, {
+    "range" : "131",
+    "domain" : "128",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "130"
+  }, {
+    "range" : "51",
+    "domain" : "133",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "132"
+  }, {
+    "range" : "131",
+    "domain" : "47",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "134"
   }, {
-    "range" : "56",
-    "domain" : "21",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "136"
+    "range" : "51",
+    "domain" : "136",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "135"
   }, {
-    "range" : "56",
-    "domain" : "139",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "138"
+    "range" : "51",
+    "domain" : "138",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "137"
   }, {
-    "range" : "56",
-    "domain" : "142",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "141"
+    "range" : "51",
+    "domain" : "141",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "140"
   }, {
-    "range" : "56",
-    "domain" : "145",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "48",
+    "domain" : "131",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "143"
+  }, {
+    "range" : "27",
+    "domain" : "114",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "144"
   }, {
-    "range" : "30",
-    "domain" : "148",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "147"
+    "range" : "28",
+    "domain" : "81",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "145"
+  }, {
+    "range" : "27",
+    "domain" : "147",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "146"
   }, {
     "range" : "28",
-    "domain" : "151",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "149",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "148"
+  }, {
+    "range" : "151",
+    "domain" : "81",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "150"
   }, {
     "range" : "28",
     "domain" : "153",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "152"
   }, {
-    "range" : "34",
-    "domain" : "156",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "126",
+    "domain" : "81",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "154"
+  }, {
+    "range" : "28",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "155"
   }, {
-    "range" : "34",
+    "range" : "126",
+    "domain" : "151",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "156"
+  }, {
+    "range" : "80",
     "domain" : "159",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "158"
   }, {
-    "range" : "34",
-    "domain" : "52",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "111",
+    "domain" : "159",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "160"
+  }, {
+    "range" : "163",
+    "domain" : "162",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "161"
   }, {
-    "range" : "56",
-    "domain" : "20",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "163"
+    "range" : "166",
+    "domain" : "165",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "164"
   }, {
-    "range" : "34",
-    "domain" : "167",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "166"
+    "range" : "163",
+    "domain" : "80",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "167"
   }, {
-    "range" : "34",
-    "domain" : "170",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "169"
+    "range" : "170",
+    "domain" : "169",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "168"
   }, {
-    "range" : "34",
-    "domain" : "89",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "114",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "171"
+  }, {
+    "range" : "149",
+    "domain" : "153",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "172"
   }, {
-    "range" : "34",
-    "domain" : "175",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "147",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "173"
+  }, {
+    "range" : "147",
+    "domain" : "114",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "174"
   }, {
-    "range" : "34",
-    "domain" : "178",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "177"
+    "range" : "28",
+    "domain" : "151",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "175"
   }, {
-    "range" : "34",
-    "domain" : "33",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "180"
+    "range" : "178",
+    "domain" : "177",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "176"
   }, {
-    "range" : "159",
-    "domain" : "89",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "180",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "179"
+  }, {
+    "range" : "182",
+    "domain" : "180",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "181"
   }, {
-    "range" : "15",
-    "domain" : "183",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "182"
+    "range" : "80",
+    "domain" : "184",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "183"
   }, {
-    "range" : "159",
-    "domain" : "167",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "184"
-  }, {
-    "range" : "186",
-    "domain" : "14",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "187",
+    "domain" : "186",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "185"
   }, {
-    "range" : "52",
-    "domain" : "156",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "187"
-  }, {
-    "range" : "186",
-    "domain" : "15",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "111",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "188"
   }, {
-    "range" : "170",
-    "domain" : "156",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "191",
+    "domain" : "190",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "189"
   }, {
-    "range" : "34",
-    "domain" : "126",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "190"
-  }, {
-    "range" : "170",
-    "domain" : "52",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "191"
-  }, {
-    "range" : "34",
-    "domain" : "193",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "166",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "192"
+  }, {
+    "range" : "184",
+    "domain" : "194",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "193"
+  }, {
+    "range" : "80",
+    "domain" : "190",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "195"
+  }, {
+    "range" : "79",
+    "domain" : "197",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "196"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#monday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "195",
+    "range" : "104",
     "label" : {
       "IRI-based" : "monday"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "194"
+    "id" : "198"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#end_date",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "149",
+    "range" : "200",
     "label" : {
       "IRI-based" : "end_date"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "196"
-  }, {
-    "range" : "15",
-    "domain" : "198",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "197"
-  }, {
-    "range" : "193",
-    "domain" : "126",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "199"
   }, {
-    "range" : "15",
-    "domain" : "201",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "200"
-  }, {
-    "range" : "33",
-    "domain" : "126",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "202"
-  }, {
-    "range" : "15",
-    "domain" : "123",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "79",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "203"
   }, {
-    "range" : "33",
-    "domain" : "193",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "206",
+    "domain" : "205",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "204"
   }, {
-    "range" : "15",
-    "domain" : "206",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "205"
-  }, {
-    "range" : "167",
-    "domain" : "89",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "182",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "207"
   }, {
-    "range" : "15",
-    "domain" : "209",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "206",
+    "domain" : "120",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "208"
   }, {
-    "range" : "212",
+    "range" : "80",
+    "domain" : "191",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "209"
+  }, {
+    "range" : "177",
     "domain" : "211",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "210"
   }, {
-    "range" : "15",
-    "domain" : "214",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "186",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "212"
+  }, {
+    "range" : "178",
+    "domain" : "211",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "213"
   }, {
+    "range" : "80",
+    "domain" : "187",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "214"
+  }, {
     "range" : "216",
-    "domain" : "211",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "117",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "215"
   }, {
-    "range" : "15",
-    "domain" : "88",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "202",
+    "domain" : "201",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "217"
   }, {
-    "range" : "216",
-    "domain" : "212",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "219",
+    "domain" : "117",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "218"
   }, {
-    "range" : "15",
-    "domain" : "220",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "219"
+    "range" : "202",
+    "domain" : "211",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "220"
+  }, {
+    "range" : "219",
+    "domain" : "216",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "221"
+  }, {
+    "range" : "202",
+    "domain" : "177",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "222"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "171",
+    "range" : "142",
     "label" : {
       "IRI-based" : "agency_id",
       "en" : "agency ID"
     },
     "maxCardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."
     },
-    "attributes" : [ "key", "datatype", "functional" ],
-    "id" : "221"
-  }, {
-    "range" : "32",
-    "domain" : "23",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "222"
-  }, {
-    "range" : "15",
-    "domain" : "224",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "datatype", "key", "functional" ],
     "id" : "223"
   }, {
-    "range" : "17",
-    "domain" : "23",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "123",
+    "domain" : "157",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "224"
+  }, {
+    "range" : "80",
+    "domain" : "197",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "225"
   }, {
-    "range" : "15",
-    "domain" : "227",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "227",
+    "domain" : "157",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "226"
   }, {
-    "range" : "17",
-    "domain" : "32",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "194",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "228"
   }, {
-    "range" : "15",
-    "domain" : "230",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "227",
+    "domain" : "123",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "229"
   }, {
-    "range" : "175",
-    "domain" : "178",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "165",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "230"
+  }, {
+    "range" : "120",
+    "domain" : "205",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "231"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#operatesRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "233",
+    "range" : "107",
     "label" : {
       "IRI-based" : "operatesRoute"
     },
-    "domain" : "233",
+    "domain" : "107",
     "attributes" : [ "object" ],
     "id" : "232"
   }, {
-    "range" : "1",
-    "domain" : "235",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "20",
+    "domain" : "60",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "233"
+  }, {
+    "range" : "12",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "234"
   }, {
-    "range" : "148",
-    "domain" : "165",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "236"
+    "range" : "202",
+    "domain" : "236",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "235"
   }, {
-    "range" : "1",
-    "domain" : "238",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "80",
+    "domain" : "162",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "237"
   }, {
-    "range" : "240",
-    "domain" : "165",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "239"
+    "range" : "202",
+    "domain" : "239",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "238"
   }, {
-    "range" : "15",
-    "domain" : "242",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "133",
+    "domain" : "10",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "240"
+  }, {
+    "range" : "202",
+    "domain" : "178",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "241"
-  }, {
-    "range" : "240",
-    "domain" : "148",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "243"
-  }, {
-    "range" : "15",
-    "domain" : "245",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "244"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "247",
+    "range" : "243",
     "label" : {
       "IRI-based" : "route_url"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "246"
+    "id" : "242"
   }, {
     "range" : "46",
-    "domain" : "41",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "248"
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "244"
   }, {
-    "range" : "44",
-    "domain" : "45",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "249"
+    "range" : "43",
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "245"
   }, {
-    "range" : "49",
-    "domain" : "45",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "250"
+    "range" : "45",
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "246"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_desc",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "135",
+    "range" : "248",
     "label" : {
       "IRI-based" : "route_desc"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "251"
+    "id" : "247"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "253",
+    "range" : "250",
     "label" : {
       "IRI-based" : "shape_dist_traveled"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "252"
+    "id" : "249"
   }, {
     "range" : "46",
-    "domain" : "45",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "251"
+  }, {
+    "range" : "39",
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "252"
+  }, {
+    "range" : "4",
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "253"
+  }, {
+    "range" : "40",
+    "domain" : "44",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "254"
   }, {
-    "range" : "41",
-    "domain" : "45",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "4",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "255"
   }, {
-    "range" : "47",
-    "domain" : "45",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "40",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "256"
   }, {
-    "range" : "48",
-    "domain" : "45",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "43",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "257"
   }, {
-    "range" : "47",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "45",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "258"
-  }, {
-    "range" : "48",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "259"
-  }, {
-    "range" : "44",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "260"
-  }, {
-    "range" : "49",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "261"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_color",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "133",
+    "range" : "260",
     "label" : {
       "IRI-based" : "route_color"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "262"
+    "id" : "259"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "157",
+    "range" : "262",
     "label" : {
       "IRI-based" : "agency_url",
       "en" : "agency URL"
     },
     "cardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "URL of the transit agency."
     },
     "attributes" : [ "datatype", "functional" ],
+    "id" : "261"
+  }, {
+    "range" : "39",
+    "domain" : "42",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "263"
-  }, {
-    "range" : "41",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "264"
-  }, {
-    "range" : "45",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "265"
-  }, {
-    "range" : "46",
-    "domain" : "43",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "266"
-  }, {
-    "range" : "47",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "267"
-  }, {
-    "iri" : "https://transit.ac.uk/ontologies/gtfs#tuesday",
-    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "269",
-    "label" : {
-      "IRI-based" : "tuesday"
-    },
-    "domain" : "15",
-    "attributes" : [ "datatype", "functional" ],
-    "id" : "268"
-  }, {
-    "range" : "48",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "270"
   }, {
     "range" : "44",
     "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "271"
-  }, {
-    "range" : "49",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "272"
-  }, {
-    "range" : "45",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "273"
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "264"
   }, {
     "range" : "46",
     "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "274"
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "265"
   }, {
-    "range" : "41",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "275"
+    "range" : "4",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "266"
   }, {
-    "range" : "186",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "276"
+    "iri" : "https://transit.ac.uk/ontologies/gtfs#tuesday",
+    "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
+    "range" : "85",
+    "label" : {
+      "IRI-based" : "tuesday"
+    },
+    "cardinality" : "1",
+    "domain" : "80",
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "267"
   }, {
-    "range" : "56",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "277"
+    "range" : "40",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "268"
+  }, {
+    "range" : "43",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "269"
+  }, {
+    "range" : "45",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "270"
+  }, {
+    "range" : "44",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "271"
+  }, {
+    "range" : "46",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "272"
   }, {
     "range" : "39",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "278"
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "273"
+  }, {
+    "range" : "163",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "274"
+  }, {
+    "range" : "51",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "275"
+  }, {
+    "range" : "34",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "276"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_fare_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "168",
+    "range" : "139",
     "label" : {
       "IRI-based" : "agency_fare_url",
       "en" : "agency fare URL"
     },
     "maxCardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "URL of a web page where a rider can purchase tickets or other fare instruments for that agency, or a web page containing information about that agency's fares."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "279"
+    "id" : "277"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#continuous_drop_off",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "281",
+    "range" : "87",
     "label" : {
       "IRI-based" : "continuous_drop_off"
     },
     "maxCardinality" : "1",
-    "domain" : "137",
+    "domain" : "279",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "280"
+    "id" : "278"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_sort_order",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "283",
+    "range" : "281",
     "label" : {
       "IRI-based" : "route_sort_order"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "282"
+    "id" : "280"
   }, {
-    "range" : "284",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "285"
+    "range" : "282",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "283"
   }, {
-    "range" : "287",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "285",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "284"
+  }, {
+    "range" : "5",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "286"
   }, {
-    "range" : "9",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "288"
+    "range" : "288",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "287"
   }, {
-    "range" : "290",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "43",
+    "domain" : "4",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "289"
   }, {
-    "range" : "44",
-    "domain" : "47",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "45",
+    "domain" : "4",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "290"
+  }, {
+    "range" : "32",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "291"
   }, {
-    "range" : "49",
-    "domain" : "47",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "43",
+    "domain" : "45",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "292"
   }, {
-    "range" : "37",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "43",
+    "domain" : "40",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "293"
   }, {
-    "range" : "44",
-    "domain" : "49",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "45",
+    "domain" : "40",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "294"
-  }, {
-    "range" : "44",
-    "domain" : "48",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "295"
-  }, {
-    "range" : "49",
-    "domain" : "48",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "296"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "108",
+    "range" : "89",
     "label" : {
       "IRI-based" : "continuous_pickup"
     },
     "maxCardinality" : "1",
-    "domain" : "140",
+    "domain" : "296",
     "attributes" : [ "datatype", "functional" ],
+    "id" : "295"
+  }, {
+    "range" : "4",
+    "domain" : "40",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "297"
   }, {
-    "range" : "47",
-    "domain" : "48",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "4",
+    "domain" : "46",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "298"
   }, {
-    "range" : "47",
+    "range" : "40",
     "domain" : "46",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "299"
   }, {
-    "range" : "48",
+    "range" : "43",
     "domain" : "46",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "300"
   }, {
-    "range" : "44",
+    "range" : "45",
     "domain" : "46",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "301"
   }, {
-    "range" : "49",
-    "domain" : "46",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "4",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "302"
   }, {
-    "range" : "47",
-    "domain" : "41",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "40",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "303"
   }, {
-    "range" : "48",
-    "domain" : "41",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "43",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "304"
   }, {
-    "range" : "44",
-    "domain" : "41",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "45",
+    "domain" : "39",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "305"
   }, {
-    "range" : "49",
-    "domain" : "41",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "288",
+    "domain" : "282",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "306"
   }, {
-    "range" : "290",
-    "domain" : "284",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "307"
   }, {
-    "range" : "34",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "163",
+    "domain" : "282",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "308"
   }, {
-    "range" : "186",
-    "domain" : "284",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "5",
+    "domain" : "282",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "309"
   }, {
-    "range" : "9",
-    "domain" : "284",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "310"
   }, {
-    "range" : "12",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "311"
-  }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#isParentStationOf",
+    "inverse" : "312",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "56",
+    "range" : "51",
     "label" : {
       "IRI-based" : "isParentStationOf"
     },
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "object" ],
-    "id" : "312"
+    "id" : "311"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#trip_short_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -3939,138 +4017,139 @@
       "IRI-based" : "trip_short_name"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
     "id" : "313"
   }, {
-    "range" : "56",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "315"
   }, {
-    "range" : "39",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "34",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "316"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#sunday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "110",
+    "range" : "91",
     "label" : {
       "IRI-based" : "sunday"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
     "id" : "317"
   }, {
-    "range" : "290",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "288",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "318"
   }, {
-    "range" : "284",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "282",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "319"
   }, {
-    "range" : "186",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "163",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "320"
   }, {
-    "range" : "9",
-    "domain" : "287",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "5",
+    "domain" : "285",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "321"
   }, {
-    "range" : "56",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "322"
   }, {
-    "range" : "39",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "34",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "323"
   }, {
-    "range" : "34",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "324"
   }, {
-    "range" : "12",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "325"
   }, {
-    "range" : "9",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "5",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "326"
   }, {
-    "range" : "290",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "288",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "327"
   }, {
-    "range" : "186",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "163",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "328"
   }, {
-    "range" : "34",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "329"
   }, {
-    "range" : "12",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "330"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasLocationGroup",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "290",
+    "range" : "288",
     "label" : {
       "IRI-based" : "hasLocationGroup"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "object", "functional" ],
     "id" : "331"
   }, {
-    "range" : "284",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "282",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "332"
   }, {
-    "range" : "287",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "285",
+    "domain" : "32",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "333"
   }, {
-    "range" : "56",
-    "domain" : "39",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "334"
   }, {
-    "range" : "34",
-    "domain" : "186",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "163",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "335"
   }, {
-    "range" : "34",
-    "domain" : "39",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "336"
   }, {
-    "range" : "12",
-    "domain" : "39",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "337"
   }, {
-    "range" : "39",
-    "domain" : "186",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "34",
+    "domain" : "163",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "338"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#service_id",
@@ -4079,90 +4158,91 @@
     "label" : {
       "IRI-based" : "service_id"
     },
-    "domain" : "186",
-    "attributes" : [ "key", "datatype", "functional" ],
+    "cardinality" : "1",
+    "domain" : "163",
+    "attributes" : [ "datatype", "key", "functional" ],
     "id" : "339"
   }, {
-    "range" : "12",
-    "domain" : "186",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "163",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "341"
   }, {
-    "range" : "56",
-    "domain" : "186",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "163",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "342"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "114",
+    "range" : "84",
     "label" : {
       "IRI-based" : "wheelchair_accessible"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
     "id" : "343"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasLevel",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "287",
+    "range" : "285",
     "label" : {
       "IRI-based" : "hasLevel"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "object", "functional" ],
     "id" : "344"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_timezone",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "154",
+    "range" : "124",
     "label" : {
       "IRI-based" : "agency_timezone",
       "en" : "agency timezone"
     },
     "cardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "Timezone where the transit agency is located. If multiple agencies are specified in the dataset, each must have the same agency_timezone."
     },
     "attributes" : [ "datatype", "functional" ],
     "id" : "345"
   }, {
-    "range" : "56",
-    "domain" : "9",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "346"
   }, {
-    "range" : "39",
-    "domain" : "9",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "34",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "347"
   }, {
-    "range" : "34",
-    "domain" : "9",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "348"
   }, {
-    "range" : "12",
-    "domain" : "9",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "349"
   }, {
-    "range" : "12",
-    "domain" : "290",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "288",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "350"
   }, {
-    "range" : "56",
-    "domain" : "290",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "288",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "351"
   }, {
-    "range" : "186",
-    "domain" : "9",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "163",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "352"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_text_color",
@@ -4172,23 +4252,23 @@
       "IRI-based" : "route_text_color"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
     "id" : "353"
   }, {
-    "range" : "34",
-    "domain" : "290",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "288",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "355"
   }, {
-    "range" : "39",
-    "domain" : "290",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "34",
+    "domain" : "288",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "356"
   }, {
-    "range" : "186",
-    "domain" : "290",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "163",
+    "domain" : "288",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "357"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#tts_stop_name",
@@ -4198,7 +4278,7 @@
       "IRI-based" : "tts_stop_name"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
     "id" : "358"
   }, {
@@ -4209,256 +4289,259 @@
       "IRI-based" : "trip_id"
     },
     "cardinality" : "1",
-    "domain" : "34",
-    "attributes" : [ "key", "datatype", "functional" ],
+    "domain" : "28",
+    "attributes" : [ "datatype", "key", "functional" ],
     "id" : "360"
   }, {
-    "range" : "9",
-    "domain" : "290",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "5",
+    "domain" : "288",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "362"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#network_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "127",
+    "range" : "364",
     "label" : {
       "IRI-based" : "network_id"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
     "id" : "363"
   }, {
-    "range" : "56",
-    "domain" : "284",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "364"
-  }, {
-    "range" : "39",
-    "domain" : "284",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "51",
+    "domain" : "282",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "365"
   }, {
     "range" : "34",
-    "domain" : "284",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "282",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "366"
   }, {
-    "range" : "12",
-    "domain" : "284",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "282",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "367"
+  }, {
+    "range" : "31",
+    "domain" : "282",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "368"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_access",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "369",
+    "range" : "99",
     "label" : {
       "IRI-based" : "stop_access"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "368"
+    "id" : "369"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#date",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "143",
+    "range" : "371",
     "label" : {
       "IRI-based" : "date"
     },
-    "domain" : "14",
-    "attributes" : [ "key", "datatype", "functional" ],
+    "cardinality" : "1",
+    "domain" : "162",
+    "attributes" : [ "datatype", "key", "functional" ],
     "id" : "370"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "372",
+    "range" : "100",
     "label" : {
       "IRI-based" : "bikes_allowed"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "371"
+    "id" : "372"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasService",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "186",
+    "range" : "163",
     "label" : {
       "IRI-based" : "hasService"
     },
     "cardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "object", "functional" ],
     "id" : "373"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#operatedBy",
     "inverse" : "232",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "28",
+    "range" : "36",
     "label" : {
       "IRI-based" : "operatedBy"
     },
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "object", "functional" ],
     "id" : "374"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#arrival_time",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "160",
+    "range" : "376",
     "label" : {
       "IRI-based" : "arrival_time"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
     "id" : "375"
   }, {
-    "range" : "34",
-    "domain" : "56",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "376"
-  }, {
-    "range" : "12",
-    "domain" : "56",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "28",
+    "domain" : "51",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "377"
   }, {
-    "range" : "34",
-    "domain" : "12",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "31",
+    "domain" : "51",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "378"
+  }, {
+    "range" : "28",
+    "domain" : "31",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "379"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#start_date",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "380",
+    "range" : "381",
     "label" : {
       "IRI-based" : "start_date"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "379"
+    "id" : "380"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#drop_off_booking_rule_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "37",
+    "range" : "32",
     "label" : {
       "IRI-based" : "drop_off_booking_rule_id"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "object", "functional" ],
-    "id" : "381"
+    "id" : "382"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_lon",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "383",
+    "range" : "384",
     "label" : {
       "IRI-based" : "stop_lon"
     },
     "maxCardinality" : "1",
     "cardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "382"
+    "id" : "383"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_headsign",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "385",
+    "range" : "386",
     "label" : {
       "IRI-based" : "stop_headsign"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "384"
+    "id" : "385"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_desc",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "387",
+    "range" : "388",
     "label" : {
       "IRI-based" : "stop_desc"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "386"
+    "id" : "387"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "389",
+    "range" : "390",
     "label" : {
       "IRI-based" : "stop_name"
     },
     "maxCardinality" : "1",
     "cardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "388"
+    "id" : "389"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_lang",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "173",
+    "range" : "115",
     "label" : {
       "IRI-based" : "agency_lang",
       "en" : "agency language"
     },
     "maxCardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "Primary language used by this transit agency. Should be provided to help GTFS consumers choose capitalization rules and other language-specific settings for the dataset."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "390"
+    "id" : "391"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_code",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "392",
+    "range" : "394",
     "label" : {
       "IRI-based" : "stop_code"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "391"
+    "id" : "393"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasLocation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "284",
+    "range" : "282",
     "label" : {
       "IRI-based" : "hasLocation"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "object", "functional" ],
-    "id" : "393"
+    "id" : "395"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#thursday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "395",
+    "range" : "102",
     "label" : {
       "IRI-based" : "thursday"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "394"
+    "id" : "396"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasStop",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "56",
+    "range" : "51",
     "label" : {
       "IRI-based" : "hasStop"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "object", "functional" ],
-    "id" : "396"
+    "id" : "397"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "398",
+    "range" : "103",
     "label" : {
       "IRI-based" : "wheelchair_boarding"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "397"
+    "id" : "398"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#safe_duration_factor",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
@@ -4466,30 +4549,30 @@
     "label" : {
       "IRI-based" : "safe_duration_factor"
     },
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
     "id" : "399"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "9",
+    "range" : "5",
     "label" : {
       "IRI-based" : "hasRoute"
     },
     "cardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "object", "functional" ],
     "id" : "401"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "176",
+    "range" : "118",
     "label" : {
       "IRI-based" : "agency_name",
       "en" : "agency name"
     },
     "cardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "Full name of the transit agency."
     },
@@ -4498,365 +4581,372 @@
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasTrip",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "34",
+    "range" : "28",
     "label" : {
       "IRI-based" : "hasTrip"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "key", "object", "functional" ],
     "id" : "403"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "405",
+    "range" : "406",
     "label" : {
       "IRI-based" : "route_id"
     },
     "cardinality" : "1",
-    "domain" : "9",
-    "attributes" : [ "key", "datatype", "functional" ],
-    "id" : "404"
+    "domain" : "5",
+    "attributes" : [ "datatype", "key", "functional" ],
+    "id" : "405"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#drop_off_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "407",
+    "range" : "98",
     "label" : {
       "IRI-based" : "drop_off_type"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "406"
+    "id" : "407"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "408",
+    "range" : "86",
     "label" : {
       "IRI-based" : "cars_allowed"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "409"
-  }, {
-    "range" : "142",
-    "domain" : "238",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "411"
-  }, {
-    "range" : "26",
-    "domain" : "240",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "412"
   }, {
-    "range" : "145",
+    "range" : "133",
     "domain" : "7",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "413"
   }, {
-    "range" : "145",
-    "domain" : "1",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "138",
+    "domain" : "404",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "414"
   }, {
-    "range" : "25",
-    "domain" : "165",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "138",
+    "domain" : "392",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "416"
+  }, {
+    "range" : "141",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "417"
+  }, {
+    "range" : "141",
+    "domain" : "2",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "418"
   }, {
-    "range" : "142",
-    "domain" : "235",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "419"
+    "range" : "162",
+    "domain" : "169",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "422"
+  }, {
+    "range" : "162",
+    "domain" : "170",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "423"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#friday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "107",
+    "range" : "88",
     "label" : {
       "IRI-based" : "friday"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "420"
+    "id" : "424"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#cemv_support",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "109",
+    "range" : "90",
     "label" : {
       "IRI-based" : "cemv_support",
-      "en" : "CEMV Support"
+      "en" : "CEMV support"
     },
     "maxCardinality" : "1",
-    "domain" : "164",
+    "domain" : "426",
     "comment" : {
       "en" : "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "421"
+    "id" : "425"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#departure_time",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "146",
+    "range" : "421",
     "label" : {
       "IRI-based" : "departure_time"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "422"
+    "id" : "427"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_sequence",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "410",
+    "range" : "409",
     "label" : {
       "IRI-based" : "stop_sequence"
     },
-    "domain" : "12",
-    "attributes" : [ "key", "datatype", "functional" ],
-    "id" : "423"
+    "domain" : "31",
+    "attributes" : [ "datatype", "key", "functional" ],
+    "id" : "428"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_phone",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "179",
+    "range" : "121",
     "label" : {
       "IRI-based" : "agency_phone",
       "en" : "agency phone number"
     },
     "maxCardinality" : "1",
-    "domain" : "28",
+    "domain" : "36",
     "comment" : {
       "en" : "A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency's service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet's \"503-238-RIDE\") is permitted, but the field must not contain any other descriptive text."
     },
     "attributes" : [ "datatype", "functional" ],
-    "id" : "424"
+    "id" : "429"
   }, {
-    "range" : "77",
-    "domain" : "148",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "425"
-  }, {
-    "range" : "77",
-    "domain" : "165",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "426"
-  }, {
-    "range" : "77",
-    "domain" : "240",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "428"
-  }, {
-    "range" : "21",
-    "domain" : "212",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "48",
+    "domain" : "128",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "430"
   }, {
-    "range" : "21",
-    "domain" : "2",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "48",
+    "domain" : "157",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "431"
   }, {
-    "range" : "21",
-    "domain" : "7",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "48",
+    "domain" : "47",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "432"
   }, {
-    "range" : "21",
-    "domain" : "216",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "433"
-  }, {
-    "range" : "21",
-    "domain" : "211",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "48",
+    "domain" : "206",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "434"
   }, {
+    "range" : "48",
+    "domain" : "216",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "435"
+  }, {
+    "range" : "48",
+    "domain" : "227",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "436"
+  }, {
+    "range" : "48",
+    "domain" : "219",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "437"
+  }, {
+    "range" : "48",
+    "domain" : "205",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "438"
+  }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation",
-    "inverse" : "312",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "56",
+    "range" : "51",
     "label" : {
       "IRI-based" : "hasParentStation"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "object", "functional" ],
-    "id" : "435"
+    "id" : "312"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#safe_duration_offset",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "417",
+    "range" : "411",
     "label" : {
       "IRI-based" : "safe_duration_offset"
     },
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "436"
+    "id" : "439"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#direction_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "111",
+    "range" : "92",
     "label" : {
       "IRI-based" : "direction_id"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "437"
+    "id" : "440"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#exception_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "112",
+    "range" : "93",
     "label" : {
       "IRI-based" : "exception_type"
     },
-    "domain" : "14",
+    "cardinality" : "1",
+    "domain" : "162",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "438"
+    "id" : "441"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#timepoint",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "113",
+    "range" : "82",
     "label" : {
       "IRI-based" : "timepoint"
     },
-    "domain" : "12",
+    "domain" : "31",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "439"
+    "id" : "442"
   }, {
-    "range" : "45",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "440"
+    "range" : "44",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "443"
   }, {
-    "range" : "41",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "441"
+    "range" : "39",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "444"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#platform_code",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "130",
+    "range" : "415",
     "label" : {
       "IRI-based" : "platform_code"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "442"
-  }, {
-    "range" : "46",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "443"
-  }, {
-    "range" : "48",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "444"
-  }, {
-    "range" : "47",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
     "id" : "445"
   }, {
-    "range" : "49",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "46",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "446"
+  }, {
+    "range" : "40",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "447"
+  }, {
+    "range" : "4",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "448"
+  }, {
+    "range" : "45",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "449"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_lat",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "416",
+    "range" : "408",
     "label" : {
       "IRI-based" : "stop_lat"
     },
     "maxCardinality" : "1",
     "cardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "447"
-  }, {
-    "range" : "44",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "448"
+    "id" : "450"
   }, {
     "range" : "43",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "449"
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "451"
+  }, {
+    "range" : "42",
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "452"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "415",
+    "range" : "410",
     "label" : {
       "IRI-based" : "stop_id"
     },
     "cardinality" : "1",
-    "domain" : "56",
-    "attributes" : [ "key", "datatype", "functional" ],
-    "id" : "450"
+    "domain" : "51",
+    "attributes" : [ "datatype", "key", "functional" ],
+    "id" : "453"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#wednesday",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "115",
+    "range" : "61",
     "label" : {
       "IRI-based" : "wednesday"
     },
-    "domain" : "15",
+    "cardinality" : "1",
+    "domain" : "80",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "451"
+    "id" : "454"
+  }, {
+    "range" : "41",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "455"
   }, {
     "range" : "42",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "452"
-  }, {
-    "range" : "43",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "453"
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "456"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#block_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "162",
+    "range" : "433",
     "label" : {
       "IRI-based" : "block_id"
     },
     "maxCardinality" : "1",
-    "domain" : "34",
+    "domain" : "28",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "454"
+    "id" : "457"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#location_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "118",
+    "range" : "63",
     "label" : {
       "IRI-based" : "location_type"
     },
     "maxCardinality" : "1",
-    "domain" : "56",
+    "domain" : "51",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "455"
+    "id" : "458"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_short_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "429",
+    "range" : "420",
     "label" : {
       "IRI-based" : "route_short_name"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "456"
+    "id" : "459"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_long_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
-    "range" : "427",
+    "range" : "419",
     "label" : {
       "IRI-based" : "route_long_name"
     },
     "maxCardinality" : "1",
-    "domain" : "9",
+    "domain" : "5",
     "attributes" : [ "datatype", "functional" ],
-    "id" : "457"
+    "id" : "460"
   } ]
 }

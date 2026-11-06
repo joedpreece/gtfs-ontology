@@ -1,3 +1,69 @@
+# Datatypes
+color: A color encoded as a six-digit hexadecimal number. Refer to https://htmlcolorcodes.com to generate a valid value (the leading "#" must not be included).
+
+currency_code: An ISO 4217 alphabetical currency code. For the list of current currencies, refer to https://en.wikipedia.org/wiki/ISO_4217#Active_codes.
+
+currency_amount: A decimal value indicating a currency amount. The number of decimal places is specified by ISO 4217 for the accompanying currency code. All financial calculations should be processed as decimal, currency, or another equivalent type suitable for financial calculations. Processing currency amounts as float is discouraged due to gains or losses during calculations.
+
+date: Service day in the YYYYMMDD format. Since time within a service day may be above 24:00:00, a service day may contain information for subsequent day(s).
+
+email: An email address.
+
+enum: An option from a set of predefined constants defined in the field description.
+
+id: An internal identifier, not intended to be shown to riders, consisting of a sequence of UTF-8 characters. Using only printable ASCII characters is recommended. IDs may be unique within a file or may reference IDs defined in other files.
+
+language_code: An IETF BCP 47 language code. See https://www.rfc-editor.org/info/rfc5646/ and http://www.w3.org/International/articles/language-tags/.
+
+latitude: WGS84 latitude in decimal degrees. The value must be greater than or equal to -90.0 and less than or equal to 90.0.
+
+longitude: WGS84 longitude in decimal degrees. The value must be greater than or equal to -180.0 and less than or equal to 180.0.
+
+float: A floating-point number.
+
+integer: An integer.
+
+phone_number: A phone number.
+
+time: Time in the HH:MM:SS format (H:MM:SS is also accepted). The time is measured from "noon minus 12h" of the service day. For times occurring after midnight on the service day, values greater than 24:00:00 should be used.
+
+local_time: Time in the HH:MM:SS format (H:MM:SS is also accepted). Represents a wall-clock time shown in the local time of the specified location.
+
+text: A string of UTF-8 characters intended to be displayed and therefore human readable.
+
+timezone: A TZ timezone from the IANA time zone database. Timezone names never contain spaces but may contain underscores. Refer to https://www.iana.org/time-zones and http://en.wikipedia.org/wiki/List_of_tz_zones for valid values.
+
+url: A fully qualified URL including http:// or https://. Any special characters in the URL must be correctly escaped. See http://www.w3.org/Addressing/URL/4_URI_Recommentations.html for guidance on creating fully qualified URL values.
+
+# Main Classes/Files
+
+Agency: An organisation responsible for planning, operating, or managing one or more public transport services.
+
+Stop: A passenger access point where travellers may board, alight, or transfer between transport services.
+
+Route: A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity.
+
+Trip: A specific vehicle journey that operates according to a defined route and service schedule.
+
+StopTime: A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop.
+
+Service: A specification of the dates and times on which transport operations are available to passengers.
+
+CalendarService: A regularly recurring service defined by a pattern of operation across days of the week within a specified date range.
+
+CalendarDateService: A service definition or exception that applies to one or more specific dates.
+
+Level: A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure.
+
+Shape: A geometric representation of the physical path travelled by a transport service.
+
+LocationGroup: A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes.
+
+Location: A geographical place, area, or point of interest relevant to transport operations or passenger movements.
+
+BookingRule: A set of constraints and requirements governing how transport services may be reserved, requested, or booked.
+
+# Agencies
 
 agency_id: Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term "agency" in place of "brand". A dataset may contain data from multiple agencies.
 agency_name: Full name of the transit agency.

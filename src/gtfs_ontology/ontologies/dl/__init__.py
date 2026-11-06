@@ -10,10 +10,10 @@ from rdflib import Namespace, Graph, OWL, DCTERMS, VANN, URIRef, Literal, XSD, B
 from gtfs_ontology import gtfs_owl_iri, ONTOLOGY_FILE, ONTOLOGY_PREFIX
 
 # Set the ontology version
-ONTOLOGY_VERSION = "0.1.0"
+ONTOLOGY_VERSION = "0.4.0"
 
 # Set the creation date
-creation_date = datetime.date(2026, 6, 19)
+creation_date = datetime.date(2026, 11, 4)
 
 # Import the definitions and WIDOCO documentation
 FILE_DIR = Path(__file__).resolve()
@@ -83,6 +83,7 @@ with gtfs:
 
 
     g.add((URIRef(color.iri), RDFS.label, Literal("color", "en")))
+    g.add((URIRef(color.iri), RDFS.comment, Literal(definitions["color"], "en")))
 
 
     class currency_code(Datatype):
@@ -92,6 +93,7 @@ with gtfs:
 
 
     g.add((URIRef(currency_code.iri), RDFS.label, Literal("currency code", "en")))
+    g.add((URIRef(color.iri), RDFS.comment, Literal(definitions["currency_code"], "en")))
 
 
     class currency_amount(Datatype):
@@ -101,7 +103,7 @@ with gtfs:
 
 
     g.add((URIRef(currency_amount.iri), RDFS.label, Literal("currency amount", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment, Literal(definitions["currency_amount"], "en")))
 
     class dateType(Datatype):
         equivalent_to = [
@@ -109,8 +111,8 @@ with gtfs:
                                 pattern=r"^\d{4}(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])$")
         ]
 
-
     g.add((URIRef(dateType.iri), RDFS.label, Literal("date", "en")))
+    g.add((URIRef(color.iri), RDFS.comment, Literal(definitions["date"], "en")))
 
 
     class email(Datatype):
@@ -121,7 +123,8 @@ with gtfs:
 
 
     g.add((URIRef(email.iri), RDFS.label, Literal("email", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["email"], "en")))
 
     class id(Datatype):
         pass
@@ -129,7 +132,8 @@ with gtfs:
 
     g.add((URIRef(id.iri), RDFS.label, Literal("id", "en")))
     g.add((URIRef(id.iri), OWL.equivalentClass, XSD.string))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["id"], "en")))
 
     class language_code(Datatype):
         equivalent_to = [
@@ -139,7 +143,8 @@ with gtfs:
 
 
     g.add((URIRef(language_code.iri), RDFS.label, Literal("language code", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["language_code"], "en")))
 
     class latitude(Datatype):
         equivalent_to = [
@@ -149,7 +154,8 @@ with gtfs:
 
 
     g.add((URIRef(language_code.iri), RDFS.label, Literal("latitude", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["latitude"], "en")))
 
     class longitude(Datatype):
         equivalent_to = [
@@ -159,7 +165,8 @@ with gtfs:
 
 
     g.add((URIRef(language_code.iri), RDFS.label, Literal("longitude", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["longitude"], "en")))
 
     class nonNegativeFloat(Datatype):
         equivalent_to = [
@@ -178,7 +185,8 @@ with gtfs:
 
 
     g.add((URIRef(phone_number.iri), RDFS.label, Literal("phone number", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["phone_number"], "en")))
 
     class time(Datatype):
         equivalent_to = [
@@ -187,7 +195,8 @@ with gtfs:
 
 
     g.add((URIRef(time.iri), RDFS.label, Literal("time", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["time"], "en")))
 
     class local_time(Datatype):
         equivalent_to = [
@@ -196,7 +205,8 @@ with gtfs:
 
 
     g.add((URIRef(local_time.iri), RDFS.label, Literal("local time", "en")))
-
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["local_time"], "en")))
 
     class text(Datatype):
         pass
@@ -204,6 +214,8 @@ with gtfs:
 
     g.add((URIRef(text.iri), RDFS.label, Literal("text", "en")))
     g.add((URIRef(text.iri), OWL.equivalentClass, XSD.string))
+    g.add((URIRef(color.iri), RDFS.comment,
+           Literal(definitions["text"], "en")))
 
 
     class timezone(Datatype):
@@ -228,59 +240,74 @@ with gtfs:
 # region Define the classes
 with gtfs:
     class Agency(Thing):
-        pass
+        comment = [locstr(definitions["Agency"], "en")]
+        label = [locstr("Agency", "en")]
 
 
     class Stop(Thing):
-        pass
+        comment = [locstr(definitions["Stop"], "en")]
+        label = [locstr("Stop", "en")]
 
 
     class Route(Thing):
-        pass
+        comment = [locstr(definitions["Route"], "en")]
+        label = [locstr("Route", "en")]
 
 
     class Trip(Thing):
-        pass
+        comment = [locstr(definitions["Trip"], "en")]
+        label = [locstr("Trip", "en")]
 
 
     class StopTime(Thing):
-        pass
+        comment = [locstr(definitions["StopTime"], "en")]
+        label = [locstr("StopTime", "en")]
 
 
     class Service(Thing):
-        pass
+        comment = [locstr(definitions["Service"], "en")]
+        label = [locstr("Service", "en")]
 
 
     class CalendarService(Service):
-        pass
+        comment = [locstr(definitions["CalendarService"], "en")]
+        label = [locstr("CalendarService", "en")]
 
 
     class CalendarDateService(Service):
-        pass
+        comment = [locstr(definitions["CalendarDateService"], "en")]
+        label = [locstr("CalendarDateService", "en")]
 
 
     class Level(Thing):
-        pass
+        comment = [locstr(definitions["Level"], "en")]
+        label = [locstr("Level", "en")]
 
 
     class Shape(Thing):
-        pass
+        comment = [locstr(definitions["Shape"], "en")]
+        label = [locstr("Shape", "en")]
 
 
     class LocationGroup(Thing):
-        pass
+        comment = [locstr(definitions["LocationGroup"], "en")]
+        label = [locstr("LocationGroup", "en")]
 
 
     class Location(Thing):
-        pass
+        comment = [locstr(definitions["Location"], "en")]
+        label = [locstr("Location", "en")]
 
 
     class BookingRule(Thing):
-        pass
+        comment = [locstr(definitions["BookingRule"], "en")]
+        label = [locstr("BookingRule", "en")]
 
 
     class RecordWithCEMVInformation(Thing):
         pass
+        # comment = [locstr(definitions["RecordWithCEMVInformation"], "en")]
+        # label = [locstr("RecordWithCEMVInformation", "en")]
 
 
     AllDisjoint(
@@ -359,10 +386,11 @@ with gtfs:
         domain = [Or([Agency, Route])]
         range = [OneOf([0, 1, 2])]
 
-    class agency_cemv_support(cemv_support):
-        label = [locstr(definitions["cemv_support"], "en")]
-        domain = [Agency]
-        range = [OneOf([0, 1, 2])]
+    # class agency_cemv_support(cemv_support):
+    #     comment = [locstr(definitions["cemv_support"], "en")]
+    #     label = [locstr("agency CEMV support", "en")]
+    #     domain = [Agency]
+    #     range = [OneOf([0, 1, 2])]
 
 
     # region Agency DL Rules
@@ -382,6 +410,7 @@ with gtfs:
 
 
     class AgencyWithNoCEMVInformation(RecordWithCEMVInformation):
+        label = [locstr("agency with no CEMV information", "en")]
         equivalent_to = [
             And([
                 Agency,
@@ -394,6 +423,7 @@ with gtfs:
 
 
     class AgencyWithCEMVSupport(RecordWithCEMVInformation):
+        label = [locstr("agency with CEMV support", "en")]
         equivalent_to = [
             And([
                 Agency,
@@ -403,6 +433,7 @@ with gtfs:
 
 
     class AgencyWithoutCEMVSupport(RecordWithCEMVInformation):
+        label = [locstr("agency without CEMV support", "en")]
         equivalent_to = [
             And([
                 Agency,
@@ -604,7 +635,7 @@ with gtfs:
         ]
         equivalent_to = [
             And([
-                Stop,
+                OrphanStop,
                 location_type.value(1)
             ])
         ]
@@ -619,7 +650,7 @@ with gtfs:
         ]
         equivalent_to = [
             And([
-                Stop,
+                ChildStop,
                 location_type.value(2),
             ])
         ]
@@ -629,7 +660,7 @@ with gtfs:
     class GenericNode(ChildStop):
         equivalent_to = [
             And([
-                Stop,
+                ChildStop,
                 location_type.value(3),
             ])
         ]
@@ -639,7 +670,7 @@ with gtfs:
     class BoardingArea(ChildStop):
         equivalent_to = [
             And([
-                Stop,
+                ChildStop,
                 location_type.value(4),
             ])
         ]

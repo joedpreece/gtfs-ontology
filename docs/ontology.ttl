@@ -7,15 +7,15 @@
 @base <https://transit.ac.uk/ontologies/gtfs#> .
 
 <https://transit.ac.uk/ontologies/gtfs> rdf:type owl:Ontology ;
-                                         owl:versionIRI <https://transit.ac.uk/ontologies/gtfs/0.1.0> ;
-                                         <http://purl.org/dc/terms/created> "2026-06-19"^^xsd:date ;
+                                         owl:versionIRI <https://transit.ac.uk/ontologies/gtfs/0.4.0> ;
+                                         <http://purl.org/dc/terms/created> "2026-11-04"^^xsd:date ;
                                          <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0> ;
                                          <http://purl.org/dc/terms/source> <https://gtfs.org/documentation/overview/> ;
                                          <http://purl.org/dc/terms/title> "A GTFS Application Ontology" ;
-                                         <http://purl.org/vocab/vann/preferredNamespacePrefix> "dvla" ;
+                                         <http://purl.org/vocab/vann/preferredNamespacePrefix> "gtfs" ;
                                          <http://purl.org/vocab/vann/preferredNamespaceUri> <https://transit.ac.uk/ontologies/gtfs> ;
                                          rdfs:label "gtfs"@en ;
-                                         owl:versionInfo "0.1.0" .
+                                         owl:versionInfo "0.4.0" .
 
 #################################################################
 #    Annotation properties
@@ -55,6 +55,19 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#color
 :color rdf:type rdfs:Datatype ;
+       rdfs:comment "A color encoded as a six-digit hexadecimal number. Refer to https://htmlcolorcodes.com to generate a valid value (the leading \"#\" must not be included)."@en ,
+                    "A decimal value indicating a currency amount. The number of decimal places is specified by ISO 4217 for the accompanying currency code. All financial calculations should be processed as decimal, currency, or another equivalent type suitable for financial calculations. Processing currency amounts as float is discouraged due to gains or losses during calculations."@en ,
+                    "A phone number."@en ,
+                    "A string of UTF-8 characters intended to be displayed and therefore human readable."@en ,
+                    "An IETF BCP 47 language code. See https://www.rfc-editor.org/info/rfc5646/ and http://www.w3.org/International/articles/language-tags/."@en ,
+                    "An ISO 4217 alphabetical currency code. For the list of current currencies, refer to https://en.wikipedia.org/wiki/ISO_4217#Active_codes."@en ,
+                    "An email address."@en ,
+                    "An internal identifier, not intended to be shown to riders, consisting of a sequence of UTF-8 characters. Using only printable ASCII characters is recommended. IDs may be unique within a file or may reference IDs defined in other files."@en ,
+                    "Service day in the YYYYMMDD format. Since time within a service day may be above 24:00:00, a service day may contain information for subsequent day(s)."@en ,
+                    "Time in the HH:MM:SS format (H:MM:SS is also accepted). Represents a wall-clock time shown in the local time of the specified location."@en ,
+                    "Time in the HH:MM:SS format (H:MM:SS is also accepted). The time is measured from \"noon minus 12h\" of the service day. For times occurring after midnight on the service day, values greater than 24:00:00 should be used."@en ,
+                    "WGS84 latitude in decimal degrees. The value must be greater than or equal to -90.0 and less than or equal to 90.0."@en ,
+                    "WGS84 longitude in decimal degrees. The value must be greater than or equal to -180.0 and less than or equal to 180.0."@en ;
        rdfs:label "color"@en ;
        owl:equivalentClass [ rdf:type rdfs:Datatype ;
                              owl:onDatatype xsd:string ;
@@ -715,7 +728,8 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#text
 :text rdf:type rdfs:Datatype ;
-      rdfs:label "text"@en .
+      rdfs:label "text"@en ;
+      owl:equivalentClass xsd:string .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#time
@@ -2575,9 +2589,8 @@ xsd:date rdf:type rdfs:Datatype .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#hasParentStation
-:hasParentStation rdf:type owl:ObjectProperty ;
-                  owl:inverseOf :isParentStationOf ;
-                  rdf:type owl:FunctionalProperty ;
+:hasParentStation rdf:type owl:ObjectProperty ,
+                           owl:FunctionalProperty ;
                   rdfs:domain :Stop ;
                   rdfs:range :Stop .
 
@@ -2619,6 +2632,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#isParentStationOf
 :isParentStationOf rdf:type owl:ObjectProperty ;
+                   owl:inverseOf :hasParentStation ;
                    rdfs:domain :Stop ;
                    rdfs:range :Stop .
 
@@ -2789,7 +2803,7 @@ xsd:date rdf:type rdfs:Datatype .
                                      ]
                          ] ;
               rdfs:comment "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en ;
-              rdfs:label "CEMV Support"@en .
+              rdfs:label "CEMV support"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#continuous_drop_off
@@ -3412,7 +3426,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#Agency
 :Agency rdf:type owl:Class ;
-        rdfs:subClassOf :RecordWithCEMVInformation ,
+        rdfs:subClassOf owl:Thing ,
                         [ rdf:type owl:Restriction ;
                           owl:onProperty :agency_name ;
                           owl:cardinality "1"^^xsd:nonNegativeInteger
@@ -3450,7 +3464,9 @@ xsd:date rdf:type rdfs:Datatype .
                           owl:maxCardinality "1"^^xsd:nonNegativeInteger
                         ] ;
         owl:hasKey ( :agency_id
-                   ) .
+                   ) ;
+        rdfs:comment "An organisation responsible for planning, operating, or managing one or more public transport services."@en ;
+        rdfs:label "Agency"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForContinuousStoppingPickup
@@ -3480,7 +3496,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                 ) ;
                                              rdf:type owl:Class
                                            ] ;
-                       rdfs:subClassOf :Agency .
+                       rdfs:subClassOf :RecordWithCEMVInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#AgencyWithNoCEMVInformation
@@ -3500,7 +3516,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                       ) ;
                                                    rdf:type owl:Class
                                                  ] ;
-                             rdfs:subClassOf :Agency .
+                             rdfs:subClassOf :RecordWithCEMVInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#AgencyWithoutCEMVSupport
@@ -3513,7 +3529,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                    ) ;
                                                 rdf:type owl:Class
                                               ] ;
-                          rdfs:subClassOf :Agency .
+                          rdfs:subClassOf :RecordWithCEMVInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#BoardingArea
@@ -3531,7 +3547,9 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#BookingRule
 :BookingRule rdf:type owl:Class ;
-             rdfs:subClassOf owl:Thing .
+             rdfs:subClassOf owl:Thing ;
+             rdfs:comment "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."@en ;
+             rdfs:label "BookingRule"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#BusRoute
@@ -3562,18 +3580,66 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#CalendarDateService
 :CalendarDateService rdf:type owl:Class ;
-                     rdfs:subClassOf :Service ;
+                     rdfs:subClassOf :Service ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :date ;
+                                       owl:cardinality "1"^^xsd:nonNegativeInteger
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :exception_type ;
+                                       owl:cardinality "1"^^xsd:nonNegativeInteger
+                                     ] ;
                      owl:disjointWith :CalendarService ;
                      owl:hasKey ( :date
                                   :service_id
-                                ) .
+                                ) ;
+                     rdfs:comment "A service definition or exception that applies to one or more specific dates."@en ;
+                     rdfs:label "CalendarDateService"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#CalendarService
 :CalendarService rdf:type owl:Class ;
-                 rdfs:subClassOf :Service ;
+                 rdfs:subClassOf :Service ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :end_date ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :friday ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :monday ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :saturday ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :start_date ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :sunday ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :thursday ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :tuesday ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :wednesday ;
+                                   owl:cardinality "1"^^xsd:nonNegativeInteger
+                                 ] ;
                  owl:hasKey ( :service_id
-                            ) .
+                            ) ;
+                 rdfs:comment "A regularly recurring service defined by a pattern of operation across days of the week within a specified date range."@en ;
+                 rdfs:label "CalendarService"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ChildStop
@@ -3607,7 +3673,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                      ) ;
                                                                   rdf:type owl:Class
                                                                 ] ;
-                                            rdfs:subClassOf :ChildStop .
+                                            rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ChildStopWithAccessiblePathFromOutsideStation
@@ -3620,7 +3686,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                         ) ;
                                                                      rdf:type owl:Class
                                                                    ] ;
-                                               rdfs:subClassOf :ChildStop .
+                                               rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ChildStopWithNoAccessiblePathFromOutsideStation
@@ -3633,7 +3699,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                           ) ;
                                                                        rdf:type owl:Class
                                                                      ] ;
-                                                 rdfs:subClassOf :ChildStop .
+                                                 rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ContinuousStoppingPickup
@@ -3687,8 +3753,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                      ) ;
                                                                   rdf:type owl:Class
                                                                 ] ;
-                                            rdfs:subClassOf :ChildStopInheritingAccessibilityFromParent ,
-                                                            :EntranceOrExit .
+                                            rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#EntranceOrExit
@@ -3726,8 +3791,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                   ) ;
                                                                rdf:type owl:Class
                                                              ] ;
-                                         rdfs:subClassOf :ChildStopWithNoAccessiblePathFromOutsideStation ,
-                                                         :EntranceOrExit .
+                                         rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#EntranceWithWheelchairAccessibility
@@ -3740,8 +3804,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                               ) ;
                                                            rdf:type owl:Class
                                                          ] ;
-                                     rdfs:subClassOf :ChildStopWithAccessiblePathFromOutsideStation ,
-                                                     :EntranceOrExit .
+                                     rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#FerryRoute
@@ -3785,17 +3848,23 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#Level
 :Level rdf:type owl:Class ;
-       rdfs:subClassOf owl:Thing .
+       rdfs:subClassOf owl:Thing ;
+       rdfs:comment "A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure."@en ;
+       rdfs:label "Level"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#Location
 :Location rdf:type owl:Class ;
-          rdfs:subClassOf owl:Thing .
+          rdfs:subClassOf owl:Thing ;
+          rdfs:comment "A geographical place, area, or point of interest relevant to transport operations or passenger movements."@en ;
+          rdfs:label "Location"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#LocationGroup
 :LocationGroup rdf:type owl:Class ;
-               rdfs:subClassOf owl:Thing .
+               rdfs:subClassOf owl:Thing ;
+               rdfs:comment "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."@en ;
+               rdfs:label "LocationGroup"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#MonorailRoute
@@ -3878,7 +3947,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                        ) ;
                                                                     rdf:type owl:Class
                                                                   ] ;
-                                              rdfs:subClassOf :OrphanStop .
+                                              rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithNoWheelchairAccessibility
@@ -3891,7 +3960,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                       ) ;
                                                                    rdf:type owl:Class
                                                                  ] ;
-                                             rdfs:subClassOf :OrphanStop .
+                                             rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithPartialWheelchairAccessibility
@@ -3904,7 +3973,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                            ) ;
                                                                         rdf:type owl:Class
                                                                       ] ;
-                                                  rdfs:subClassOf :OrphanStop .
+                                                  rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#Platform
@@ -3914,8 +3983,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                    ) ;
                                 rdf:type owl:Class
                               ] ;
-          rdfs:subClassOf :ChildStop ,
-                          :StopOrPlatform .
+          rdfs:subClassOf :StopOrPlatform .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#RailRoute
@@ -3948,7 +4016,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#Route
 :Route rdf:type owl:Class ;
-       rdfs:subClassOf :RecordWithPickupInformation ,
+       rdfs:subClassOf owl:Thing ,
                        [ rdf:type owl:Restriction ;
                          owl:onProperty :route_id ;
                          owl:cardinality "1"^^xsd:nonNegativeInteger
@@ -4006,7 +4074,9 @@ xsd:date rdf:type rdfs:Datatype .
                          owl:maxCardinality "1"^^xsd:nonNegativeInteger
                        ] ;
        owl:hasKey ( :route_id
-                  ) .
+                  ) ;
+       rdfs:comment "A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity."@en ;
+       rdfs:label "Route"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#RouteWithCEMVSupport
@@ -4019,8 +4089,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                ) ;
                                             rdf:type owl:Class
                                           ] ;
-                      rdfs:subClassOf :RecordWithCEMVInformation ,
-                                      :Route .
+                      rdfs:subClassOf :RecordWithCEMVInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVInformation
@@ -4033,8 +4102,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                      ) ;
                                                   rdf:type owl:Class
                                                 ] ;
-                            rdfs:subClassOf :RecordWithCEMVInformation ,
-                                            :Route .
+                            rdfs:subClassOf :RecordWithCEMVInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVSupport
@@ -4047,13 +4115,18 @@ xsd:date rdf:type rdfs:Datatype .
                                                                  ) ;
                                               rdf:type owl:Class
                                             ] ;
-                        rdfs:subClassOf :RecordWithCEMVInformation ,
-                                        :Route .
+                        rdfs:subClassOf :RecordWithCEMVInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#Service
 :Service rdf:type owl:Class ;
-         rdfs:subClassOf owl:Thing .
+         rdfs:subClassOf owl:Thing ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :service_id ;
+                           owl:cardinality "1"^^xsd:nonNegativeInteger
+                         ] ;
+         rdfs:comment "A specification of the dates and times on which transport operations are available to passengers."@en ;
+         rdfs:label "Service"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceAvailableFriday
@@ -4066,7 +4139,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                                  ) ;
                                               rdf:type owl:Class
                                             ] ;
-                        rdfs:subClassOf :CalendarService .
+                        rdfs:subClassOf :CalendarService ;
+                        owl:disjointWith :ServiceNotAvailableFriday .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceAvailableMonday
@@ -4079,7 +4153,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                                  ) ;
                                               rdf:type owl:Class
                                             ] ;
-                        rdfs:subClassOf :CalendarService .
+                        rdfs:subClassOf :CalendarService ;
+                        owl:disjointWith :ServiceNotAvailableMonday .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSaturday
@@ -4092,7 +4167,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                                    ) ;
                                                 rdf:type owl:Class
                                               ] ;
-                          rdfs:subClassOf :CalendarService .
+                          rdfs:subClassOf :CalendarService ;
+                          owl:disjointWith :ServiceNotAvailableSaturday .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSunday
@@ -4105,7 +4181,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                                  ) ;
                                               rdf:type owl:Class
                                             ] ;
-                        rdfs:subClassOf :CalendarService .
+                        rdfs:subClassOf :CalendarService ;
+                        owl:disjointWith :ServiceNotAvailableSunday .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceAvailableThursday
@@ -4118,7 +4195,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                                    ) ;
                                                 rdf:type owl:Class
                                               ] ;
-                          rdfs:subClassOf :CalendarService .
+                          rdfs:subClassOf :CalendarService ;
+                          owl:disjointWith :ServiceNotAvailableThursday .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceAvailableTuesday
@@ -4131,7 +4209,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                                   ) ;
                                                rdf:type owl:Class
                                              ] ;
-                         rdfs:subClassOf :CalendarService .
+                         rdfs:subClassOf :CalendarService ;
+                         owl:disjointWith :ServiceNotAvailableTuesday .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceAvailableWednesday
@@ -4144,7 +4223,8 @@ xsd:date rdf:type rdfs:Datatype .
                                                                     ) ;
                                                  rdf:type owl:Class
                                                ] ;
-                           rdfs:subClassOf :CalendarService .
+                           rdfs:subClassOf :CalendarService ;
+                           owl:disjointWith :ServiceNotAvailableWednesday .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableFriday
@@ -4238,9 +4318,38 @@ xsd:date rdf:type rdfs:Datatype .
                               rdfs:subClassOf :CalendarService .
 
 
+###  https://transit.ac.uk/ontologies/gtfs#ServicedAdded
+:ServicedAdded rdf:type owl:Class ;
+               owl:equivalentClass [ owl:intersectionOf ( :CalendarDateService
+                                                          [ rdf:type owl:Restriction ;
+                                                            owl:onProperty :exception_type ;
+                                                            owl:hasValue 1
+                                                          ]
+                                                        ) ;
+                                     rdf:type owl:Class
+                                   ] ;
+               rdfs:subClassOf :CalendarDateService ;
+               owl:disjointWith :ServicedRemoved .
+
+
+###  https://transit.ac.uk/ontologies/gtfs#ServicedRemoved
+:ServicedRemoved rdf:type owl:Class ;
+                 owl:equivalentClass [ owl:intersectionOf ( :CalendarDateService
+                                                            [ rdf:type owl:Restriction ;
+                                                              owl:onProperty :exception_type ;
+                                                              owl:hasValue 2
+                                                            ]
+                                                          ) ;
+                                       rdf:type owl:Class
+                                     ] ;
+                 rdfs:subClassOf :CalendarDateService .
+
+
 ###  https://transit.ac.uk/ontologies/gtfs#Shape
 :Shape rdf:type owl:Class ;
-       rdfs:subClassOf owl:Thing .
+       rdfs:subClassOf owl:Thing ;
+       rdfs:comment "A geometric representation of the physical path travelled by a transport service."@en ;
+       rdfs:label "Shape"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#Station
@@ -4270,7 +4379,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#Stop
 :Stop rdf:type owl:Class ;
-      rdfs:subClassOf :RecordWithAccessibilityInformation ,
+      rdfs:subClassOf owl:Thing ,
                       [ rdf:type owl:Restriction ;
                         owl:onProperty :hasLevel ;
                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
@@ -4336,7 +4445,9 @@ xsd:date rdf:type rdfs:Datatype .
                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                       ] ;
       owl:hasKey ( :stop_id
-                 ) .
+                 ) ;
+      rdfs:comment "A passenger access point where travellers may board, alight, or transfer between transport services."@en ;
+      rdfs:label "Stop"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#StopAccessibleViaStationOnly
@@ -4350,8 +4461,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                        ) ;
                                                     rdf:type owl:Class
                                                   ] ;
-                              rdfs:subClassOf :Platform ,
-                                              :StopWithStopAccessInformation .
+                              rdfs:subClassOf :StopWithStopAccessInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#StopDirectlyAccessibleFromStreet
@@ -4365,8 +4475,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                            ) ;
                                                         rdf:type owl:Class
                                                       ] ;
-                                  rdfs:subClassOf :Platform ,
-                                                  :StopWithStopAccessInformation .
+                                  rdfs:subClassOf :StopWithStopAccessInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#StopLocation
@@ -4376,8 +4485,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                        ) ;
                                     rdf:type owl:Class
                                   ] ;
-              rdfs:subClassOf :OrphanStop ,
-                              :StopOrPlatform .
+              rdfs:subClassOf :StopOrPlatform .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#StopOrPlatform
@@ -4414,10 +4522,12 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#StopTime
 :StopTime rdf:type owl:Class ;
-          rdfs:subClassOf :RecordWithPickupInformation ;
+          rdfs:subClassOf owl:Thing ;
           owl:hasKey ( :hasTrip
                        :stop_sequence
-                     ) .
+                     ) ;
+          rdfs:comment "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."@en ;
+          rdfs:label "StopTime"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#StopWithStopAccessInformation
@@ -4453,7 +4563,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://transit.ac.uk/ontologies/gtfs#Trip
 :Trip rdf:type owl:Class ;
-      rdfs:subClassOf :RecordWithAccessibilityInformation ,
+      rdfs:subClassOf owl:Thing ,
                       [ rdf:type owl:Restriction ;
                         owl:onProperty :hasRoute ;
                         owl:cardinality "1"^^xsd:nonNegativeInteger
@@ -4499,7 +4609,9 @@ xsd:date rdf:type rdfs:Datatype .
                         owl:maxCardinality "1"^^xsd:nonNegativeInteger
                       ] ;
       owl:hasKey ( :trip_id
-                 ) .
+                 ) ;
+      rdfs:comment "A specific vehicle journey that operates according to a defined route and service schedule."@en ;
+      rdfs:label "Trip"@en .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#TripInDirectionA
@@ -4565,7 +4677,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                             ) ;
                                                          rdf:type owl:Class
                                                        ] ;
-                                   rdfs:subClassOf :Trip .
+                                   rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#TripWithNoBicycleSpaces
@@ -4644,7 +4756,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                             ) ;
                                                          rdf:type owl:Class
                                                        ] ;
-                                   rdfs:subClassOf :Trip .
+                                   rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#TripWithNoWheelchairAccessibilityInformation
@@ -4664,7 +4776,7 @@ xsd:date rdf:type rdfs:Datatype .
                                                                                        ) ;
                                                                     rdf:type owl:Class
                                                                   ] ;
-                                              rdfs:subClassOf :Trip .
+                                              rdfs:subClassOf :RecordWithAccessibilityInformation .
 
 
 ###  https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute
@@ -4711,6 +4823,15 @@ xsd:date rdf:type rdfs:Datatype .
                 :Stop
                 :StopTime
                 :Trip
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :AgencyCoordinationRequiredForContinuousStoppingPickup
+                :ContinuousStoppingPickup
+                :DriverCoordinationRequiredForContinuousStoppingPickup
+                :NoContinuousStoppingPickup
               )
 ] .
 

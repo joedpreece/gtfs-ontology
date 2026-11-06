@@ -10,257 +10,17 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1002",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
-    }, {
-      "@id" : "_:genid1004"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1004",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid1008"
-    }, {
-      "@id" : "_:genid1006"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1006",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "0"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
-  } ]
-}, {
-  "@id" : "_:genid1008",
+  "@id" : "_:genid1001",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
-  } ]
-}, {
-  "@id" : "_:genid1010",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
-    }, {
-      "@id" : "_:genid1012"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1012",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "2"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
-  } ]
-}, {
-  "@id" : "_:genid1014",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lat"
-  } ]
-}, {
-  "@id" : "_:genid1015",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lon"
-  } ]
-}, {
-  "@id" : "_:genid1016",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_name"
-  } ]
-}, {
-  "@id" : "_:genid1017",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
-    }, {
-      "@id" : "_:genid1019"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1019",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "2"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
-  } ]
-}, {
-  "@id" : "_:genid1021",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
-    }, {
-      "@id" : "_:genid1023"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1023",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
-  } ]
-}, {
-  "@id" : "_:genid1025",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
-    }, {
-      "@id" : "_:genid1027"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1027",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "4"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
-  } ]
-}, {
-  "@id" : "_:genid1029",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
-    }, {
-      "@id" : "_:genid1031"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1031",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "7"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
-  } ]
-}, {
-  "@id" : "_:genid1033",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
-    }, {
-      "@id" : "_:genid1035"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1035",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "3"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
-  } ]
-}, {
-  "@id" : "_:genid1037",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
-    }, {
-      "@id" : "_:genid1039"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1039",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "12"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
-  } ]
-}, {
-  "@id" : "_:genid1041",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid1049"
-    }, {
-      "@id" : "_:genid1043"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1043",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid1047"
-    }, {
-      "@id" : "_:genid1045"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1045",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "0"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
   } ]
 }, {
-  "@id" : "_:genid1047",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
-  } ]
-}, {
-  "@id" : "_:genid1049",
+  "@id" : "_:genid1003",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
@@ -270,67 +30,57 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1052",
+  "@id" : "_:genid1006",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+      "@id" : "_:genid1010"
     }, {
-      "@id" : "_:genid1054"
+      "@id" : "_:genid1008"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1054",
+  "@id" : "_:genid1008",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "0"
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "3"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
   } ]
 }, {
-  "@id" : "_:genid1056",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
-    }, {
-      "@id" : "_:genid1058"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1058",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#isParentStationOf"
-  } ]
-}, {
-  "@id" : "_:genid1060",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
-    }, {
-      "@id" : "_:genid1062"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1062",
+  "@id" : "_:genid1010",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid1066"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
-      "@id" : "_:genid1064"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#StopTime"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1064",
+  "@id" : "_:genid1013",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
+    }, {
+      "@id" : "_:genid1015"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1015",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid1019"
+    }, {
+      "@id" : "_:genid1017"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1017",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -340,7 +90,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid1066",
+  "@id" : "_:genid1019",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -350,17 +100,67 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid1068",
+  "@id" : "_:genid1021",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
     }, {
-      "@id" : "_:genid1070"
+      "@id" : "_:genid1023"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1070",
+  "@id" : "_:genid1023",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "2"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
+  } ]
+}, {
+  "@id" : "_:genid1025",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lat"
+  } ]
+}, {
+  "@id" : "_:genid1026",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lon"
+  } ]
+}, {
+  "@id" : "_:genid1027",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_name"
+  } ]
+}, {
+  "@id" : "_:genid1028",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
+    }, {
+      "@id" : "_:genid1030"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1030",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -370,17 +170,17 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid1072",
+  "@id" : "_:genid1032",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
     }, {
-      "@id" : "_:genid1074"
+      "@id" : "_:genid1034"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1074",
+  "@id" : "_:genid1034",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -390,21 +190,221 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid1076",
+  "@id" : "_:genid1036",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"
+      "@id" : "_:genid1038"
     } ]
+  } ]
+}, {
+  "@id" : "_:genid1038",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "4"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
+  } ]
+}, {
+  "@id" : "_:genid1040",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
+    }, {
+      "@id" : "_:genid1042"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1042",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "7"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
+  } ]
+}, {
+  "@id" : "_:genid1044",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+    }, {
+      "@id" : "_:genid1046"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1046",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "3"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
+  } ]
+}, {
+  "@id" : "_:genid1048",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
+    }, {
+      "@id" : "_:genid1050"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1050",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "12"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
+  } ]
+}, {
+  "@id" : "_:genid1052",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid1060"
+    }, {
+      "@id" : "_:genid1054"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1054",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid1058"
+    }, {
+      "@id" : "_:genid1056"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1056",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
+  } ]
+}, {
+  "@id" : "_:genid1058",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
+  } ]
+}, {
+  "@id" : "_:genid1060",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
+    }, {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#StopTime"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1063",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+    }, {
+      "@id" : "_:genid1065"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1065",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation"
+  } ]
+}, {
+  "@id" : "_:genid1067",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+    }, {
+      "@id" : "_:genid1069"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1069",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#isParentStationOf"
+  } ]
+}, {
+  "@id" : "_:genid1071",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
+    }, {
+      "@id" : "_:genid1073"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1073",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid1077"
+    }, {
+      "@id" : "_:genid1075"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1075",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
+  } ]
+}, {
+  "@id" : "_:genid1077",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
   "@id" : "_:genid1079",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
     }, {
       "@id" : "_:genid1081"
     } ]
@@ -417,10 +417,60 @@
     "@value" : "2"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
   "@id" : "_:genid1083",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
+    }, {
+      "@id" : "_:genid1085"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1085",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
+  } ]
+}, {
+  "@id" : "_:genid1087",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
+    }, {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1090",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
+    }, {
+      "@id" : "_:genid1092"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1092",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "2"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
+  } ]
+}, {
+  "@id" : "_:genid1094",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -430,7 +480,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_id"
   } ]
 }, {
-  "@id" : "_:genid1084",
+  "@id" : "_:genid1095",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -440,7 +490,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
   } ]
 }, {
-  "@id" : "_:genid1085",
+  "@id" : "_:genid1096",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -450,7 +500,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_id"
   } ]
 }, {
-  "@id" : "_:genid1086",
+  "@id" : "_:genid1097",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -460,7 +510,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#cemv_support"
   } ]
 }, {
-  "@id" : "_:genid1087",
+  "@id" : "_:genid1098",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -470,7 +520,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_drop_off"
   } ]
 }, {
-  "@id" : "_:genid1088",
+  "@id" : "_:genid1099",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -480,7 +530,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
   } ]
 }, {
-  "@id" : "_:genid1089",
+  "@id" : "_:genid1100",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -490,7 +540,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#network_id"
   } ]
 }, {
-  "@id" : "_:genid1090",
+  "@id" : "_:genid1101",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -500,7 +550,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_color"
   } ]
 }, {
-  "@id" : "_:genid1091",
+  "@id" : "_:genid1102",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -510,7 +560,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_desc"
   } ]
 }, {
-  "@id" : "_:genid1092",
+  "@id" : "_:genid1103",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -520,7 +570,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_long_name"
   } ]
 }, {
-  "@id" : "_:genid1093",
+  "@id" : "_:genid1104",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -530,7 +580,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_short_name"
   } ]
 }, {
-  "@id" : "_:genid1094",
+  "@id" : "_:genid1105",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -540,7 +590,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_sort_order"
   } ]
 }, {
-  "@id" : "_:genid1095",
+  "@id" : "_:genid1106",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -550,7 +600,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_text_color"
   } ]
 }, {
-  "@id" : "_:genid1096",
+  "@id" : "_:genid1107",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -560,17 +610,17 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_url"
   } ]
 }, {
-  "@id" : "_:genid1098",
+  "@id" : "_:genid1109",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
-      "@id" : "_:genid1100"
+      "@id" : "_:genid1111"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1100",
+  "@id" : "_:genid1111",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -580,17 +630,17 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#cemv_support"
   } ]
 }, {
-  "@id" : "_:genid1102",
+  "@id" : "_:genid1113",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
-      "@id" : "_:genid1104"
+      "@id" : "_:genid1115"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1104",
+  "@id" : "_:genid1115",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -600,17 +650,17 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#cemv_support"
   } ]
 }, {
-  "@id" : "_:genid1106",
+  "@id" : "_:genid1117",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
-      "@id" : "_:genid1108"
+      "@id" : "_:genid1119"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1108",
+  "@id" : "_:genid1119",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -620,64 +670,14 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#cemv_support"
   } ]
 }, {
-  "@id" : "_:genid1110",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
-    }, {
-      "@id" : "_:genid1112"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1112",
+  "@id" : "_:genid1121",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#friday"
-  } ]
-}, {
-  "@id" : "_:genid1114",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
-    }, {
-      "@id" : "_:genid1116"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1116",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#monday"
-  } ]
-}, {
-  "@id" : "_:genid1118",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
-    }, {
-      "@id" : "_:genid1120"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1120",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#saturday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#service_id"
   } ]
 }, {
   "@id" : "_:genid1122",
@@ -697,7 +697,7 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#sunday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#friday"
   } ]
 }, {
   "@id" : "_:genid1126",
@@ -717,7 +717,7 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#thursday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#monday"
   } ]
 }, {
   "@id" : "_:genid1130",
@@ -737,7 +737,7 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#tuesday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#saturday"
   } ]
 }, {
   "@id" : "_:genid1134",
@@ -757,7 +757,7 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wednesday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#sunday"
   } ]
 }, {
   "@id" : "_:genid1138",
@@ -774,10 +774,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
+    "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#friday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#thursday"
   } ]
 }, {
   "@id" : "_:genid1142",
@@ -794,10 +794,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
+    "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#monday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#tuesday"
   } ]
 }, {
   "@id" : "_:genid1146",
@@ -814,10 +814,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
+    "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#saturday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wednesday"
   } ]
 }, {
   "@id" : "_:genid1150",
@@ -837,7 +837,7 @@
     "@value" : "0"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#sunday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#friday"
   } ]
 }, {
   "@id" : "_:genid1154",
@@ -857,7 +857,7 @@
     "@value" : "0"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#thursday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#monday"
   } ]
 }, {
   "@id" : "_:genid1158",
@@ -877,7 +877,7 @@
     "@value" : "0"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#tuesday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#saturday"
   } ]
 }, {
   "@id" : "_:genid1162",
@@ -897,14 +897,14 @@
     "@value" : "0"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wednesday"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#sunday"
   } ]
 }, {
   "@id" : "_:genid1166",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
     }, {
       "@id" : "_:genid1168"
     } ]
@@ -914,13 +914,113 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#thursday"
+  } ]
+}, {
+  "@id" : "_:genid1170",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
+    }, {
+      "@id" : "_:genid1172"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1172",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#tuesday"
+  } ]
+}, {
+  "@id" : "_:genid1174",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
+    }, {
+      "@id" : "_:genid1176"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1176",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wednesday"
+  } ]
+}, {
+  "@id" : "_:genid1178",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService"
+    }, {
+      "@id" : "_:genid1180"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1180",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#exception_type"
+  } ]
+}, {
+  "@id" : "_:genid1182",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService"
+    }, {
+      "@id" : "_:genid1184"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1184",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "2"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#exception_type"
+  } ]
+}, {
+  "@id" : "_:genid1186",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+    }, {
+      "@id" : "_:genid1188"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1188",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
   } ]
 }, {
-  "@id" : "_:genid1170",
+  "@id" : "_:genid1190",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -930,7 +1030,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lat"
   } ]
 }, {
-  "@id" : "_:genid1171",
+  "@id" : "_:genid1191",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -940,7 +1040,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lon"
   } ]
 }, {
-  "@id" : "_:genid1172",
+  "@id" : "_:genid1192",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -950,7 +1050,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_name"
   } ]
 }, {
-  "@id" : "_:genid1173",
+  "@id" : "_:genid1193",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -960,7 +1060,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#hasLevel"
   } ]
 }, {
-  "@id" : "_:genid1174",
+  "@id" : "_:genid1194",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -970,7 +1070,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation"
   } ]
 }, {
-  "@id" : "_:genid1175",
+  "@id" : "_:genid1195",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -980,7 +1080,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_id"
   } ]
 }, {
-  "@id" : "_:genid1176",
+  "@id" : "_:genid1196",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -990,7 +1090,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
   } ]
 }, {
-  "@id" : "_:genid1177",
+  "@id" : "_:genid1197",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1000,7 +1100,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#platform_code"
   } ]
 }, {
-  "@id" : "_:genid1178",
+  "@id" : "_:genid1198",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1010,7 +1110,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_access"
   } ]
 }, {
-  "@id" : "_:genid1179",
+  "@id" : "_:genid1199",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1020,7 +1120,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_code"
   } ]
 }, {
-  "@id" : "_:genid1180",
+  "@id" : "_:genid1200",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1030,7 +1130,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_desc"
   } ]
 }, {
-  "@id" : "_:genid1181",
+  "@id" : "_:genid1201",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1040,7 +1140,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lat"
   } ]
 }, {
-  "@id" : "_:genid1182",
+  "@id" : "_:genid1202",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1050,7 +1150,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lon"
   } ]
 }, {
-  "@id" : "_:genid1183",
+  "@id" : "_:genid1203",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1060,7 +1160,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_name"
   } ]
 }, {
-  "@id" : "_:genid1184",
+  "@id" : "_:genid1204",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1070,7 +1170,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_timezone"
   } ]
 }, {
-  "@id" : "_:genid1185",
+  "@id" : "_:genid1205",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1080,7 +1180,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_url"
   } ]
 }, {
-  "@id" : "_:genid1186",
+  "@id" : "_:genid1206",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1090,7 +1190,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#tts_stop_name"
   } ]
 }, {
-  "@id" : "_:genid1187",
+  "@id" : "_:genid1207",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1100,7 +1200,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid1188",
+  "@id" : "_:genid1208",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1110,7 +1210,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#zone_id"
   } ]
 }, {
-  "@id" : "_:genid1190",
+  "@id" : "_:genid1210",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
@@ -1118,11 +1218,11 @@
     }, {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"
     }, {
-      "@id" : "_:genid1192"
+      "@id" : "_:genid1212"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1192",
+  "@id" : "_:genid1212",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1132,7 +1232,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_access"
   } ]
 }, {
-  "@id" : "_:genid1195",
+  "@id" : "_:genid1215",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
@@ -1140,11 +1240,11 @@
     }, {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"
     }, {
-      "@id" : "_:genid1197"
+      "@id" : "_:genid1217"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1197",
+  "@id" : "_:genid1217",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1154,7 +1254,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_access"
   } ]
 }, {
-  "@id" : "_:genid1200",
+  "@id" : "_:genid1220",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
@@ -1164,27 +1264,27 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1203",
+  "@id" : "_:genid1223",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
     }, {
-      "@id" : "_:genid1205"
+      "@id" : "_:genid1225"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1205",
+  "@id" : "_:genid1225",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid1209"
+      "@id" : "_:genid1229"
     }, {
-      "@id" : "_:genid1207"
+      "@id" : "_:genid1227"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1207",
+  "@id" : "_:genid1227",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1194,7 +1294,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
   } ]
 }, {
-  "@id" : "_:genid1209",
+  "@id" : "_:genid1229",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1204,7 +1304,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#location_type"
   } ]
 }, {
-  "@id" : "_:genid1211",
+  "@id" : "_:genid1231",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1214,7 +1314,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lat"
   } ]
 }, {
-  "@id" : "_:genid1212",
+  "@id" : "_:genid1232",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1224,7 +1324,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lon"
   } ]
 }, {
-  "@id" : "_:genid1213",
+  "@id" : "_:genid1233",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1234,161 +1334,11 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_name"
   } ]
 }, {
-  "@id" : "_:genid1216",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
-    }, {
-      "@id" : "_:genid1218"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1218",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
-  } ]
-}, {
-  "@id" : "_:genid1220",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
-    }, {
-      "@id" : "_:genid1222"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid1222",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
-  } ]
-}, {
-  "@id" : "_:genid1224",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasRoute"
-  } ]
-}, {
-  "@id" : "_:genid1225",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasService"
-  } ]
-}, {
-  "@id" : "_:genid1226",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasShape"
-  } ]
-}, {
-  "@id" : "_:genid1227",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_id"
-  } ]
-}, {
-  "@id" : "_:genid1228",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
-  } ]
-}, {
-  "@id" : "_:genid1229",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#block_id"
-  } ]
-}, {
-  "@id" : "_:genid1230",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
-  } ]
-}, {
-  "@id" : "_:genid1231",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#direction_id"
-  } ]
-}, {
-  "@id" : "_:genid1232",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_headsign"
-  } ]
-}, {
-  "@id" : "_:genid1233",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_short_name"
-  } ]
-}, {
-  "@id" : "_:genid1234",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible"
-  } ]
-}, {
   "@id" : "_:genid1236",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
       "@id" : "_:genid1238"
     } ]
@@ -1398,17 +1348,17 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
+    "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#direction_id"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
   } ]
 }, {
   "@id" : "_:genid1240",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
       "@id" : "_:genid1242"
     } ]
@@ -1418,66 +1368,116 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "1"
+    "@value" : "0"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#direction_id"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
   } ]
 }, {
   "@id" : "_:genid1244",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
-    }, {
-      "@id" : "_:genid1246"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasRoute"
+  } ]
+}, {
+  "@id" : "_:genid1245",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasService"
   } ]
 }, {
   "@id" : "_:genid1246",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasShape"
+  } ]
+}, {
+  "@id" : "_:genid1247",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_id"
+  } ]
+}, {
+  "@id" : "_:genid1248",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
   } ]
 }, {
-  "@id" : "_:genid1248",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
-    }, {
-      "@id" : "_:genid1250"
-    } ]
+  "@id" : "_:genid1249",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#block_id"
   } ]
 }, {
   "@id" : "_:genid1250",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
   } ]
 }, {
+  "@id" : "_:genid1251",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#direction_id"
+  } ]
+}, {
   "@id" : "_:genid1252",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
-    }, {
-      "@id" : "_:genid1254"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_headsign"
+  } ]
+}, {
+  "@id" : "_:genid1253",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_short_name"
   } ]
 }, {
   "@id" : "_:genid1254",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+  "http://www.w3.org/2002/07/owl#maxCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
@@ -1498,10 +1498,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "2"
+    "@value" : "0"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#direction_id"
   } ]
 }, {
   "@id" : "_:genid1260",
@@ -1515,30 +1515,30 @@
   } ]
 }, {
   "@id" : "_:genid1262",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid1266"
-    }, {
-      "@id" : "_:genid1264"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#direction_id"
   } ]
 }, {
   "@id" : "_:genid1264",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "0"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    }, {
+      "@id" : "_:genid1266"
+    } ]
   } ]
 }, {
   "@id" : "_:genid1266",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
+    "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
@@ -1558,7 +1558,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "2"
+    "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
@@ -1575,33 +1575,33 @@
   } ]
 }, {
   "@id" : "_:genid1274",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid1278"
-    }, {
-      "@id" : "_:genid1276"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible"
   } ]
 }, {
   "@id" : "_:genid1276",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#cardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "0"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    }, {
+      "@id" : "_:genid1278"
+    } ]
   } ]
 }, {
   "@id" : "_:genid1278",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
+    "@value" : "2"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
   } ]
 }, {
   "@id" : "_:genid1280",
@@ -1615,6 +1615,106 @@
   } ]
 }, {
   "@id" : "_:genid1282",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid1286"
+    }, {
+      "@id" : "_:genid1284"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1284",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
+  } ]
+}, {
+  "@id" : "_:genid1286",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed"
+  } ]
+}, {
+  "@id" : "_:genid1288",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    }, {
+      "@id" : "_:genid1290"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1290",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "2"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
+  } ]
+}, {
+  "@id" : "_:genid1292",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    }, {
+      "@id" : "_:genid1294"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1294",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "_:genid1298"
+    }, {
+      "@id" : "_:genid1296"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1296",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
+  } ]
+}, {
+  "@id" : "_:genid1298",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "0"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#cars_allowed"
+  } ]
+}, {
+  "@id" : "_:genid1300",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    }, {
+      "@id" : "_:genid1302"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1302",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1624,27 +1724,27 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible"
   } ]
 }, {
-  "@id" : "_:genid1284",
+  "@id" : "_:genid1304",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
     }, {
-      "@id" : "_:genid1286"
+      "@id" : "_:genid1306"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1286",
+  "@id" : "_:genid1306",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid1290"
+      "@id" : "_:genid1310"
     }, {
-      "@id" : "_:genid1288"
+      "@id" : "_:genid1308"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1288",
+  "@id" : "_:genid1308",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -1654,7 +1754,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible"
   } ]
 }, {
-  "@id" : "_:genid1290",
+  "@id" : "_:genid1310",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1664,17 +1764,17 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible"
   } ]
 }, {
-  "@id" : "_:genid1292",
+  "@id" : "_:genid1312",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
     }, {
-      "@id" : "_:genid1294"
+      "@id" : "_:genid1314"
     } ]
   } ]
 }, {
-  "@id" : "_:genid1294",
+  "@id" : "_:genid1314",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -1684,7 +1784,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
   } ]
 }, {
-  "@id" : "_:genid1296",
+  "@id" : "_:genid1316",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1710,7 +1810,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1307",
+  "@id" : "_:genid1327",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1738,7 +1838,21 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1319",
+  "@id" : "_:genid1339",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForContinuousStoppingPickup"
+    }, {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#ContinuousStoppingPickup"
+    }, {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForContinuousStoppingPickup"
+    }, {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#NoContinuousStoppingPickup"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid1344",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1756,7 +1870,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1326",
+  "@id" : "_:genid1351",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1768,7 +1882,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1330",
+  "@id" : "_:genid1355",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1780,7 +1894,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1334",
+  "@id" : "_:genid1359",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1792,7 +1906,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1338",
+  "@id" : "_:genid1363",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1804,7 +1918,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1342",
+  "@id" : "_:genid1367",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1816,7 +1930,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1346",
+  "@id" : "_:genid1371",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -1828,7 +1942,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid1350",
+  "@id" : "_:genid1375",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -4243,14 +4357,34 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type"
   } ]
 }, {
-  "@id" : "_:genid968",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
-    }, {
-      "@id" : "_:genid970"
-    } ]
+  "@id" : "_:genid965",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#date"
+  } ]
+}, {
+  "@id" : "_:genid966",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#exception_type"
+  } ]
+}, {
+  "@id" : "_:genid969",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#end_date"
   } ]
 }, {
   "@id" : "_:genid970",
@@ -4260,30 +4394,120 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#friday"
+  } ]
+}, {
+  "@id" : "_:genid971",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#monday"
   } ]
 }, {
   "@id" : "_:genid972",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#saturday"
+  } ]
+}, {
+  "@id" : "_:genid973",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#start_date"
+  } ]
+}, {
+  "@id" : "_:genid974",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#sunday"
+  } ]
+}, {
+  "@id" : "_:genid975",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#thursday"
+  } ]
+}, {
+  "@id" : "_:genid976",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#tuesday"
+  } ]
+}, {
+  "@id" : "_:genid977",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wednesday"
+  } ]
+}, {
+  "@id" : "_:genid979",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+    }, {
+      "@id" : "_:genid981"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid981",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation"
+  } ]
+}, {
+  "@id" : "_:genid983",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
     }, {
-      "@id" : "_:genid974"
+      "@id" : "_:genid985"
     } ]
   } ]
 }, {
-  "@id" : "_:genid974",
+  "@id" : "_:genid985",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#unionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid978"
+      "@id" : "_:genid989"
     }, {
-      "@id" : "_:genid976"
+      "@id" : "_:genid987"
     } ]
   } ]
 }, {
-  "@id" : "_:genid976",
+  "@id" : "_:genid987",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#cardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -4293,7 +4517,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid978",
+  "@id" : "_:genid989",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -4303,17 +4527,17 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid980",
+  "@id" : "_:genid991",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
     }, {
-      "@id" : "_:genid982"
+      "@id" : "_:genid993"
     } ]
   } ]
 }, {
-  "@id" : "_:genid982",
+  "@id" : "_:genid993",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -4323,61 +4547,11 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
-  "@id" : "_:genid984",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
-    }, {
-      "@id" : "_:genid986"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid986",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "2"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
-  } ]
-}, {
-  "@id" : "_:genid988",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "_:genid992"
-    }, {
-      "@id" : "_:genid990"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid990",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#hasValue" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "0"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
-  } ]
-}, {
-  "@id" : "_:genid992",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
-    }, {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#StopTime"
-    } ]
-  } ]
-}, {
   "@id" : "_:genid995",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid999"
+      "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
     }, {
       "@id" : "_:genid997"
     } ]
@@ -4387,19 +4561,19 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#hasValue" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#integer",
-    "@value" : "3"
+    "@value" : "2"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding"
   } ]
 }, {
   "@id" : "_:genid999",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
+      "@id" : "_:genid1003"
     }, {
-      "@id" : "https://transit.ac.uk/ontologies/gtfs#StopTime"
+      "@id" : "_:genid1001"
     } ]
   } ]
 }, {
@@ -4428,7 +4602,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-06-19"
+    "@value" : "2026-11-04"
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@id" : "https://creativecommons.org/licenses/by/4.0"
@@ -4440,7 +4614,7 @@
     "@value" : "A GTFS Application Ontology"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
-    "@value" : "dvla"
+    "@value" : "gtfs"
   } ],
   "http://purl.org/vocab/vann/preferredNamespaceUri" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs"
@@ -4450,10 +4624,10 @@
     "@value" : "gtfs"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs/0.1.0"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs/0.4.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.1.0"
+    "@value" : "0.4.0"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute",
@@ -4467,8 +4641,16 @@
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Agency",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An organisation responsible for planning, operating, or managing one or more public transport services."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Agency"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation"
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
     "@id" : "_:genid920"
   }, {
@@ -4506,7 +4688,7 @@
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithCEMVSupport",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Agency"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid937"
@@ -4515,7 +4697,7 @@
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithNoCEMVInformation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Agency"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid941"
@@ -4524,7 +4706,7 @@
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithoutCEMVSupport",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Agency"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid949"
@@ -4541,6 +4723,14 @@
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#BookingRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "BookingRule"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
@@ -4565,8 +4755,20 @@
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A service definition or exception that applies to one or more specific dates."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CalendarDateService"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Service"
+  }, {
+    "@id" : "_:genid965"
+  }, {
+    "@id" : "_:genid966"
   } ],
   "http://www.w3.org/2002/07/owl#disjointWith" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
@@ -4581,8 +4783,34 @@
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A regularly recurring service defined by a pattern of operation across days of the week within a specified date range."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CalendarService"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Service"
+  }, {
+    "@id" : "_:genid969"
+  }, {
+    "@id" : "_:genid970"
+  }, {
+    "@id" : "_:genid971"
+  }, {
+    "@id" : "_:genid972"
+  }, {
+    "@id" : "_:genid973"
+  }, {
+    "@id" : "_:genid974"
+  }, {
+    "@id" : "_:genid975"
+  }, {
+    "@id" : "_:genid976"
+  }, {
+    "@id" : "_:genid977"
   } ],
   "http://www.w3.org/2002/07/owl#hasKey" : [ {
     "@list" : [ {
@@ -4599,34 +4827,34 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid968"
+    "@id" : "_:genid979"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStopInheritingAccessibilityFromParent",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid972"
+    "@id" : "_:genid983"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStopWithAccessiblePathFromOutsideStation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid980"
+    "@id" : "_:genid991"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStopWithNoAccessiblePathFromOutsideStation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid984"
+    "@id" : "_:genid995"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ContinuousStoppingPickup",
@@ -4635,7 +4863,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid988"
+    "@id" : "_:genid999"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForContinuousStoppingPickup",
@@ -4644,18 +4872,16 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid995"
+    "@id" : "_:genid1006"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceInheritingAccessibilityFromStation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStopInheritingAccessibilityFromParent"
-  }, {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1002"
+    "@id" : "_:genid1013"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit",
@@ -4663,36 +4889,32 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
   }, {
-    "@id" : "_:genid1014"
+    "@id" : "_:genid1025"
   }, {
-    "@id" : "_:genid1015"
+    "@id" : "_:genid1026"
   }, {
-    "@id" : "_:genid1016"
+    "@id" : "_:genid1027"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1010"
+    "@id" : "_:genid1021"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceWithNoAccessiblePathToPlatforms",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStopWithNoAccessiblePathFromOutsideStation"
-  }, {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1017"
+    "@id" : "_:genid1028"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceWithWheelchairAccessibility",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStopWithAccessiblePathFromOutsideStation"
-  }, {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1021"
+    "@id" : "_:genid1032"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#FerryRoute",
@@ -4701,7 +4923,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1025"
+    "@id" : "_:genid1036"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#FunicularRoute",
@@ -4710,7 +4932,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1029"
+    "@id" : "_:genid1040"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#GenericNode",
@@ -4719,23 +4941,47 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1033"
+    "@id" : "_:genid1044"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Level",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Level"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Location",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A geographical place, area, or point of interest relevant to transport operations or passenger movements."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Location"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#LocationGroup",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "LocationGroup"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
@@ -4746,7 +4992,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1037"
+    "@id" : "_:genid1048"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#NoContinuousStoppingPickup",
@@ -4755,7 +5001,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1041"
+    "@id" : "_:genid1052"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop",
@@ -4764,7 +5010,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1052"
+    "@id" : "_:genid1063"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ParentStop",
@@ -4773,45 +5019,43 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1056"
+    "@id" : "_:genid1067"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithNoAccessibilityInformation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1060"
+    "@id" : "_:genid1071"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithNoWheelchairAccessibility",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1068"
+    "@id" : "_:genid1079"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopWithPartialWheelchairAccessibility",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1072"
+    "@id" : "_:genid1083"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Platform",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#ChildStop"
-  }, {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1076"
+    "@id" : "_:genid1087"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RailRoute",
@@ -4820,7 +5064,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1079"
+    "@id" : "_:genid1090"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation",
@@ -4843,36 +5087,44 @@
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Route",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Route"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"
-  }, {
-    "@id" : "_:genid1083"
-  }, {
-    "@id" : "_:genid1084"
-  }, {
-    "@id" : "_:genid1085"
-  }, {
-    "@id" : "_:genid1086"
-  }, {
-    "@id" : "_:genid1087"
-  }, {
-    "@id" : "_:genid1088"
-  }, {
-    "@id" : "_:genid1089"
-  }, {
-    "@id" : "_:genid1090"
-  }, {
-    "@id" : "_:genid1091"
-  }, {
-    "@id" : "_:genid1092"
-  }, {
-    "@id" : "_:genid1093"
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
     "@id" : "_:genid1094"
   }, {
     "@id" : "_:genid1095"
   }, {
     "@id" : "_:genid1096"
+  }, {
+    "@id" : "_:genid1097"
+  }, {
+    "@id" : "_:genid1098"
+  }, {
+    "@id" : "_:genid1099"
+  }, {
+    "@id" : "_:genid1100"
+  }, {
+    "@id" : "_:genid1101"
+  }, {
+    "@id" : "_:genid1102"
+  }, {
+    "@id" : "_:genid1103"
+  }, {
+    "@id" : "_:genid1104"
+  }, {
+    "@id" : "_:genid1105"
+  }, {
+    "@id" : "_:genid1106"
+  }, {
+    "@id" : "_:genid1107"
   } ],
   "http://www.w3.org/2002/07/owl#hasKey" : [ {
     "@list" : [ {
@@ -4884,39 +5136,43 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation"
-  }, {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1098"
+    "@id" : "_:genid1109"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVInformation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation"
-  }, {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1102"
+    "@id" : "_:genid1113"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RouteWithNoCEMVSupport",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithCEMVInformation"
-  }, {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1106"
+    "@id" : "_:genid1117"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Service",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A specification of the dates and times on which transport operations are available to passengers."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Service"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  }, {
+    "@id" : "_:genid1121"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableFriday",
@@ -4924,8 +5180,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableFriday"
+  } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1110"
+    "@id" : "_:genid1122"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableMonday",
@@ -4933,8 +5192,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableMonday"
+  } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1114"
+    "@id" : "_:genid1126"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSaturday",
@@ -4942,8 +5204,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSaturday"
+  } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1118"
+    "@id" : "_:genid1130"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableSunday",
@@ -4951,8 +5216,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSunday"
+  } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1122"
+    "@id" : "_:genid1134"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableThursday",
@@ -4960,8 +5228,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableThursday"
+  } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1126"
+    "@id" : "_:genid1138"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableTuesday",
@@ -4969,8 +5240,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableTuesday"
+  } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1130"
+    "@id" : "_:genid1142"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceAvailableWednesday",
@@ -4978,8 +5252,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableWednesday"
+  } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1134"
+    "@id" : "_:genid1146"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableFriday",
@@ -4988,7 +5265,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1138"
+    "@id" : "_:genid1150"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableMonday",
@@ -4997,7 +5274,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1142"
+    "@id" : "_:genid1154"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSaturday",
@@ -5006,7 +5283,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1146"
+    "@id" : "_:genid1158"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableSunday",
@@ -5015,7 +5292,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1150"
+    "@id" : "_:genid1162"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableThursday",
@@ -5024,7 +5301,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1154"
+    "@id" : "_:genid1166"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableTuesday",
@@ -5033,7 +5310,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1158"
+    "@id" : "_:genid1170"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ServiceNotAvailableWednesday",
@@ -5042,11 +5319,40 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1162"
+    "@id" : "_:genid1174"
+  } ]
+}, {
+  "@id" : "https://transit.ac.uk/ontologies/gtfs#ServicedAdded",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#ServicedRemoved"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid1178"
+  } ]
+}, {
+  "@id" : "https://transit.ac.uk/ontologies/gtfs#ServicedRemoved",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid1182"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Shape",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A geometric representation of the physical path travelled by a transport service."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Shape"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
@@ -5056,52 +5362,60 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
   }, {
-    "@id" : "_:genid1170"
+    "@id" : "_:genid1190"
   }, {
-    "@id" : "_:genid1171"
+    "@id" : "_:genid1191"
   }, {
-    "@id" : "_:genid1172"
+    "@id" : "_:genid1192"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1166"
+    "@id" : "_:genid1186"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A passenger access point where travellers may board, alight, or transfer between transport services."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Stop"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid1173"
+    "@id" : "_:genid1193"
   }, {
-    "@id" : "_:genid1174"
+    "@id" : "_:genid1194"
   }, {
-    "@id" : "_:genid1175"
+    "@id" : "_:genid1195"
   }, {
-    "@id" : "_:genid1176"
+    "@id" : "_:genid1196"
   }, {
-    "@id" : "_:genid1177"
+    "@id" : "_:genid1197"
   }, {
-    "@id" : "_:genid1178"
+    "@id" : "_:genid1198"
   }, {
-    "@id" : "_:genid1179"
+    "@id" : "_:genid1199"
   }, {
-    "@id" : "_:genid1180"
+    "@id" : "_:genid1200"
   }, {
-    "@id" : "_:genid1181"
+    "@id" : "_:genid1201"
   }, {
-    "@id" : "_:genid1182"
+    "@id" : "_:genid1202"
   }, {
-    "@id" : "_:genid1183"
+    "@id" : "_:genid1203"
   }, {
-    "@id" : "_:genid1184"
+    "@id" : "_:genid1204"
   }, {
-    "@id" : "_:genid1185"
+    "@id" : "_:genid1205"
   }, {
-    "@id" : "_:genid1186"
+    "@id" : "_:genid1206"
   }, {
-    "@id" : "_:genid1187"
+    "@id" : "_:genid1207"
   }, {
-    "@id" : "_:genid1188"
+    "@id" : "_:genid1208"
   } ],
   "http://www.w3.org/2002/07/owl#hasKey" : [ {
     "@list" : [ {
@@ -5112,34 +5426,28 @@
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopAccessibleViaStationOnly",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Platform"
-  }, {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#StopWithStopAccessInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1190"
+    "@id" : "_:genid1210"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopDirectlyAccessibleFromStreet",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Platform"
-  }, {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#StopWithStopAccessInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1195"
+    "@id" : "_:genid1215"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopLocation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#OrphanStop"
-  }, {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1200"
+    "@id" : "_:genid1220"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform",
@@ -5147,20 +5455,28 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
   }, {
-    "@id" : "_:genid1211"
+    "@id" : "_:genid1231"
   }, {
-    "@id" : "_:genid1212"
+    "@id" : "_:genid1232"
   }, {
-    "@id" : "_:genid1213"
+    "@id" : "_:genid1233"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1203"
+    "@id" : "_:genid1223"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopTime",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "StopTime"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ],
   "http://www.w3.org/2002/07/owl#hasKey" : [ {
     "@list" : [ {
@@ -5182,7 +5498,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1216"
+    "@id" : "_:genid1236"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TramRoute",
@@ -5191,35 +5507,43 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1220"
+    "@id" : "_:genid1240"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A specific vehicle journey that operates according to a defined route and service schedule."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Trip"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
-    "@id" : "_:genid1224"
+    "@id" : "_:genid1244"
   }, {
-    "@id" : "_:genid1225"
+    "@id" : "_:genid1245"
   }, {
-    "@id" : "_:genid1226"
+    "@id" : "_:genid1246"
   }, {
-    "@id" : "_:genid1227"
+    "@id" : "_:genid1247"
   }, {
-    "@id" : "_:genid1228"
+    "@id" : "_:genid1248"
   }, {
-    "@id" : "_:genid1229"
+    "@id" : "_:genid1249"
   }, {
-    "@id" : "_:genid1230"
+    "@id" : "_:genid1250"
   }, {
-    "@id" : "_:genid1231"
+    "@id" : "_:genid1251"
   }, {
-    "@id" : "_:genid1232"
+    "@id" : "_:genid1252"
   }, {
-    "@id" : "_:genid1233"
+    "@id" : "_:genid1253"
   }, {
-    "@id" : "_:genid1234"
+    "@id" : "_:genid1254"
   } ],
   "http://www.w3.org/2002/07/owl#hasKey" : [ {
     "@list" : [ {
@@ -5236,7 +5560,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionB"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1236"
+    "@id" : "_:genid1256"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionB",
@@ -5245,7 +5569,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1240"
+    "@id" : "_:genid1260"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneBicycleSpace",
@@ -5254,7 +5578,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1244"
+    "@id" : "_:genid1264"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneCarSpace",
@@ -5263,16 +5587,16 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1248"
+    "@id" : "_:genid1268"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithAtLeastOneWheelchairSpace",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1252"
+    "@id" : "_:genid1272"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoBicycleSpaces",
@@ -5281,7 +5605,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1256"
+    "@id" : "_:genid1276"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoBikesAllowedInformation",
@@ -5290,7 +5614,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1260"
+    "@id" : "_:genid1280"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoCarSpaces",
@@ -5299,7 +5623,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1268"
+    "@id" : "_:genid1288"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoCarsAllowedInformation",
@@ -5308,25 +5632,25 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1272"
+    "@id" : "_:genid1292"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoWheelchairAccessibility",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1280"
+    "@id" : "_:genid1300"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripWithNoWheelchairAccessibilityInformation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip"
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1284"
+    "@id" : "_:genid1304"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute",
@@ -5335,7 +5659,7 @@
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid1292"
+    "@id" : "_:genid1312"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_email",
@@ -5521,7 +5845,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "CEMV Support"
+    "@value" : "CEMV support"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid828"
@@ -5529,6 +5853,46 @@
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#color",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A color encoded as a six-digit hexadecimal number. Refer to https://htmlcolorcodes.com to generate a valid value (the leading \"#\" must not be included)."
+  }, {
+    "@language" : "en",
+    "@value" : "A decimal value indicating a currency amount. The number of decimal places is specified by ISO 4217 for the accompanying currency code. All financial calculations should be processed as decimal, currency, or another equivalent type suitable for financial calculations. Processing currency amounts as float is discouraged due to gains or losses during calculations."
+  }, {
+    "@language" : "en",
+    "@value" : "A phone number."
+  }, {
+    "@language" : "en",
+    "@value" : "A string of UTF-8 characters intended to be displayed and therefore human readable."
+  }, {
+    "@language" : "en",
+    "@value" : "An IETF BCP 47 language code. See https://www.rfc-editor.org/info/rfc5646/ and http://www.w3.org/International/articles/language-tags/."
+  }, {
+    "@language" : "en",
+    "@value" : "An ISO 4217 alphabetical currency code. For the list of current currencies, refer to https://en.wikipedia.org/wiki/ISO_4217#Active_codes."
+  }, {
+    "@language" : "en",
+    "@value" : "An email address."
+  }, {
+    "@language" : "en",
+    "@value" : "An internal identifier, not intended to be shown to riders, consisting of a sequence of UTF-8 characters. Using only printable ASCII characters is recommended. IDs may be unique within a file or may reference IDs defined in other files."
+  }, {
+    "@language" : "en",
+    "@value" : "Service day in the YYYYMMDD format. Since time within a service day may be above 24:00:00, a service day may contain information for subsequent day(s)."
+  }, {
+    "@language" : "en",
+    "@value" : "Time in the HH:MM:SS format (H:MM:SS is also accepted). Represents a wall-clock time shown in the local time of the specified location."
+  }, {
+    "@language" : "en",
+    "@value" : "Time in the HH:MM:SS format (H:MM:SS is also accepted). The time is measured from \"noon minus 12h\" of the service day. For times occurring after midnight on the service day, values greater than 24:00:00 should be used."
+  }, {
+    "@language" : "en",
+    "@value" : "WGS84 latitude in decimal degrees. The value must be greater than or equal to -90.0 and less than or equal to 90.0."
+  }, {
+    "@language" : "en",
+    "@value" : "WGS84 longitude in decimal degrees. The value must be greater than or equal to -180.0 and less than or equal to 180.0."
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "color"
@@ -5710,9 +6074,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
-  } ],
-  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
-    "@id" : "https://transit.ac.uk/ontologies/gtfs#isParentStationOf"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#hasRoute",
@@ -5777,6 +6138,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Stop"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#language_code",
@@ -6163,6 +6527,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "text"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#thursday",

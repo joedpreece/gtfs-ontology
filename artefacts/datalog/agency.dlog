@@ -9,3 +9,7 @@
 [?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
     [?a, gtfs:cemv_support, "0"^^xsd:integer],
     [?a, rdf:type, gtfs:Agency].
+
+[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
+    NOT EXISTS ?v IN [?a, gtfs:cemv_support, ?v],
+    [?a, rdf:type, gtfs:Agency].
