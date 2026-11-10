@@ -8,7 +8,7 @@ from gtfs_ontology import gtfs_rml_iri, gtfs_owl_iri, gtfs_kg_iri, MAPPINGS_DIR,
     GTFS, GTFS_RML, CALENDAR_DATE_SERVICE_RML_FILE, CALENDAR_SERVICE_RML_FILE
 from gtfs_ontology.ontologies.dl import Agency, agency_id, agency_name, agency_url, \
     agency_timezone, agency_lang, agency_phone, agency_fare_url, agency_email, \
-    cemv_support, Stop, stop_id, stop_code, stop_name, tts_stop_name, stop_desc, \
+    cemv_support, StopLocation, stop_id, stop_code, stop_name, tts_stop_name, stop_desc, \
     stop_lat, stop_lon, zone_id, stop_url, \
     location_type, stop_timezone, wheelchair_boarding, platform_code, \
     stop_access, hasLevel, Route, route_id, route_short_name, route_long_name, \
@@ -180,7 +180,7 @@ def build_stop_mapping():
         g=g,
         triples_map=triples_map,
         template=f"{gtfs_kg_iri}/Stop/{{stop_id}}",
-        cost_model_classes=[Stop],
+        cost_model_classes=[StopLocation],
     )
 
     data_properties = [

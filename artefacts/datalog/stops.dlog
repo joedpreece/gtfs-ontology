@@ -1,4 +1,5 @@
-[?s, rdf:type, gtfs:OrphanStop] :-
+# Parentless stop
+[?s, rdf:type, gtfs:ParentlessStop] :-
     [?s, rdf:type, gtfs:Stop],
     NOT EXISTS ?p IN [?s, gtfs:hasParentStation, ?p].
 
@@ -6,23 +7,19 @@
     [?s, rdf:type, gtfs:Stop],
     [?s, gtfs:hasParentStation, ?p].
 
-[?s, rdf:type, gtfs:ParentStop] :-
-    [?s, rdf:type, gtfs:Stop],
-    [?s, gtfs:isParentStationOf, ?p].
-
 
 [?s, rdf:type, gtfs:StopOrPlatform] :-
-    [?s, rdf:type, gtfs:Stop],
+    [?s, rdf:type, gtfs:StopLocation],
     [?s, gtfs:location_type, "0"^^xsd:integer].
 
 [?s, rdf:type, gtfs:StopOrPlatform] :-
-    [?s, rdf:type, gtfs:Stop],
+    [?s, rdf:type, gtfs:StopLocation],
     NOT EXISTS ?lt IN [?s, gtfs:location_type, ?lt].
 
 
-[?s, rdf:type, gtfs:StopLocation] :-
+[?s, rdf:type, gtfs:Stop] :-
     [?s, rdf:type, gtfs:StopOrPlatform],
-    [?s, rdf:type, gtfs:OrphanStop].
+    [?s, rdf:type, gtfs:ParentlessStop].
 
 
 [?s, rdf:type, gtfs:Platform] :-
@@ -31,7 +28,7 @@
 
 
 [?s, rdf:type, gtfs:Station] :-
-    [?s, rdf:type, gtfs:OrphanStop],
+    [?s, rdf:type, gtfs:ParentlessStop],
     [?s, gtfs:location_type, "1"^^xsd:integer].
 
 
@@ -50,13 +47,68 @@
     [?s, gtfs:location_type, "4"^^xsd:integer].
 
 
+[?s, rdf:type, gtfs:WheelchairAccessibleParentlessStop] :-
+    [?s, rdf:type, gtfs:ParentlessStop],
+    [?s, gtfs:location_type, "1"^^xsd:integer].
 
-[?s, rdf:type, gtfs:ParentlessStopWithNoAccessibilityInformation] :-
-    [?s, rdf:type, gtfs:OrphanStop],
+
+[?s, rdf:type, gtfs:WheelchairInaccessibleParentlessStop] :-
+    [?s, rdf:type, gtfs:ParentlessStop],
+    [?s, gtfs:location_type, "2"^^xsd:integer].
+
+
+
+[?s, rdf:type, gtfs:PlatformInheritsAccessibilityInformation] :-
+    [?s, rdf:type, gtfs:ParentlessStop],
     [?s, gtfs:wheelchair_boarding, "0"^^xsd:integer].
 
-[?s, rdf:type, gtfs:ParentlessStopWithNoAccessibilityInformation] :-
-    [?s, rdf:type, gtfs:OrphanStop],
+[?s, rdf:type, gtfs:PlatformInheritsAccessibilityInformation] :-
+    [?s, rdf:type, gtfs:ParentlessStop],
     NOT EXISTS ?w IN [?s, gtfs:wheelchair_boarding, ?w].
 
+=# Explicit inheritance marker
+[?sl, rdf:type, gtfs:WheelchairAccessiblePlatform] :-
+    [?sl, rdf:type, gtfs:Platform],
+    [?sl, gtfs:wheelchair_boarding, "0"^^xsd:integer],
+    [?sl, gtfs:hasParentStation, ?s],
+    [?s, rdf:type, gtfs:WheelchairAccessibleStopLocation].
 
+# Missing wheelchair_boarding implies inheritance
+[?sl, rdf:type, gtfs:WheelchairAccessiblePlatform] :-
+    [?sl, rdf:type, gtfs:Platform],
+    NOT EXISTS ?w IN [?sl, gtfs:wheelchair_boarding, ?w],
+    [?sl, gtfs:hasParentStation, ?s],
+    [?s, rdf:type, gtfs:WheelchairAccessibleStopLocation].
+
+
+[?sl, rdf:type, gtfs:WheelchairInaccessiblePlatform] :-
+    [?sl, rdf:type, gtfs:Platform],
+    [?sl, gtfs:wheelchair_boarding, "0"^^xsd:integer],
+    [?sl, gtfs:hasParentStation, ?s],
+    [?s, rdf:type, gtfs:WheelchairInaccessibleStopLocation].
+
+[?sl, rdf:type, gtfs:WheelchairInaccessiblePlatform] :-
+    [?sl, rdf:type, gtfs:Platform],
+    NOT EXISTS ?w IN [?sl, gtfs:wheelchair_boarding, ?w],
+    [?sl, gtfs:hasParentStation, ?s],
+    [?s, rdf:type, gtfs:WheelchairInaccessibleStopLocation].
+
+#
+[?s, rdf:type, gtfs:WheelchairAccessiblePlatform] :-
+    [?s, rdf:type, gtfs:Platform],
+    [?s, gtfs:wheelchair_boarding, "1"^^xsd:integer].
+
+#
+[?s, rdf:type, gtfs:WheelchairInaccessiblePlatform] :-
+    [?s, rdf:type, gtfs:Platform],
+    [?s, gtfs:wheelchair_boarding, "2"^^xsd:integer].
+
+#
+[?s, rdf:type, gtfs:WheelchairAccessibleEntranceOrExit] :-
+    [?s, rdf:type, gtfs:EntranceOrExit],
+    [?s, gtfs:wheelchair_boarding, "1"^^xsd:integer].
+
+#
+[?s, rdf:type, gtfs:WheelchairInaccessibleEntranceOrExit] :-
+    [?s, rdf:type, gtfs:EntranceOrExit],
+    [?s, gtfs:wheelchair_boarding, "2"^^xsd:integer].

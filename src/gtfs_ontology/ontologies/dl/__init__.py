@@ -93,7 +93,7 @@ with gtfs:
 
 
     g.add((URIRef(currency_code.iri), RDFS.label, Literal("currency code", "en")))
-    g.add((URIRef(color.iri), RDFS.comment, Literal(definitions["currency_code"], "en")))
+    g.add((URIRef(currency_code.iri), RDFS.comment, Literal(definitions["currency_code"], "en")))
 
 
     class currency_amount(Datatype):
@@ -103,7 +103,7 @@ with gtfs:
 
 
     g.add((URIRef(currency_amount.iri), RDFS.label, Literal("currency amount", "en")))
-    g.add((URIRef(color.iri), RDFS.comment, Literal(definitions["currency_amount"], "en")))
+    g.add((URIRef(currency_amount.iri), RDFS.comment, Literal(definitions["currency_amount"], "en")))
 
     class dateType(Datatype):
         equivalent_to = [
@@ -112,7 +112,7 @@ with gtfs:
         ]
 
     g.add((URIRef(dateType.iri), RDFS.label, Literal("date", "en")))
-    g.add((URIRef(color.iri), RDFS.comment, Literal(definitions["date"], "en")))
+    g.add((URIRef(dateType.iri), RDFS.comment, Literal(definitions["date"], "en")))
 
 
     class email(Datatype):
@@ -123,7 +123,7 @@ with gtfs:
 
 
     g.add((URIRef(email.iri), RDFS.label, Literal("email", "en")))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(email.iri), RDFS.comment,
            Literal(definitions["email"], "en")))
 
     class id(Datatype):
@@ -132,7 +132,7 @@ with gtfs:
 
     g.add((URIRef(id.iri), RDFS.label, Literal("id", "en")))
     g.add((URIRef(id.iri), OWL.equivalentClass, XSD.string))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(id.iri), RDFS.comment,
            Literal(definitions["id"], "en")))
 
     class language_code(Datatype):
@@ -143,7 +143,7 @@ with gtfs:
 
 
     g.add((URIRef(language_code.iri), RDFS.label, Literal("language code", "en")))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(language_code.iri), RDFS.comment,
            Literal(definitions["language_code"], "en")))
 
     class latitude(Datatype):
@@ -153,8 +153,8 @@ with gtfs:
         ]
 
 
-    g.add((URIRef(language_code.iri), RDFS.label, Literal("latitude", "en")))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(latitude.iri), RDFS.label, Literal("latitude", "en")))
+    g.add((URIRef(latitude.iri), RDFS.comment,
            Literal(definitions["latitude"], "en")))
 
     class longitude(Datatype):
@@ -164,8 +164,8 @@ with gtfs:
         ]
 
 
-    g.add((URIRef(language_code.iri), RDFS.label, Literal("longitude", "en")))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(longitude.iri), RDFS.label, Literal("longitude", "en")))
+    g.add((URIRef(longitude.iri), RDFS.comment,
            Literal(definitions["longitude"], "en")))
 
     class nonNegativeFloat(Datatype):
@@ -185,7 +185,7 @@ with gtfs:
 
 
     g.add((URIRef(phone_number.iri), RDFS.label, Literal("phone number", "en")))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(phone_number.iri), RDFS.comment,
            Literal(definitions["phone_number"], "en")))
 
     class time(Datatype):
@@ -195,7 +195,7 @@ with gtfs:
 
 
     g.add((URIRef(time.iri), RDFS.label, Literal("time", "en")))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(time.iri), RDFS.comment,
            Literal(definitions["time"], "en")))
 
     class local_time(Datatype):
@@ -205,7 +205,7 @@ with gtfs:
 
 
     g.add((URIRef(local_time.iri), RDFS.label, Literal("local time", "en")))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(local_time.iri), RDFS.comment,
            Literal(definitions["local_time"], "en")))
 
     class text(Datatype):
@@ -214,7 +214,7 @@ with gtfs:
 
     g.add((URIRef(text.iri), RDFS.label, Literal("text", "en")))
     g.add((URIRef(text.iri), OWL.equivalentClass, XSD.string))
-    g.add((URIRef(color.iri), RDFS.comment,
+    g.add((URIRef(text.iri), RDFS.comment,
            Literal(definitions["text"], "en")))
 
 
@@ -244,7 +244,7 @@ with gtfs:
         label = [locstr("Agency", "en")]
 
 
-    class Stop(Thing):
+    class StopLocation(Thing):
         comment = [locstr(definitions["Stop"], "en")]
         label = [locstr("Stop", "en")]
 
@@ -311,7 +311,7 @@ with gtfs:
 
 
     AllDisjoint(
-        [Agency, Stop, Route, Trip, StopTime, Service, Level, Shape, LocationGroup,
+        [Agency, StopLocation, Route, Trip, StopTime, Service, Level, Shape, LocationGroup,
          Location, BookingRule])
 
     AllDisjoint(
@@ -446,101 +446,101 @@ with gtfs:
 with gtfs:
     class stop_id(DataProperty, FunctionalProperty):
         # comment = [locstr(definitions["stop_id"], "en")]
-        domain = [Stop]
+        domain = [StopLocation]
         range = [id]
 
 
     # Add the stop_id as the primary key
     list_node = BNode()
     Collection(g, list_node, [URIRef(stop_id.iri)])
-    g.add((URIRef(Stop.iri), OWL.hasKey, list_node))
+    g.add((URIRef(StopLocation.iri), OWL.hasKey, list_node))
 
 
     class stop_code(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [text]
 
 
     class stop_name(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [text]
 
 
     class tts_stop_name(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [text]
 
 
     class stop_desc(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [text]
 
 
     class stop_lat(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [latitude]
 
 
     class stop_lon(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [longitude]
 
 
     class zone_id(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [id]
 
 
     class stop_url(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [url]
 
 
     class location_type(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [OneOf([0, 1, 2, 3, 4])]
 
 
     class hasParentStation(ObjectProperty, FunctionalProperty):
-        domain = [Stop]
-        range = [Stop]
+        domain = [StopLocation]
+        range = [StopLocation]
 
 
     class isParentStationOf(ObjectProperty):
-        domain = [Stop]
-        range = [Stop]
+        domain = [StopLocation]
+        range = [StopLocation]
         inverse_property = hasParentStation
 
 
     class stop_timezone(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [timezone]
 
 
     class wheelchair_boarding(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [OneOf([0, 1, 2])]
 
 
     class hasLevel(ObjectProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [Level]
 
 
     class platform_code(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [text]
 
 
     class stop_access(DataProperty, FunctionalProperty):
-        domain = [Stop]
+        domain = [StopLocation]
         range = [OneOf([0, 1])]
 
 
     # region Stop DL
 
     # Requirements
-    Stop.is_a.extend([
+    StopLocation.is_a.extend([
         stop_id.exactly(1),
         stop_code.max(1),
         stop_name.max(1),
@@ -559,252 +559,337 @@ with gtfs:
         stop_access.max(1)
     ])
 
+    class ParentlessStopLocation(StopLocation):
+        pass
 
-    class OrphanStop(Stop):
-        equivalent_to = [
-            And([
-                Stop,
-                hasParentStation.exactly(0)
-            ])
-        ]
+    class ChildStopLocation(StopLocation):
+        pass
 
 
-    class ChildStop(Stop):
-        equivalent_to = [
-            And([
-                Stop,
-                hasParentStation.exactly(1)
-            ])
-        ]
+    class StopOrPlatform(StopLocation):
+        pass
 
-
-    class ParentStop(Stop):
-        equivalent_to = [
-            And([
-                Stop,
-                isParentStationOf.exactly(1)
-            ])
-        ]
-
-
-    AllDisjoint([OrphanStop, ChildStop])
-
-
-    # Stops or platforms
-    class StopOrPlatform(Stop):
-        is_a = [
-            stop_name.exactly(1),
-            stop_lat.exactly(1),
-            stop_lon.exactly(1),
-        ]
-        equivalent_to = [
-            And([
-                Stop,
-                Or([
-                    location_type.value(0),
-                    location_type.exactly(0)
-                ])
-            ])
-        ]
-
-
-    class StopLocation(StopOrPlatform):
-        equivalent_to = [
-            And([
-                StopOrPlatform,
-                OrphanStop
-            ])
-        ]
-
+    class Stop(StopOrPlatform):
+        pass
 
     class Platform(StopOrPlatform):
-        equivalent_to = [
-            And([
-                StopOrPlatform,
-                ChildStop
-            ])
-        ]
+        pass
 
+    class Station(StopLocation):
+        pass
+
+    class EntranceOrExit(StopLocation):
+        pass
+
+    class GenericNode(StopLocation):
+        pass
+
+    class BoardingArea(StopLocation):
+        pass
+
+    # Define child and parentless stations.
+
+    ParentlessStopLocation.equivalent_to = [
+        And([
+            StopLocation,
+            hasParentStation.exactly(0),
+        ])
+    ]
+
+    ChildStopLocation.equivalent_to = [
+        And([
+            StopLocation,
+            hasParentStation.exactly(1),
+        ])
+    ]
+
+    AllDisjoint([ParentlessStopLocation, ChildStopLocation])
+
+    # Stops or platforms
+    StopOrPlatform.is_a = [
+        stop_name.exactly(1),
+        stop_lat.exactly(1),
+        stop_lon.exactly(1),
+    ]
+    StopOrPlatform.equivalent_to = [
+        And([
+            StopLocation,
+            Or([
+                location_type.value(0),
+                location_type.exactly(0)
+            ])
+        ])
+    ]
+
+    Stop.equivalent_to = [
+        And([
+            StopOrPlatform,
+            ParentlessStopLocation
+        ])
+    ]
+
+    Platform.equivalent_to = [
+        And([
+            StopOrPlatform,
+            ChildStopLocation,
+            hasParentStation.only(Station),
+        ])
+    ]
 
     # Stations
-    class Station(OrphanStop):
-        is_a = [
-            stop_name.exactly(1),
-            stop_lat.exactly(1),
-            stop_lon.exactly(1),
-        ]
-        equivalent_to = [
-            And([
-                OrphanStop,
-                location_type.value(1)
-            ])
-        ]
-
+    Station.is_a = [
+        stop_name.exactly(1),
+        stop_lat.exactly(1),
+        stop_lon.exactly(1),
+    ]
+    Station.equivalent_to = [
+        And([
+            ParentlessStopLocation,
+            location_type.value(1)
+        ])
+    ]
 
     # Entrances or exits
-    class EntranceOrExit(ChildStop):
-        is_a = [
-            stop_name.exactly(1),
-            stop_lat.exactly(1),
-            stop_lon.exactly(1),
-        ]
-        equivalent_to = [
-            And([
-                ChildStop,
-                location_type.value(2),
-            ])
-        ]
+    EntranceOrExit.is_a = [
+        stop_name.exactly(1),
+        stop_lat.exactly(1),
+        stop_lon.exactly(1),
+    ]
+    EntranceOrExit.equivalent_to = [
+        And([
+            ChildStopLocation,
+            location_type.value(2),
+            hasParentStation.only(Station),
+        ])
+    ]
 
 
     # Generic nodes
-    class GenericNode(ChildStop):
-        equivalent_to = [
-            And([
-                ChildStop,
-                location_type.value(3),
-            ])
-        ]
-
+    GenericNode.equivalent_to = [
+        And([
+            ChildStopLocation,
+            location_type.value(3),
+            hasParentStation.only(Station),
+        ])
+    ]
 
     # Boarding areas
-    class BoardingArea(ChildStop):
-        equivalent_to = [
-            And([
-                ChildStop,
-                location_type.value(4),
-            ])
-        ]
+    BoardingArea.equivalent_to = [
+        And([
+            ChildStopLocation,
+            location_type.value(4),
+            hasParentStation.only(Platform),
+        ])
+    ]
 
-
-    AllDisjoint(
-        [StopLocation, Platform, Station, EntranceOrExit, GenericNode, BoardingArea])
+    AllDisjoint([Stop, Platform, Station, EntranceOrExit, GenericNode, BoardingArea])
 
 
     # Wheelchair accessibility
     class RecordWithAccessibilityInformation(Thing):
         pass
 
+    class WheelchairAccessibleStopLocation(StopLocation):
+        pass
 
-    class ParentlessStopWithNoAccessibilityInformation(
-        RecordWithAccessibilityInformation):
+    class WheelchairInaccessibleStopLocation(StopLocation):
+        pass
+
+    # class StopWithNoAccessibilityInformation(RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         And([
+    #             ParentlessStopLocation,
+    #             Or([
+    #                 wheelchair_boarding.value(0),
+    #                 wheelchair_boarding.exactly(0)
+    #             ])
+    #         ])
+    #     ]
+
+    class WheelchairAccessibleParentlessStop(WheelchairAccessibleStopLocation):
         equivalent_to = [
             And([
-                OrphanStop,
-                Or([
-                    wheelchair_boarding.value(0),
-                    wheelchair_boarding.exactly(0)
-                ])
-            ])
-        ]
-
-
-    class ParentlessStopWithPartialWheelchairAccessibility(
-        RecordWithAccessibilityInformation):
-        equivalent_to = [
-            And([
-                OrphanStop,
+                ParentlessStopLocation,
                 wheelchair_boarding.value(1)
             ])
         ]
 
-
-    class ParentlessStopWithNoWheelchairAccessibility(
-        RecordWithAccessibilityInformation):
+    class WheelchairInaccessibleParentlessStop(WheelchairInaccessibleStopLocation):
         equivalent_to = [
             And([
-                OrphanStop,
-                wheelchair_boarding.value(2)
+                ParentlessStopLocation,
+                wheelchair_boarding.value(2),
             ])
         ]
 
+    AllDisjoint([
+        # StopWithNoAccessibilityInformation,
+        WheelchairAccessibleParentlessStop,
+        WheelchairInaccessibleParentlessStop,
+    ])
 
-    class ChildStopInheritingAccessibilityFromParent(
-        RecordWithAccessibilityInformation):
+    # class PlatformInheritsAccessibilityInformation(RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         And([
+    #             Platform,
+    #             Or([
+    #                 wheelchair_boarding.value(0),
+    #                 wheelchair_boarding.exactly(0)
+    #             ])
+    #         ])
+    #     ]
+
+    class WheelchairAccessiblePlatform(WheelchairAccessibleStopLocation):
         equivalent_to = [
             And([
-                ChildStop,
-                Or([
-                    wheelchair_boarding.value(0),
-                    wheelchair_boarding.exactly(0)
-                ])
-            ])
-        ]
-
-
-    class ChildStopWithAccessiblePathFromOutsideStation(
-        RecordWithAccessibilityInformation):
-        equivalent_to = [
-            And([
-                ChildStop,
+                Platform,
                 wheelchair_boarding.value(1)
             ])
         ]
 
-
-    class ChildStopWithNoAccessiblePathFromOutsideStation(
-        RecordWithAccessibilityInformation):
+    class WheelchairInaccessiblePlatform(WheelchairInaccessibleStopLocation):
         equivalent_to = [
             And([
-                ChildStop,
+                Platform,
                 wheelchair_boarding.value(2)
             ])
         ]
 
-
-    class EntranceInheritingAccessibilityFromStation(
-        RecordWithAccessibilityInformation):
-        equivalent_to = [
-            EntranceOrExit &
-            (
-                    wheelchair_boarding.value(0) |
-                    wheelchair_boarding.exactly(0)
-            )
-        ]
-
-
-    class EntranceWithWheelchairAccessibility(RecordWithAccessibilityInformation):
-        equivalent_to = [
-            EntranceOrExit &
-            wheelchair_boarding.value(1)
-        ]
-
-
-    class EntranceWithNoAccessiblePathToPlatforms(RecordWithAccessibilityInformation):
-        equivalent_to = [
-            EntranceOrExit &
-            wheelchair_boarding.value(2)
-        ]
-
-
     AllDisjoint([
-        ParentlessStopWithNoAccessibilityInformation,
-        ParentlessStopWithPartialWheelchairAccessibility,
-        ParentlessStopWithNoWheelchairAccessibility,
+        # PlatformInheritsAccessibilityInformation,
+        WheelchairAccessiblePlatform,
+        WheelchairInaccessiblePlatform,
     ])
 
-    AllDisjoint([
-        ChildStopInheritingAccessibilityFromParent,
-        ChildStopWithNoAccessiblePathFromOutsideStation,
-        ChildStopWithAccessiblePathFromOutsideStation,
-    ])
+    class WheelchairAccessibleEntranceOrExit(WheelchairAccessibleStopLocation):
+        equivalent_to = [
+            And([
+                EntranceOrExit,
+                wheelchair_boarding.value(1)
+            ])
+        ]
+
+    class WheelchairInaccessibleEntranceOrExit(WheelchairAccessibleStopLocation):
+        equivalent_to = [
+            And([
+                EntranceOrExit,
+                wheelchair_boarding.value(2)
+            ])
+        ]
 
     AllDisjoint([
-        EntranceInheritingAccessibilityFromStation,
-        EntranceWithWheelchairAccessibility,
-        EntranceWithNoAccessiblePathToPlatforms,
+        WheelchairAccessibleEntranceOrExit,
+        WheelchairInaccessibleEntranceOrExit,
     ])
+
+
+    # class ParentlessStopWithPartialWheelchairAccessibility(
+    #     RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         And([
+    #             OrphanStop,
+    #             wheelchair_boarding.value(1)
+    #         ])
+    #     ]
+    #
+    #
+    # class ParentlessStopWithNoWheelchairAccessibility(
+    #     RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         And([
+    #             OrphanStop,
+    #             wheelchair_boarding.value(2)
+    #         ])
+    #     ]
+    #
+    #
+    # class ChildStopInheritingAccessibilityFromParent(
+    #     RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         And([
+    #             ChildStop,
+    #             Or([
+    #                 wheelchair_boarding.value(0),
+    #                 wheelchair_boarding.exactly(0)
+    #             ])
+    #         ])
+    #     ]
+    #
+    #
+    # class ChildStopWithAccessiblePathFromOutsideStation(
+    #     RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         And([
+    #             ChildStop,
+    #             wheelchair_boarding.value(1)
+    #         ])
+    #     ]
+    #
+    #
+    # class ChildStopWithNoAccessiblePathFromOutsideStation(
+    #     RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         And([
+    #             ChildStop,
+    #             wheelchair_boarding.value(2)
+    #         ])
+    #     ]
+    #
+    #
+    # class EntranceInheritingAccessibilityFromStation(
+    #     RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         EntranceOrExit &
+    #         (
+    #                 wheelchair_boarding.value(0) |
+    #                 wheelchair_boarding.exactly(0)
+    #         )
+    #     ]
+    #
+    #
+    # class EntranceWithWheelchairAccessibility(RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         EntranceOrExit &
+    #         wheelchair_boarding.value(1)
+    #     ]
+    #
+    #
+    # class EntranceWithNoAccessiblePathToPlatforms(RecordWithAccessibilityInformation):
+    #     equivalent_to = [
+    #         EntranceOrExit &
+    #         wheelchair_boarding.value(2)
+    #     ]
+
+    # AllDisjoint([
+    #     ChildStopInheritingAccessibilityFromParent,
+    #     ChildStopWithNoAccessiblePathFromOutsideStation,
+    #     ChildStopWithAccessiblePathFromOutsideStation,
+    # ])
+    #
+    # AllDisjoint([
+    #     EntranceInheritingAccessibilityFromStation,
+    #     EntranceWithWheelchairAccessibility,
+    #     EntranceWithNoAccessiblePathToPlatforms,
+    # ])
 
 
     # stop_access
-    class StopWithStopAccessInformation(Stop):
+    class StopWithStopAccessInformation(StopLocation):
         pass
 
+    class accessibleVia(ObjectProperty):
+        domain = [Platform]
+        range = [
+            Or([
+                Station,
+                EntranceOrExit,
+            ])
+        ]
 
     class StopAccessibleViaStationOnly(StopWithStopAccessInformation):
         equivalent_to = [
             And([
-                ChildStop,
-                StopOrPlatform,
+                Platform,
                 stop_access.value(0)
             ])
         ]
@@ -813,8 +898,7 @@ with gtfs:
     class StopDirectlyAccessibleFromStreet(StopWithStopAccessInformation):
         equivalent_to = [
             And([
-                ChildStop,
-                StopOrPlatform,
+                Platform,
                 stop_access.value(1)
             ])
         ]
@@ -1326,7 +1410,7 @@ with gtfs:
 
     class hasStop(ObjectProperty, FunctionalProperty):
         domain = [StopTime]
-        range = [Stop]
+        range = [StopLocation]
 
 
     class hasLocationGroup(ObjectProperty, FunctionalProperty):
