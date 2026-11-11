@@ -17,7 +17,7 @@ from gtfs_ontology.ontologies.dl import Agency, agency_id, agency_name, agency_u
     hasService, \
     hasShape, trip_headsign, trip_short_name, direction_id, block_id, \
     wheelchair_accessible, bikes_allowed, cars_allowed, safe_duration_factor, \
-    safe_duration_offset, trip_id, Trip, hasStop, hasLocation, hasLocationGroup, \
+    safe_duration_offset, trip_id, Trip, hasStopLocation, hasLocation, hasLocationGroup, \
     arrival_time, departure_time, stop_sequence, stop_headsign, \
     start_pickup_drop_off_window, end_pickup_drop_off_window, pickup_type, \
     drop_off_type, shape_dist_traveled, timepoint, pickup_booking_rule_id, \
@@ -372,7 +372,7 @@ def build_stop_time_mapping():
     ]
 
     object_properties = [
-        (hasStop, f"{gtfs_kg_iri}/Stop/{{stop_id}}"),
+        (hasStopLocation, f"{gtfs_kg_iri}/Stop/{{stop_id}}"),
         (hasLocation, f"{gtfs_kg_iri}/Location/{{location_id}}"),
         (hasLocationGroup, f"{gtfs_kg_iri}/LocationGroup/{{location_group_id}}"),
         (pickup_booking_rule_id, f"{gtfs_kg_iri}/BookingRule/{{pickup_booking_rule_id}}"),
