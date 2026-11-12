@@ -3,6 +3,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
 IMAGE="obolibrary/robot:v1.9.8"
+OUTDIR="reports"
 
 echo "Pulling ROBOT image from $IMAGE..."
 docker pull "$IMAGE"
