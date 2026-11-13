@@ -1,0 +1,3 @@
+2026-11-12 10:55:26,523 ERROR org.obolibrary.robot.IOHelper - Input ontology contains 1 triple(s) that could not be parsed:
+ - <http://vocab.gtfs.org/terms#timeZone> <http://www.w3.org/2002/07/owl#equivalentProperty> <http://vocab.org/transit/terms/timezone>.
+

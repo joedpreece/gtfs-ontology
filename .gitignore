@@ -219,7 +219,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-/artifacts/gtfs.rdf
 /data
 /artefacts/graphs
-/artefacts/ontologies/gtfs_madrid.ttl
