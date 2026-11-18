@@ -9,4 +9,5 @@ docker pull "$IMAGE"
 echo "Done."
 
 docker run --rm \
-  -itv 
+  -itv "$(pwd)":/output \
+  $IMAGE
