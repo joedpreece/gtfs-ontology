@@ -1,0 +1,1244 @@
+@prefix ns1: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ns2: <http://www.w3.org/ns/r2rml#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://mapping.example.com/map_feed_0> a ns2:TriplesMap ;
+    rdfs:label "feed" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/4803d12f-6c2d-42f5-9342-025a6ba27eae> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/0bdc7c42-2b97-4eab-a279-fbe1d5cac0fe>,
+        <http://mapping.example.com/uuid/1f535c58-8d53-423b-9d0e-570d83272ca4>,
+        <http://mapping.example.com/uuid/2e3d7237-301d-41a7-9c27-57b342722948>,
+        <http://mapping.example.com/uuid/3363c940-754d-4f99-a850-7a7839968732>,
+        <http://mapping.example.com/uuid/524548fa-5830-4373-8c24-553b600be3e8>,
+        <http://mapping.example.com/uuid/d3d96f5a-b7fe-4e12-ab38-59619937601a>,
+        <http://mapping.example.com/uuid/d4d403b1-400a-4eb7-86ee-8beda26ccdb5> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/796f0080-d369-428c-9edf-b76dafb31dac> .
+
+<http://mapping.example.com/map_frequencies_0> a ns2:TriplesMap ;
+    rdfs:label "frequencies" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/8a7edfc3-747e-4b6f-8426-1c8f4a12bb6c> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/317d301a-78a1-4b3d-90f2-fcecd809b34c>,
+        <http://mapping.example.com/uuid/3fb34a90-eb05-487f-a26e-fec5cb88d291>,
+        <http://mapping.example.com/uuid/63b3f33f-b693-4843-b47e-0db7330195db>,
+        <http://mapping.example.com/uuid/6af292f6-ead9-4709-8fd5-1f94b796ad65>,
+        <http://mapping.example.com/uuid/89bfa04b-f832-42b9-922c-03293dc62dad>,
+        <http://mapping.example.com/uuid/90d2bed6-7bf3-447e-b117-451b36164818> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/a9f2308b-6e09-4aa5-9e75-aa3056d96d3c> .
+
+<http://mapping.example.com/map_stoptimes_0> a ns2:TriplesMap ;
+    rdfs:label "stoptimes" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/e7f8afd9-40e6-4eb5-b052-18cd867e236b> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/105d7328-4f57-48be-876f-c387d5f6bf4e>,
+        <http://mapping.example.com/uuid/5349bc73-bc60-4cd6-ade7-84635d4ebb1a>,
+        <http://mapping.example.com/uuid/53780519-2809-4308-92bc-90cc40e3d34c>,
+        <http://mapping.example.com/uuid/6b4e0442-1d86-459a-99dd-d807b065da2a>,
+        <http://mapping.example.com/uuid/7099be9b-3608-42de-aa1a-c1766044f14f>,
+        <http://mapping.example.com/uuid/928d0d39-879c-4e58-81f6-8da7181a7af0>,
+        <http://mapping.example.com/uuid/9edef74f-26c7-4b30-8bc9-8bb8acde9dcd>,
+        <http://mapping.example.com/uuid/f0c12c4b-7ff3-4b3d-8f6b-6e115d856756>,
+        <http://mapping.example.com/uuid/f367c568-1d6c-45fc-8634-038f4013c6cd>,
+        <http://mapping.example.com/uuid/f468cdad-0dcf-4377-8292-3e0e3d6d2bd6> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/198f376c-0a4f-4889-ad08-a1a6966f21a0> .
+
+<http://mapping.example.com/map_agency_0> a ns2:TriplesMap ;
+    rdfs:label "agency" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/0717cea6-ab6b-4ad4-b930-c2e20d43aaf4> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/13bd0f8c-53fd-4002-97e5-314a03beb266>,
+        <http://mapping.example.com/uuid/62c88012-95c8-4405-b74c-f0c36891eb5a>,
+        <http://mapping.example.com/uuid/8aa34cd8-1d32-49cd-8e9d-fb94b6edc14d>,
+        <http://mapping.example.com/uuid/984670ed-780f-4355-af16-0bd0348e1e15>,
+        <http://mapping.example.com/uuid/c9237237-3808-42f6-bf7c-c28486cab9d1>,
+        <http://mapping.example.com/uuid/cbd343aa-adce-4d87-97c1-eb7dbe528fbf>,
+        <http://mapping.example.com/uuid/ffaecb34-76d1-4b7e-a4ab-a84aec15c1d9> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/e2d3b8c5-21be-4d7b-be82-68889746d1d0> .
+
+<http://mapping.example.com/map_calendar_date_rules_0> a ns2:TriplesMap ;
+    rdfs:label "calendar_date_rules" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/708cdbe0-d196-4838-9559-be1a4aa1a697> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/5be14cf0-b5cd-41b8-b130-5ae9afaa0e93>,
+        <http://mapping.example.com/uuid/8b3d2787-55df-400f-a73d-32044e051722>,
+        <http://mapping.example.com/uuid/f726ee12-284b-455f-bf76-90141161c461> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/e3f7dc91-99b4-4f97-b897-d1fe4f22f5e6> .
+
+<http://mapping.example.com/map_calendar_rules_0> a ns2:TriplesMap ;
+    rdfs:label "calendar_rules" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/762844e5-9f1b-4ad9-9e8e-03e22a5481ec> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/1b56c9c6-e5ac-484a-95d5-9d5e8daceb66>,
+        <http://mapping.example.com/uuid/322ac8c7-51d7-4030-9772-af8f2e9650a2>,
+        <http://mapping.example.com/uuid/36d129ba-059c-4e12-a8c8-8b9860344364>,
+        <http://mapping.example.com/uuid/3760e3ff-1206-4efe-a3ba-8cab5d53c355>,
+        <http://mapping.example.com/uuid/5839666f-01c3-4274-9302-dbba19dda548>,
+        <http://mapping.example.com/uuid/59e8e53f-22fd-4878-bc9f-b1b6c6a4d532>,
+        <http://mapping.example.com/uuid/6e0cf716-a337-4df1-96be-953453356b70>,
+        <http://mapping.example.com/uuid/a4007f70-a5ea-4312-b040-74930e32b35b>,
+        <http://mapping.example.com/uuid/d99d1ae1-5e66-4965-9cf0-08e3e486bcca>,
+        <http://mapping.example.com/uuid/e2c33ed5-4d5a-400a-a838-0bc5171f1852> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/621063f4-c9ca-405c-9f21-dfb102d221c8> .
+
+<http://mapping.example.com/map_routes_0> a ns2:TriplesMap ;
+    rdfs:label "routes" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/49b18d7c-80db-4a4c-85aa-f98a153111e8> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/0610fe04-ac87-4eb1-b26a-bd25d3c914f7>,
+        <http://mapping.example.com/uuid/2444dd27-a3fd-4289-b029-428dbd04089a>,
+        <http://mapping.example.com/uuid/3f3c3eee-2a27-472c-abba-3f9e360e9507>,
+        <http://mapping.example.com/uuid/6e641a9b-d07f-49e1-be19-a28b0d0d5b1b>,
+        <http://mapping.example.com/uuid/7b628bb2-d2c1-48c7-ba04-41df675948f3>,
+        <http://mapping.example.com/uuid/9a71e992-bf0e-4f87-adb6-dd3763be904d>,
+        <http://mapping.example.com/uuid/9ce5b5cd-d5e9-4348-afae-7d8ec2d17378>,
+        <http://mapping.example.com/uuid/e5f8be85-3627-439b-b72d-a58d239106c6>,
+        <http://mapping.example.com/uuid/f4f5f5e2-6902-4bb5-a251-d312a11d9fae> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/098ed8dd-fe76-4675-9e4d-328fc1a603a9> .
+
+<http://mapping.example.com/map_services1_0> a ns2:TriplesMap ;
+    rdfs:label "services1" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/70cc63f4-d319-4ad6-9bdf-e38778b47a44> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/aea41385-f4b2-4e20-84fc-14a07836b626>,
+        <http://mapping.example.com/uuid/cdc637f2-ddeb-4e5c-b925-00bdc2927b55> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/7d84e9d1-1e53-4727-99ba-42746def56d9> .
+
+<http://mapping.example.com/map_services2_0> a ns2:TriplesMap ;
+    rdfs:label "services2" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/e259a40b-2af3-4a93-b4f0-3df47995d00c> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/a81379e4-0bfe-4c14-b6e7-269efc76780b>,
+        <http://mapping.example.com/uuid/feffaa7f-d9af-4979-9855-a53bc012d4ea> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/cc5b3010-6254-48fe-a55c-841ae0f2711d> .
+
+<http://mapping.example.com/map_shape_points_0> a ns2:TriplesMap ;
+    rdfs:label "shape_points" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/5693f831-9b23-407a-85ef-3d51e4fa4cfa> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/114e0af0-fb8b-4fa4-bb1a-d11531d51795>,
+        <http://mapping.example.com/uuid/51dc2149-c2d2-42ac-8f0c-78816b09694a>,
+        <http://mapping.example.com/uuid/5edbc9aa-3e72-41be-b9ac-c5049981aab7>,
+        <http://mapping.example.com/uuid/ad3f4c40-b20d-4fb2-a195-a4538c79a9e9>,
+        <http://mapping.example.com/uuid/e41e5ef2-e9d3-401a-b528-405c72756d5b> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/09d1228c-5e1e-41bf-aed6-ff19a35aa630> .
+
+<http://mapping.example.com/map_shapes_0> a ns2:TriplesMap ;
+    rdfs:label "shapes" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/cf952915-7ac2-4584-bafd-137711e3c031> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/4c686c07-8631-4e35-8ac7-3929a8e0b1b8>,
+        <http://mapping.example.com/uuid/83470010-44c6-4c3a-a405-f47cd86cedc3> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/a42075a7-e598-4833-8427-127dcbf8acaa> .
+
+<http://mapping.example.com/uuid/018b2009-6e78-4cbb-b929-fc9b4c8ad803> a ns2:ObjectMap ;
+    ns1:reference "direction_id" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/021a52bf-4daf-4426-bda5-bdf9caf007ab> a ns2:ObjectMap ;
+    ns2:template "http://transport.linkeddata.es/resource/PickupType/{pickup_type}" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/03321b8e-be3b-4f66-b159-6895023ce1ea> ns2:child "stop_id" ;
+    ns2:parent "stop_id" .
+
+<http://mapping.example.com/uuid/03976f1c-9665-42c0-9c5d-2234c18eb1f0> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/2351dede-373d-42e4-bc72-68bb1992df07> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/ee0f363d-01e5-4ce3-bc70-0ef3a3dcc35b> .
+
+<http://mapping.example.com/uuid/03a66172-c035-497a-9561-d2ddc0795f45> a ns2:ObjectMap ;
+    ns1:reference "agency_timezone" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/0496fe0a-1ab5-4948-88fe-31eef4b953ff> a ns2:ObjectMap ;
+    ns1:reference "shape_dist_traveled" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/0610fe04-ac87-4eb1-b26a-bd25d3c914f7> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/378b9b80-a85c-4ccf-a17f-f9bfc461dda7> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/d4c49838-c6ea-4f21-b10c-c474ab7a11b0> .
+
+<http://mapping.example.com/uuid/0717cea6-ab6b-4ad4-b930-c2e20d43aaf4> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "AGENCY.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/07e348b2-6c49-4ae7-9232-aa436c104675> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/e9906bdc-a0e9-4d91-8cd6-f069032a1b37> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/2498c648-ae48-4afe-9e4b-65462af1985c> .
+
+<http://mapping.example.com/uuid/098ed8dd-fe76-4675-9e4d-328fc1a603a9> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/routes/{route_id}" .
+
+<http://mapping.example.com/uuid/09d1228c-5e1e-41bf-aed6-ff19a35aa630> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/shape_point/{shape_id}-{shape_pt_sequence}" .
+
+<http://mapping.example.com/uuid/09f1bd21-1584-4cea-addf-e1f4c6b4b67c> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/0a178582-500e-4f36-b6ed-c8eb79283d21> a ns2:PredicateMap ;
+    ns2:constant <http://schema.org/endDate> .
+
+<http://mapping.example.com/uuid/0a4e2d65-bc8e-43fc-a76a-77149a718030> a ns2:ObjectMap ;
+    ns1:reference "zone_id" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/0ad21db1-8bb1-45e3-8739-1708a83ff58f> a ns2:ObjectMap ;
+    ns1:reference "end_time" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/0bdc7c42-2b97-4eab-a279-fbe1d5cac0fe> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/c92a7ba6-da14-49be-95ee-9769934548d6> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/7059b1e9-bcff-45ce-8706-db6ee6fa1512> .
+
+<http://mapping.example.com/uuid/0cec1b0c-4c81-48d9-9832-5e9d9904622b> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/a55684c9-9e1d-42e2-8cbb-193454540018> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_calendar_rules_0> .
+
+<http://mapping.example.com/uuid/0d9aeeaa-2aa8-4e58-9591-9bc5b9e5007e> a ns2:PredicateMap ;
+    ns2:constant <http://schema.org/startDate> .
+
+<http://mapping.example.com/uuid/105d7328-4f57-48be-876f-c387d5f6bf4e> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/9443e6e1-0e50-4bb5-9b14-8fe3446d35e3> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/b51b9b2f-ab31-4a13-86e7-e50ec1d29f33> .
+
+<http://mapping.example.com/uuid/10854b86-95f6-429d-9ac9-5471cb8b2797> a ns2:ObjectMap ;
+    ns1:reference "route_text_color" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/114e0af0-fb8b-4fa4-bb1a-d11531d51795> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/0496fe0a-1ab5-4948-88fe-31eef4b953ff> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/880bbe18-87df-4cd7-bc1a-754e012af1f8> .
+
+<http://mapping.example.com/uuid/13bd0f8c-53fd-4002-97e5-314a03beb266> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/174fb4d0-464a-4255-bbad-9a295c8ff4e5> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/09f1bd21-1584-4cea-addf-e1f4c6b4b67c> .
+
+<http://mapping.example.com/uuid/16849884-d6a6-4769-9c29-894e8be404dc> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#parentStation> .
+
+<http://mapping.example.com/uuid/16dd3bb6-9749-4fd3-9c6d-45926a401520> a ns2:ObjectMap ;
+    ns1:reference "shape_pt_lon" ;
+    ns2:datatype xsd:double ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/174fb4d0-464a-4255-bbad-9a295c8ff4e5> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Agency" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/1930c3d4-ffbb-4700-8c01-8a6a374fc9e0> ns2:child "route_id" ;
+    ns2:parent "route_id" .
+
+<http://mapping.example.com/uuid/1941bef4-234c-4891-973b-074c77e8234d> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#ShapePoint" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/198f376c-0a4f-4889-ad08-a1a6966f21a0> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/stoptimes/{trip_id}-{stop_id}-{arrival_time}" .
+
+<http://mapping.example.com/uuid/1b56c9c6-e5ac-484a-95d5-9d5e8daceb66> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/b70bca3b-1e8e-437a-a87b-efd077d6a554> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/629802d6-5b97-4721-9008-3ed7fd14e944> .
+
+<http://mapping.example.com/uuid/1c7de58d-6b40-4213-a8c0-f52faba41994> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#wheelchairAccessible> .
+
+<http://mapping.example.com/uuid/1d46a27f-82bd-4b48-ae1e-4c3511c5bac4> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/e8d1f80c-caff-45d8-ac11-32b18364409f> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_services2_0> .
+
+<http://mapping.example.com/uuid/1f535c58-8d53-423b-9d0e-570d83272ca4> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/54a5bbc4-273f-4c2f-b1a4-570cb2b7d5c2> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/56734090-34e1-4579-bcc0-43877a3bc3e0> .
+
+<http://mapping.example.com/uuid/1fb4a441-51be-4bde-932e-585e5d5e3883> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/1fe02a78-707d-4715-9108-691b07047df4> a ns2:ObjectMap ;
+    ns1:reference "stop_sequence" ;
+    ns2:datatype xsd:integer ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/20265065-2ddb-4684-b1f5-b2353b4acb09> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#thursday> .
+
+<http://mapping.example.com/uuid/233dd7c0-517e-49fa-bc59-e0e0e8833382> a ns2:PredicateMap ;
+    ns2:constant <http://www.w3.org/2003/01/geo/wgs84_pos#lat> .
+
+<http://mapping.example.com/uuid/2351dede-373d-42e4-bc72-68bb1992df07> a ns2:ObjectMap ;
+    ns1:reference "trip_short_name" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/23751a32-418a-4bac-9355-e73ae7fdb48c> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "TRIPS.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/2444dd27-a3fd-4289-b029-428dbd04089a> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/10854b86-95f6-429d-9ac9-5471cb8b2797> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/3cb6b4f1-446c-4cf2-830c-ba490c08ed1f> .
+
+<http://mapping.example.com/uuid/244a5af0-b607-4e33-96fd-90582985eff3> a ns2:ObjectMap ;
+    ns1:reference "feed_lang" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/2498c648-ae48-4afe-9e4b-65462af1985c> a ns2:PredicateMap ;
+    ns2:constant <http://purl.org/dc/terms/description> .
+
+<http://mapping.example.com/uuid/26493bfa-9374-48a9-85ed-746eab9778a0> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#zone> .
+
+<http://mapping.example.com/uuid/27b3ab3e-5cfc-4757-8174-36cdcfe557c7> a ns2:ObjectMap ;
+    ns1:reference "route_long_name" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/2a63cba6-ad4b-4828-a8fa-b0f563ee8046> a ns2:ObjectMap ;
+    ns1:reference "end_date" ;
+    ns2:datatype xsd:date ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/2aea6997-8176-4771-aa54-5c3d8b56eeec> a ns2:ObjectMap ;
+    ns2:template "http://transport.linkeddata.es/resource/DropOffType/{drop_off_type}" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/2bf441ce-2cdb-49fe-9007-fe7607e3a498> a ns2:ObjectMap ;
+    ns1:reference "agency_lang" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/2c7867ee-b0c4-47c2-b33d-91c2fb170f1e> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/5b695710-abe2-4c49-9105-62dcef1b9537> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_trips_0> .
+
+<http://mapping.example.com/uuid/2c910cd1-f686-417a-a362-34f2c5458233> a ns2:PredicateMap ;
+    ns2:constant <http://schema.org/endDate> .
+
+<http://mapping.example.com/uuid/2d1dd1e4-50e0-4d43-b3e6-c69b3d8b3087> a ns2:ObjectMap ;
+    ns1:reference "sunday" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/2d8584fe-ff96-4e2d-a34d-a88bd129e897> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/8fd539cc-1947-46e2-a2a8-92162a4b4200> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/1c7de58d-6b40-4213-a8c0-f52faba41994> .
+
+<http://mapping.example.com/uuid/2e3d7237-301d-41a7-9c27-57b342722948> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/7cc179a5-a475-4577-aebe-696858eaa744> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/b3b57159-4eb7-49a9-851c-d2f089bd61f1> .
+
+<http://mapping.example.com/uuid/2e8a1616-6b85-4e05-99da-5f5941b2e2d9> a ns2:ObjectMap ;
+    ns1:reference "start_date" ;
+    ns2:datatype xsd:date ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/2f493c35-0fb5-4c24-9960-ebf4e08b7621> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#routeUrl> .
+
+<http://mapping.example.com/uuid/2f76abd0-25ae-457b-a92d-6cd208ab93f9> a ns2:PredicateMap ;
+    ns2:constant <http://purl.org/dc/terms/publisher> .
+
+<http://mapping.example.com/uuid/3004ce6b-0bb3-4b5e-9d50-040208d1d3b9> a ns2:ObjectMap ;
+    ns1:reference "route_color" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/31192d47-7339-4f1a-b89a-5d6a758b4236> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/317d301a-78a1-4b3d-90f2-fcecd809b34c> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/0ad21db1-8bb1-45e3-8739-1708a83ff58f> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/dcb32847-c40e-4643-b37e-8bf9c9687823> .
+
+<http://mapping.example.com/uuid/322ac8c7-51d7-4030-9772-af8f2e9650a2> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/59a3a97c-f12d-463b-9032-36d506dc5e2e> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/7348f865-2e42-4ea0-890d-4f6ae4c33238> .
+
+<http://mapping.example.com/uuid/32d23580-19f5-40b0-885b-02dd32c6b4f1> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/33391de1-8c95-467a-b79e-5c7d06efe6cc> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/e59a5e85-6485-49f5-99c4-6d7422e3b7a7> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/7298d19f-6203-450e-adfa-021dda3229e0> .
+
+<http://mapping.example.com/uuid/3363c940-754d-4f99-a850-7a7839968732> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/244a5af0-b607-4e33-96fd-90582985eff3> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/64d4455b-feeb-49ea-9e46-6daa407addfb> .
+
+<http://mapping.example.com/uuid/36d129ba-059c-4e12-a8c8-8b9860344364> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/2a63cba6-ad4b-4828-a8fa-b0f563ee8046> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/2c910cd1-f686-417a-a362-34f2c5458233> .
+
+<http://mapping.example.com/uuid/36d23658-0e38-4ea1-a198-cd9daa482f44> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#dateAddition> .
+
+<http://mapping.example.com/uuid/3760e3ff-1206-4efe-a3ba-8cab5d53c355> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/2e8a1616-6b85-4e05-99da-5f5941b2e2d9> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/d8ccb446-f640-4213-bf6a-58ab9e446ba6> .
+
+<http://mapping.example.com/uuid/378b9b80-a85c-4ccf-a17f-f9bfc461dda7> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/a43243cc-fe73-435e-ab57-f3fdbf3ebe7b> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_agency_0> .
+
+<http://mapping.example.com/uuid/395533d3-0b03-4d9f-8175-38746160e8d5> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#timeZone> .
+
+<http://mapping.example.com/uuid/3a59aa36-b513-46c6-9c3c-ece08cbf4023> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/891551a5-64ad-4101-b835-ee8ab452f23e> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/9491b47b-e934-4332-b0f7-98d727545c6d> .
+
+<http://mapping.example.com/uuid/3b568f8f-df15-4517-8aa0-96d3d55e1430> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/018b2009-6e78-4cbb-b929-fc9b4c8ad803> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/5b68da0b-030b-4216-8394-5635d0f44902> .
+
+<http://mapping.example.com/uuid/3cb6b4f1-446c-4cf2-830c-ba490c08ed1f> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#textColor> .
+
+<http://mapping.example.com/uuid/3f3c3eee-2a27-472c-abba-3f9e360e9507> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/3004ce6b-0bb3-4b5e-9d50-040208d1d3b9> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/ab906b07-802c-46da-9c6b-4a590e75fedf> .
+
+<http://mapping.example.com/uuid/3fb34a90-eb05-487f-a26e-fec5cb88d291> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/cbf5dcbe-c791-4762-bc07-bd9fbf032e5b> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/d0e0ac40-23cc-4169-8504-e98c44a7ec5c> .
+
+<http://mapping.example.com/uuid/415d7d02-5d8a-4f63-bdbe-b7b518037706> ns2:child "service_id" ;
+    ns2:parent "service_id" .
+
+<http://mapping.example.com/uuid/42c658b2-a0c6-47e8-9745-1b5d636e6bf7> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#tuesday> .
+
+<http://mapping.example.com/uuid/432dfcba-8aac-4397-ad8a-679f181a6943> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/50052cd6-12fb-43dd-b312-7fe7311422c7> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/8aa37848-627d-4214-9198-aa4114b5a340> .
+
+<http://mapping.example.com/uuid/43d725ad-ad18-4970-8961-8dec36bfbb71> a ns2:ObjectMap ;
+    ns1:reference "trip_headsign" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/4408c93a-3a8c-4788-9976-db5b6221e87a> a ns2:ObjectMap ;
+    ns2:template "http://transport.linkeddata.es/resource/WheelchairBoardingStatus/{wheelchair_accessible}" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/44b5069a-b7e6-4571-8e93-01864faca765> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/43d725ad-ad18-4970-8961-8dec36bfbb71> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/d82bdf6e-14d8-4578-afc3-cbbd4642214d> .
+
+<http://mapping.example.com/uuid/44ceb0ea-1831-4c44-abf1-c1741c968fce> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/47aafa69-86f6-4a8c-86ce-5c9474399b55> a ns2:ObjectMap ;
+    ns1:reference "arrival_time" ;
+    ns2:datatype xsd:duration ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/4803d12f-6c2d-42f5-9342-025a6ba27eae> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "FEED_INFO.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/49b18d7c-80db-4a4c-85aa-f98a153111e8> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "ROUTES.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/4c686c07-8631-4e35-8ac7-3929a8e0b1b8> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/95d41242-f012-461c-b816-61ece44d71f4> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/eb85087d-a3f6-4688-a347-aba2019fd408> .
+
+<http://mapping.example.com/uuid/4cebdaf5-79b2-4285-bb3b-8a1c244c1d13> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/7c372460-f707-4fdd-af0e-55fe12618857> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/a39e2f42-e404-40b6-8096-96f79afcd1f4> .
+
+<http://mapping.example.com/uuid/4e38ffd8-976a-4043-a7fc-d5dfa495bd9a> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Service" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/4ff0f025-fb2c-4b7c-ad6a-905e5e5b4706> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#trip> .
+
+<http://mapping.example.com/uuid/50052cd6-12fb-43dd-b312-7fe7311422c7> a ns2:ObjectMap ;
+    ns1:reference "block_id" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/500d7121-bb43-44ef-a548-976f3749fff6> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/e793899e-9afa-4f75-8c1f-0adaff388ba7> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_trips_0> .
+
+<http://mapping.example.com/uuid/51c1df26-dd9b-4727-8a7f-63a50476b301> a ns2:ObjectMap ;
+    ns2:template "http://transport.linkeddata.es/resource/LocationType/{location_type}" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/51dc2149-c2d2-42ac-8f0c-78816b09694a> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/1941bef4-234c-4891-973b-074c77e8234d> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/92c24352-0b56-4e4c-aaa8-c1431e0f4f61> .
+
+<http://mapping.example.com/uuid/524548fa-5830-4373-8c24-553b600be3e8> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/e68cecd5-e376-4717-bcf6-1d7d79ffec58> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/0a178582-500e-4f36-b6ed-c8eb79283d21> .
+
+<http://mapping.example.com/uuid/5349bc73-bc60-4cd6-ade7-84635d4ebb1a> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/b05b3679-6824-4f7b-a6df-9258ac1f4ed5> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/9d7fd145-ac47-4274-a3f0-0eaeb7173a96> .
+
+<http://mapping.example.com/uuid/53780519-2809-4308-92bc-90cc40e3d34c> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/6d8cf028-8d43-403e-818e-390247e98992> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/78ebff45-c6de-4859-b540-4a61c793b0a2> .
+
+<http://mapping.example.com/uuid/54a5bbc4-273f-4c2f-b1a4-570cb2b7d5c2> a ns2:ObjectMap ;
+    ns1:reference "feed_publisher_url" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/55acea69-0fca-4160-9972-60ffcefeec33> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#stopSequence> .
+
+<http://mapping.example.com/uuid/56734090-34e1-4579-bcc0-43877a3bc3e0> a ns2:PredicateMap ;
+    ns2:constant <http://xmlns.com/foaf/0.1/page> .
+
+<http://mapping.example.com/uuid/5693f831-9b23-407a-85ef-3d51e4fa4cfa> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "SHAPES.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/56e7e70c-bd15-4ed0-9a57-46bc40ceff80> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/66ec4169-e42b-421f-8812-8dd2378078bc> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/641fde33-321d-4280-afb4-433b116549dd> .
+
+<http://mapping.example.com/uuid/57f78f5a-0fb4-4844-87bf-d5495bb46726> a ns2:ObjectMap ;
+    ns1:reference "stop_url" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/5839666f-01c3-4274-9302-dbba19dda548> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/d0435ddb-2ef4-44c3-8a41-c5f1fc36517c> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/20265065-2ddb-4684-b1f5-b2353b4acb09> .
+
+<http://mapping.example.com/uuid/58ca3dd0-6b74-4a29-9680-e10c225cccdc> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#wheelchairAccessible> .
+
+<http://mapping.example.com/uuid/59a3a97c-f12d-463b-9032-36d506dc5e2e> a ns2:ObjectMap ;
+    ns1:reference "saturday" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/59e8e53f-22fd-4878-bc9f-b1b6c6a4d532> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/65b37cd9-4838-4c27-9e06-b6b64fc34740> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/7288e10b-e35a-40ea-a737-a7b3de48a3cd> .
+
+<http://mapping.example.com/uuid/5a0e2d92-e64b-44f9-938c-47726a5260e0> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#locationType> .
+
+<http://mapping.example.com/uuid/5a3a9485-396f-4ded-a8a7-ee439b6ce763> a ns2:ObjectMap ;
+    ns1:reference "exact_times" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/5b68da0b-030b-4216-8394-5635d0f44902> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#direction> .
+
+<http://mapping.example.com/uuid/5b695710-abe2-4c49-9105-62dcef1b9537> ns2:child "trip_id" ;
+    ns2:parent "trip_id" .
+
+<http://mapping.example.com/uuid/5be14cf0-b5cd-41b8-b130-5ae9afaa0e93> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/6a11bc0d-2038-42ba-8be9-667701eb31ed> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/878fa514-6d16-455f-b555-23a102ed0c7a> .
+
+<http://mapping.example.com/uuid/5edbc9aa-3e72-41be-b9ac-c5049981aab7> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/6d8f613f-7de7-469e-9152-0ca1a46e16da> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/9fbeafb8-7125-4d80-bc59-1bd71b84d492> .
+
+<http://mapping.example.com/uuid/5f66ee61-e45a-4b08-bf48-e364b9778319> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#serviceRule> .
+
+<http://mapping.example.com/uuid/602e7d61-b01f-4217-b9ef-3a45e599f421> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/57f78f5a-0fb4-4844-87bf-d5495bb46726> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/ecc877d8-b60d-4b11-a53f-1d022c2d1090> .
+
+<http://mapping.example.com/uuid/61fbbff2-ff0a-465d-9e7c-0bbf3248fdc1> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/415d7d02-5d8a-4f63-bdbe-b7b518037706> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_calendar_date_rules_0> .
+
+<http://mapping.example.com/uuid/621063f4-c9ca-405c-9f21-dfb102d221c8> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/calendar_rules/{service_id}" .
+
+<http://mapping.example.com/uuid/629802d6-5b97-4721-9008-3ed7fd14e944> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/62c88012-95c8-4405-b74c-f0c36891eb5a> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/b1ec225f-06c2-4ed8-aaac-2b11acd7fcd5> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/9fe2a043-56a8-4528-8002-bc0a6d179648> .
+
+<http://mapping.example.com/uuid/63b3f33f-b693-4843-b47e-0db7330195db> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/2c7867ee-b0c4-47c2-b33d-91c2fb170f1e> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/fd7fc341-2dce-4942-b3cd-4d3c4e2e25fd> .
+
+<http://mapping.example.com/uuid/641fde33-321d-4280-afb4-433b116549dd> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#shape> .
+
+<http://mapping.example.com/uuid/64d4455b-feeb-49ea-9e46-6daa407addfb> a ns2:PredicateMap ;
+    ns2:constant <http://purl.org/dc/terms/language> .
+
+<http://mapping.example.com/uuid/650d20e4-60f7-44a9-b914-659809f75f59> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/stops/{stop_id}" .
+
+<http://mapping.example.com/uuid/6560ec3c-1e6a-4643-821d-1e5318e3a31b> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/65b37cd9-4838-4c27-9e06-b6b64fc34740> a ns2:ObjectMap ;
+    ns1:reference "wednesday" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/66ec4169-e42b-421f-8812-8dd2378078bc> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/75523f69-e4ee-48d9-b4be-6544d8585745> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_shapes_0> .
+
+<http://mapping.example.com/uuid/685ac9a2-954d-4079-86e1-d5228c866d51> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#routeType> .
+
+<http://mapping.example.com/uuid/69156443-6847-4cc2-a2a4-e252312eb291> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/d4cb21c8-b1b0-4aa2-a4d0-1f6f5aaf52fa> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/44ceb0ea-1831-4c44-abf1-c1741c968fce> .
+
+<http://mapping.example.com/uuid/69b20390-525c-43de-b239-d905f36ce5ae> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/e1731cd3-a7e1-4a86-b17b-217fa8a9b645> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/e09ae5b7-cbcf-4204-9798-907e35d5ab3f> .
+
+<http://mapping.example.com/uuid/69c3fd0c-1ba0-4cf2-8a13-2ffc276eae18> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/e0601489-96c2-46d0-87c9-2c2de0b313cb> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/233dd7c0-517e-49fa-bc59-e0e0e8833382> .
+
+<http://mapping.example.com/uuid/6a11bc0d-2038-42ba-8be9-667701eb31ed> a ns2:ObjectMap ;
+    ns1:reference "date" ;
+    ns2:datatype xsd:date ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/6af292f6-ead9-4709-8fd5-1f94b796ad65> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/c3a04737-6d7f-4754-b586-787e930c77cb> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/99c7b83e-b64c-49b9-8dc4-2a5cc5a97544> .
+
+<http://mapping.example.com/uuid/6b4e0442-1d86-459a-99dd-d807b065da2a> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/f5c4fcd7-dbb5-4f14-b93e-c630e4037cb2> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/7ae725ac-5fe4-40fd-af8c-fd2280cb1084> .
+
+<http://mapping.example.com/uuid/6c361179-22f9-4fdf-84a8-9fef7d8d9e99> a ns2:ObjectMap ;
+    ns1:reference "tuesday" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/6d8cf028-8d43-403e-818e-390247e98992> a ns2:ObjectMap ;
+    ns1:reference "shape_dist_traveled" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/6d8f613f-7de7-469e-9152-0ca1a46e16da> a ns2:ObjectMap ;
+    ns1:reference "shape_pt_lat" ;
+    ns2:datatype xsd:double ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/6e0cf716-a337-4df1-96be-953453356b70> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/2d1dd1e4-50e0-4d43-b3e6-c69b3d8b3087> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/b46657d3-179b-4656-9bd6-3ab304b9a338> .
+
+<http://mapping.example.com/uuid/6e641a9b-d07f-49e1-be19-a28b0d0d5b1b> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/27b3ab3e-5cfc-4757-8174-36cdcfe557c7> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/e8c863cf-9b69-4c09-917e-2fb63bced1b5> .
+
+<http://mapping.example.com/uuid/6f4ed7db-8e72-49e6-81cb-defaa894f1c7> a ns2:ObjectMap ;
+    ns1:reference "route_url" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/7059b1e9-bcff-45ce-8706-db6ee6fa1512> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/708cdbe0-d196-4838-9559-be1a4aa1a697> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "CALENDAR_DATES.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/7099be9b-3608-42de-aa1a-c1766044f14f> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/ead6ca21-a969-4c7a-8f1e-73725c55f08f> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/1fb4a441-51be-4bde-932e-585e5d5e3883> .
+
+<http://mapping.example.com/uuid/70cc63f4-d319-4ad6-9bdf-e38778b47a44> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "CALENDAR.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/7288e10b-e35a-40ea-a737-a7b3de48a3cd> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#wednesday> .
+
+<http://mapping.example.com/uuid/7298d19f-6203-450e-adfa-021dda3229e0> a ns2:PredicateMap ;
+    ns2:constant <http://www.w3.org/2003/01/geo/wgs84_pos#long> .
+
+<http://mapping.example.com/uuid/7348f865-2e42-4ea0-890d-4f6ae4c33238> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#saturday> .
+
+<http://mapping.example.com/uuid/75523f69-e4ee-48d9-b4be-6544d8585745> ns2:child "shape_id" ;
+    ns2:parent "shape_id" .
+
+<http://mapping.example.com/uuid/762844e5-9f1b-4ad9-9e8e-03e22a5481ec> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "CALENDAR.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/772e3fa6-3b2a-4b06-9a48-350ee1447433> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#dropOffType> .
+
+<http://mapping.example.com/uuid/7845b94f-b6a6-44a2-9c1f-554dff1eb398> a ns2:ObjectMap ;
+    ns1:reference "exception_type" ;
+    ns2:datatype xsd:integer ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/78ebff45-c6de-4859-b540-4a61c793b0a2> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#distanceTraveled> .
+
+<http://mapping.example.com/uuid/796f0080-d369-428c-9edf-b76dafb31dac> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/feed/{feed_publisher_name}" .
+
+<http://mapping.example.com/uuid/7ae725ac-5fe4-40fd-af8c-fd2280cb1084> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#stop> .
+
+<http://mapping.example.com/uuid/7b628bb2-d2c1-48c7-ba04-41df675948f3> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/7d36287c-83e6-42b7-a8ec-ade1152bc2d9> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/8072030a-c620-4052-bcf4-2b880ddb4627> .
+
+<http://mapping.example.com/uuid/7c372460-f707-4fdd-af0e-55fe12618857> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/1930c3d4-ffbb-4700-8c01-8a6a374fc9e0> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_routes_0> .
+
+<http://mapping.example.com/uuid/7c4c8049-6c35-4240-88d3-a9a91ec7ded8> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#pickupType> .
+
+<http://mapping.example.com/uuid/7cc179a5-a475-4577-aebe-696858eaa744> a ns2:ObjectMap ;
+    ns1:reference "feed_version" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/7d36287c-83e6-42b7-a8ec-ade1152bc2d9> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Route" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/7d84e9d1-1e53-4727-99ba-42746def56d9> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/services/{service_id}" .
+
+<http://mapping.example.com/uuid/7ed6a7ef-1ba8-42e1-8148-23dbb9871de0> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Frequency" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/8072030a-c620-4052-bcf4-2b880ddb4627> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/83470010-44c6-4c3a-a405-f47cd86cedc3> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/dcc485c3-3beb-4bce-b349-bed88073758f> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/ceb6a6f9-5b2d-4919-8a1c-4c5120c9ac1d> .
+
+<http://mapping.example.com/uuid/878fa514-6d16-455f-b555-23a102ed0c7a> a ns2:PredicateMap ;
+    ns2:constant <http://purl.org/dc/terms/date> .
+
+<http://mapping.example.com/uuid/880bbe18-87df-4cd7-bc1a-754e012af1f8> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#distanceTraveled> .
+
+<http://mapping.example.com/uuid/891551a5-64ad-4101-b835-ee8ab452f23e> a ns2:ObjectMap ;
+    ns1:reference "stop_code" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/89bfa04b-f832-42b9-922c-03293dc62dad> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/7ed6a7ef-1ba8-42e1-8148-23dbb9871de0> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/b1e7f74c-8633-44e6-962f-df27a9951f5b> .
+
+<http://mapping.example.com/uuid/89ea3e00-7104-4438-88f1-5ab9ff69799c> a ns2:PredicateMap ;
+    ns2:constant <http://purl.org/dc/terms/language> .
+
+<http://mapping.example.com/uuid/8a7edfc3-747e-4b6f-8426-1c8f4a12bb6c> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "FREQUENCIES.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/8aa34cd8-1d32-49cd-8e9d-fb94b6edc14d> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/9b540e47-422b-4c2d-8626-b102364ac9ea> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/eac167fc-78a2-4c4b-ba0c-c0cdf46d81bc> .
+
+<http://mapping.example.com/uuid/8aa37848-627d-4214-9198-aa4114b5a340> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#block> .
+
+<http://mapping.example.com/uuid/8b3d2787-55df-400f-a73d-32044e051722> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/7845b94f-b6a6-44a2-9c1f-554dff1eb398> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/36d23658-0e38-4ea1-a198-cd9daa482f44> .
+
+<http://mapping.example.com/uuid/8ba6a4b1-1434-4b36-8e02-d934e8e0e23b> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#shortName> .
+
+<http://mapping.example.com/uuid/8cdc4427-94d6-498e-b5c5-7a67f486898c> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/8d0cbedc-b577-41e8-a475-cc9ba3ee82ff> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/4408c93a-3a8c-4788-9976-db5b6221e87a> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/58ca3dd0-6b74-4a29-9680-e10c225cccdc> .
+
+<http://mapping.example.com/uuid/8fd539cc-1947-46e2-a2a8-92162a4b4200> a ns2:ObjectMap ;
+    ns2:template "http://transport.linkeddata.es/resource/WheelchairBoardingStatus/{wheelchair_boarding}" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/90d2bed6-7bf3-447e-b117-451b36164818> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/5a3a9485-396f-4ded-a8a7-ee439b6ce763> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/d6b424dd-8639-4b1b-8e9f-f068b25db424> .
+
+<http://mapping.example.com/uuid/928d0d39-879c-4e58-81f6-8da7181a7af0> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/2aea6997-8176-4771-aa54-5c3d8b56eeec> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/772e3fa6-3b2a-4b06-9a48-350ee1447433> .
+
+<http://mapping.example.com/uuid/92c24352-0b56-4e4c-aaa8-c1431e0f4f61> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/9443e6e1-0e50-4bb5-9b14-8fe3446d35e3> a ns2:ObjectMap ;
+    ns1:reference "stop_headsign" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/9491b47b-e934-4332-b0f7-98d727545c6d> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#code> .
+
+<http://mapping.example.com/uuid/95d41242-f012-461c-b816-61ece44d71f4> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Shape" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/95fdf91f-8e89-469d-80db-2c1a1c4326bd> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#serviceRule> .
+
+<http://mapping.example.com/uuid/978af499-d2da-4b19-84ca-dcf0c7259f0f> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/fb7749b1-e613-4826-8e54-bcdd3172a5b5> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_stops_0> .
+
+<http://mapping.example.com/uuid/984670ed-780f-4355-af16-0bd0348e1e15> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/03a66172-c035-497a-9561-d2ddc0795f45> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/395533d3-0b03-4d9f-8175-38746160e8d5> .
+
+<http://mapping.example.com/uuid/98e0693b-164c-42b0-9c5d-cfbf69232c43> a ns2:PredicateMap ;
+    ns2:constant <http://xmlns.com/foaf/0.1/name> .
+
+<http://mapping.example.com/uuid/99c7b83e-b64c-49b9-8dc4-2a5cc5a97544> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#headwaySeconds> .
+
+<http://mapping.example.com/uuid/9a71e992-bf0e-4f87-adb6-dd3763be904d> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/9f9010f4-3bf9-4e2f-ba18-16ad3314a28f> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/8ba6a4b1-1434-4b36-8e02-d934e8e0e23b> .
+
+<http://mapping.example.com/uuid/9b540e47-422b-4c2d-8626-b102364ac9ea> a ns2:ObjectMap ;
+    ns1:reference "agency_url" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/9c2852a0-5ecd-463f-a10f-1caad6db27fe> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/trips/{trip_id}" .
+
+<http://mapping.example.com/uuid/9ca20d34-1ab8-44ac-897a-8655fa065049> a ns2:ObjectMap ;
+    ns1:reference "route_desc" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/9cb647b5-0ca3-4320-8225-a15f9176cf7f> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#CalendarDateRule" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/9ce5b5cd-d5e9-4348-afae-7d8ec2d17378> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/a54aac6c-bca2-4939-8d8d-1c2d0003b207> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/685ac9a2-954d-4079-86e1-d5228c866d51> .
+
+<http://mapping.example.com/uuid/9d7fd145-ac47-4274-a3f0-0eaeb7173a96> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#departureTime> .
+
+<http://mapping.example.com/uuid/9edef74f-26c7-4b30-8bc9-8bb8acde9dcd> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/47aafa69-86f6-4a8c-86ce-5c9474399b55> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/c411db76-fb58-410d-88bd-e4f54434c30b> .
+
+<http://mapping.example.com/uuid/9f9010f4-3bf9-4e2f-ba18-16ad3314a28f> a ns2:ObjectMap ;
+    ns1:reference "route_short_name" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/9fbeafb8-7125-4d80-bc59-1bd71b84d492> a ns2:PredicateMap ;
+    ns2:constant <http://www.w3.org/2003/01/geo/wgs84_pos#lat> .
+
+<http://mapping.example.com/uuid/9fe2a043-56a8-4528-8002-bc0a6d179648> a ns2:PredicateMap ;
+    ns2:constant <http://xmlns.com/foaf/0.1/phone> .
+
+<http://mapping.example.com/uuid/a39e2f42-e404-40b6-8096-96f79afcd1f4> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#route> .
+
+<http://mapping.example.com/uuid/a4007f70-a5ea-4312-b040-74930e32b35b> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/f46864cf-ba8d-44fd-b6d7-7a9c13765a37> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/c2b241a9-c620-4484-b1f4-4434dc1a6d18> .
+
+<http://mapping.example.com/uuid/a417ac59-cfd0-4fd5-bb3c-78491930bd3a> a ns2:ObjectMap ;
+    ns1:reference "stop_id" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/a42075a7-e598-4833-8427-127dcbf8acaa> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/shape/{shape_id}" .
+
+<http://mapping.example.com/uuid/a43243cc-fe73-435e-ab57-f3fdbf3ebe7b> ns2:child "agency_id" ;
+    ns2:parent "agency_id" .
+
+<http://mapping.example.com/uuid/a49eb884-304b-43b2-b29d-8bdefcca91fd> a ns2:PredicateMap ;
+    ns2:constant <http://purl.org/dc/terms/identifier> .
+
+<http://mapping.example.com/uuid/a537871d-5429-4b18-8a37-71a31311c989> a ns2:ObjectMap ;
+    ns1:reference "feed_start_date" ;
+    ns2:datatype xsd:date ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/a54aac6c-bca2-4939-8d8d-1c2d0003b207> a ns2:ObjectMap ;
+    ns2:template "http://transport.linkeddata.es/resource/RouteType/{route_type}" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/a55684c9-9e1d-42e2-8cbb-193454540018> ns2:child "service_id" ;
+    ns2:parent "service_id" .
+
+<http://mapping.example.com/uuid/a81379e4-0bfe-4c14-b6e7-269efc76780b> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/d2b01bc3-507b-4f5e-8c52-fa50b6b704bb> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/6560ec3c-1e6a-4643-821d-1e5318e3a31b> .
+
+<http://mapping.example.com/uuid/a9f2308b-6e09-4aa5-9e75-aa3056d96d3c> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/frequency/{trip_id}-{start_time}" .
+
+<http://mapping.example.com/uuid/aa71ab7b-a3ed-47a2-af90-982594972106> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/0a4e2d65-bc8e-43fc-a76a-77149a718030> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/26493bfa-9374-48a9-85ed-746eab9778a0> .
+
+<http://mapping.example.com/uuid/ab823cc9-4f8a-4f36-b104-ce3b602bd4ab> a ns2:PredicateMap ;
+    ns2:constant <http://xmlns.com/foaf/0.1/name> .
+
+<http://mapping.example.com/uuid/ab906b07-802c-46da-9c6b-4a590e75fedf> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#color> .
+
+<http://mapping.example.com/uuid/ad3f4c40-b20d-4fb2-a195-a4538c79a9e9> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/16dd3bb6-9749-4fd3-9c6d-45926a401520> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/be73f83e-4387-4dea-a4cb-f35aa030f551> .
+
+<http://mapping.example.com/uuid/aea41385-f4b2-4e20-84fc-14a07836b626> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/0cec1b0c-4c81-48d9-9832-5e9d9904622b> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/5f66ee61-e45a-4b08-bf48-e364b9778319> .
+
+<http://mapping.example.com/uuid/af5fd569-503f-455f-a239-0eaffc3be14e> a ns2:ObjectMap ;
+    ns1:reference "stop_name" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/afd18cc8-4e7a-4410-ac26-013615156b35> a ns2:ObjectMap ;
+    ns1:reference "feed_publisher_name" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/b05b3679-6824-4f7b-a6df-9258ac1f4ed5> a ns2:ObjectMap ;
+    ns1:reference "departure_time" ;
+    ns2:datatype xsd:duration ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/b0761f13-8f5c-4935-81a7-73ad46d69430> a ns2:ObjectMap ;
+    ns1:reference "friday" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/b0d409ff-d700-4de6-8c4b-edb1cdc1c1d3> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/b18caf01-067b-43bc-abe6-f07ddfe16733> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_services1_0> .
+
+<http://mapping.example.com/uuid/b18caf01-067b-43bc-abe6-f07ddfe16733> ns2:child "service_id" ;
+    ns2:parent "service_id" .
+
+<http://mapping.example.com/uuid/b1e7f74c-8633-44e6-962f-df27a9951f5b> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/b1ec225f-06c2-4ed8-aaac-2b11acd7fcd5> a ns2:ObjectMap ;
+    ns1:reference "agency_phone" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/b3b57159-4eb7-49a9-851c-d2f089bd61f1> a ns2:PredicateMap ;
+    ns2:constant <http://schema.org/version> .
+
+<http://mapping.example.com/uuid/b46657d3-179b-4656-9bd6-3ab304b9a338> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#sunday> .
+
+<http://mapping.example.com/uuid/b51b9b2f-ab31-4a13-86e7-e50ec1d29f33> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#headsign> .
+
+<http://mapping.example.com/uuid/b70bca3b-1e8e-437a-a87b-efd077d6a554> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#CalendarRule" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/bba2c906-6d04-45d2-9a94-7091e4850929> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/a417ac59-cfd0-4fd5-bb3c-78491930bd3a> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/a49eb884-304b-43b2-b29d-8bdefcca91fd> .
+
+<http://mapping.example.com/uuid/bcadaf0c-f27d-468a-b61b-adfb1d43bdc0> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/1d46a27f-82bd-4b48-ae1e-4c3511c5bac4>,
+        <http://mapping.example.com/uuid/b0d409ff-d700-4de6-8c4b-edb1cdc1c1d3> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/d23f0f8f-d343-4424-b517-ff5bd8830bf3> .
+
+<http://mapping.example.com/uuid/be73f83e-4387-4dea-a4cb-f35aa030f551> a ns2:PredicateMap ;
+    ns2:constant <http://www.w3.org/2003/01/geo/wgs84_pos#long> .
+
+<http://mapping.example.com/uuid/c1a7bdbe-2188-489a-8e85-56d46c1e8a66> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#fareUrl> .
+
+<http://mapping.example.com/uuid/c2b241a9-c620-4484-b1f4-4434dc1a6d18> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#monday> .
+
+<http://mapping.example.com/uuid/c3a04737-6d7f-4754-b586-787e930c77cb> a ns2:ObjectMap ;
+    ns1:reference "headway_secs" ;
+    ns2:datatype xsd:integer ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/c411db76-fb58-410d-88bd-e4f54434c30b> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#arrivalTime> .
+
+<http://mapping.example.com/uuid/c4120adc-3f8e-4a44-b9e3-9c7a8371a89d> ns2:child "shape_id" ;
+    ns2:parent "shape_id" .
+
+<http://mapping.example.com/uuid/c5ffa326-d41e-46a7-9ea6-7c1a7448cd6a> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/51c1df26-dd9b-4727-8a7f-63a50476b301> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/5a0e2d92-e64b-44f9-938c-47726a5260e0> .
+
+<http://mapping.example.com/uuid/c9237237-3808-42f6-bf7c-c28486cab9d1> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/d14d73cc-8787-4b33-8e9e-ffac05a0c8ef> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/c1a7bdbe-2188-489a-8e85-56d46c1e8a66> .
+
+<http://mapping.example.com/uuid/c92a7ba6-da14-49be-95ee-9769934548d6> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Feed" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/cbd343aa-adce-4d87-97c1-eb7dbe528fbf> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/f2a3a911-ac2e-4066-a01b-53c1c3b555a3> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/ab823cc9-4f8a-4f36-b104-ce3b602bd4ab> .
+
+<http://mapping.example.com/uuid/cbf5dcbe-c791-4762-bc07-bd9fbf032e5b> a ns2:ObjectMap ;
+    ns1:reference "start_time" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/cc5b3010-6254-48fe-a55c-841ae0f2711d> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/services/{service_id}" .
+
+<http://mapping.example.com/uuid/cdc637f2-ddeb-4e5c-b925-00bdc2927b55> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/4e38ffd8-976a-4043-a7fc-d5dfa495bd9a> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/8cdc4427-94d6-498e-b5c5-7a67f486898c> .
+
+<http://mapping.example.com/uuid/ceb6a6f9-5b2d-4919-8a1c-4c5120c9ac1d> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#shapePoint> .
+
+<http://mapping.example.com/uuid/cf952915-7ac2-4584-bafd-137711e3c031> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "SHAPES.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/d0435ddb-2ef4-44c3-8a41-c5f1fc36517c> a ns2:ObjectMap ;
+    ns1:reference "thursday" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/d0e0ac40-23cc-4169-8504-e98c44a7ec5c> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#startTime> .
+
+<http://mapping.example.com/uuid/d14d73cc-8787-4b33-8e9e-ffac05a0c8ef> a ns2:ObjectMap ;
+    ns1:reference "agency_fare_url" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/d14f873b-8ad5-4b38-9758-ed46ab63bdfd> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/978af499-d2da-4b19-84ca-dcf0c7259f0f> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/16849884-d6a6-4769-9c29-894e8be404dc> .
+
+<http://mapping.example.com/uuid/d23f0f8f-d343-4424-b517-ff5bd8830bf3> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#service> .
+
+<http://mapping.example.com/uuid/d2b01bc3-507b-4f5e-8c52-fa50b6b704bb> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Service" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/d3a5ef77-8162-4729-9168-351896ced61c> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "STOPS.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/d3d96f5a-b7fe-4e12-ab38-59619937601a> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/a537871d-5429-4b18-8a37-71a31311c989> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/0d9aeeaa-2aa8-4e58-9591-9bc5b9e5007e> .
+
+<http://mapping.example.com/uuid/d4c49838-c6ea-4f21-b10c-c474ab7a11b0> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#agency> .
+
+<http://mapping.example.com/uuid/d4cb21c8-b1b0-4aa2-a4d0-1f6f5aaf52fa> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Stop" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/d4d403b1-400a-4eb7-86ee-8beda26ccdb5> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/afd18cc8-4e7a-4410-ac26-013615156b35> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/2f76abd0-25ae-457b-a92d-6cd208ab93f9> .
+
+<http://mapping.example.com/uuid/d6b424dd-8639-4b1b-8e9f-f068b25db424> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#exactTimes> .
+
+<http://mapping.example.com/uuid/d82bdf6e-14d8-4578-afc3-cbbd4642214d> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#headsign> .
+
+<http://mapping.example.com/uuid/d8ccb446-f640-4213-bf6a-58ab9e446ba6> a ns2:PredicateMap ;
+    ns2:constant <http://schema.org/startDate> .
+
+<http://mapping.example.com/uuid/d99d1ae1-5e66-4965-9cf0-08e3e486bcca> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/6c361179-22f9-4fdf-84a8-9fef7d8d9e99> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/42c658b2-a0c6-47e8-9745-1b5d636e6bf7> .
+
+<http://mapping.example.com/uuid/daaea56d-049b-40d9-bf78-58fb36b44c33> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/e9c5fb00-a910-411c-b34d-04d336da9fe0> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/31192d47-7339-4f1a-b89a-5d6a758b4236> .
+
+<http://mapping.example.com/uuid/dc753aed-0359-4ad4-a653-edeb5a0b01ff> a ns2:ObjectMap ;
+    ns1:reference "shape_pt_sequence" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/dcb32847-c40e-4643-b37e-8bf9c9687823> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#endTime> .
+
+<http://mapping.example.com/uuid/dcc485c3-3beb-4bce-b349-bed88073758f> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/c4120adc-3f8e-4a44-b9e3-9c7a8371a89d> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_shape_points_0> .
+
+<http://mapping.example.com/uuid/dda5c138-f37f-438d-a29a-32019032f024> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/af5fd569-503f-455f-a239-0eaffc3be14e> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/98e0693b-164c-42b0-9c5d-cfbf69232c43> .
+
+<http://mapping.example.com/uuid/e01f13d4-dc0e-44b6-b259-5b50d99835bb> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#pointSequence> .
+
+<http://mapping.example.com/uuid/e0601489-96c2-46d0-87c9-2c2de0b313cb> a ns2:ObjectMap ;
+    ns1:reference "stop_lat" ;
+    ns2:datatype xsd:double ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/e09ae5b7-cbcf-4204-9798-907e35d5ab3f> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#timeZone> .
+
+<http://mapping.example.com/uuid/e1731cd3-a7e1-4a86-b17b-217fa8a9b645> a ns2:ObjectMap ;
+    ns1:reference "stop_timezone" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/e259a40b-2af3-4a93-b4f0-3df47995d00c> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "CALENDAR_DATES.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/e2ac2dfe-2ec7-47e4-8b38-3f05af8d8530> a ns2:PredicateMap ;
+    ns2:constant <http://purl.org/dc/terms/description> .
+
+<http://mapping.example.com/uuid/e2c33ed5-4d5a-400a-a838-0bc5171f1852> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/b0761f13-8f5c-4935-81a7-73ad46d69430> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/f4d7d4d6-86f2-4d11-9d24-f9fecf8ae612> .
+
+<http://mapping.example.com/uuid/e2d3b8c5-21be-4d7b-be82-68889746d1d0> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/agency/{agency_id}" .
+
+<http://mapping.example.com/uuid/e3f7dc91-99b4-4f97-b897-d1fe4f22f5e6> a ns2:SubjectMap ;
+    ns2:template "http://transport.linkeddata.es/madrid/metro/calendar_date_rule/{service_id}-{date}" .
+
+<http://mapping.example.com/uuid/e41e5ef2-e9d3-401a-b528-405c72756d5b> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/dc753aed-0359-4ad4-a653-edeb5a0b01ff> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/e01f13d4-dc0e-44b6-b259-5b50d99835bb> .
+
+<http://mapping.example.com/uuid/e59a5e85-6485-49f5-99c4-6d7422e3b7a7> a ns2:ObjectMap ;
+    ns1:reference "stop_lon" ;
+    ns2:datatype xsd:double ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/e5f8be85-3627-439b-b72d-a58d239106c6> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/6f4ed7db-8e72-49e6-81cb-defaa894f1c7> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/2f493c35-0fb5-4c24-9960-ebf4e08b7621> .
+
+<http://mapping.example.com/uuid/e68cecd5-e376-4717-bcf6-1d7d79ffec58> a ns2:ObjectMap ;
+    ns1:reference "feed_end_date" ;
+    ns2:datatype xsd:date ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/e793899e-9afa-4f75-8c1f-0adaff388ba7> ns2:child "trip_id" ;
+    ns2:parent "trip_id" .
+
+<http://mapping.example.com/uuid/e7f8afd9-40e6-4eb5-b052-18cd867e236b> a ns1:LogicalSource ;
+    ns1:referenceFormulation <http://semweb.mmlab.be/ns/ql#CSV> ;
+    ns1:source "STOP_TIMES.csv"^^xsd:string .
+
+<http://mapping.example.com/uuid/e8c863cf-9b69-4c09-917e-2fb63bced1b5> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#longName> .
+
+<http://mapping.example.com/uuid/e8d1f80c-caff-45d8-ac11-32b18364409f> ns2:child "service_id" ;
+    ns2:parent "service_id" .
+
+<http://mapping.example.com/uuid/e9906bdc-a0e9-4d91-8cd6-f069032a1b37> a ns2:ObjectMap ;
+    ns1:reference "stop_desc" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/e9c5fb00-a910-411c-b34d-04d336da9fe0> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#Trip" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/eac167fc-78a2-4c4b-ba0c-c0cdf46d81bc> a ns2:PredicateMap ;
+    ns2:constant <http://xmlns.com/foaf/0.1/page> .
+
+<http://mapping.example.com/uuid/ead6ca21-a969-4c7a-8f1e-73725c55f08f> a ns2:ObjectMap ;
+    ns2:constant "http://vocab.gtfs.org/terms#StopTime" ;
+    ns2:termType ns2:IRI .
+
+<http://mapping.example.com/uuid/eb85087d-a3f6-4688-a347-aba2019fd408> a ns2:PredicateMap ;
+    ns2:constant rdf:type .
+
+<http://mapping.example.com/uuid/ecc877d8-b60d-4b11-a53f-1d022c2d1090> a ns2:PredicateMap ;
+    ns2:constant <http://xmlns.com/foaf/0.1/page> .
+
+<http://mapping.example.com/uuid/ee0f363d-01e5-4ce3-bc70-0ef3a3dcc35b> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#shortName> .
+
+<http://mapping.example.com/uuid/f0c12c4b-7ff3-4b3d-8f6b-6e115d856756> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/021a52bf-4daf-4426-bda5-bdf9caf007ab> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/7c4c8049-6c35-4240-88d3-a9a91ec7ded8> .
+
+<http://mapping.example.com/uuid/f2a3a911-ac2e-4066-a01b-53c1c3b555a3> a ns2:ObjectMap ;
+    ns1:reference "agency_name" ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/f367c568-1d6c-45fc-8634-038f4013c6cd> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/1fe02a78-707d-4715-9108-691b07047df4> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/55acea69-0fca-4160-9972-60ffcefeec33> .
+
+<http://mapping.example.com/uuid/f46864cf-ba8d-44fd-b6d7-7a9c13765a37> a ns2:ObjectMap ;
+    ns1:reference "monday" ;
+    ns2:datatype xsd:boolean ;
+    ns2:termType ns2:Literal .
+
+<http://mapping.example.com/uuid/f468cdad-0dcf-4377-8292-3e0e3d6d2bd6> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/500d7121-bb43-44ef-a548-976f3749fff6> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/4ff0f025-fb2c-4b7c-ad6a-905e5e5b4706> .
+
+<http://mapping.example.com/uuid/f4d7d4d6-86f2-4d11-9d24-f9fecf8ae612> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#friday> .
+
+<http://mapping.example.com/uuid/f4f5f5e2-6902-4bb5-a251-d312a11d9fae> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/9ca20d34-1ab8-44ac-897a-8655fa065049> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/e2ac2dfe-2ec7-47e4-8b38-3f05af8d8530> .
+
+<http://mapping.example.com/uuid/f5c4fcd7-dbb5-4f14-b93e-c630e4037cb2> a ns2:ObjectMap ;
+    ns2:joinCondition <http://mapping.example.com/uuid/03321b8e-be3b-4f66-b159-6895023ce1ea> ;
+    ns2:parentTriplesMap <http://mapping.example.com/map_stops_0> .
+
+<http://mapping.example.com/uuid/f726ee12-284b-455f-bf76-90141161c461> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/9cb647b5-0ca3-4320-8225-a15f9176cf7f> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/32d23580-19f5-40b0-885b-02dd32c6b4f1> .
+
+<http://mapping.example.com/uuid/fb7749b1-e613-4826-8e54-bcdd3172a5b5> ns2:child "parent_station" ;
+    ns2:parent "stop_id" .
+
+<http://mapping.example.com/uuid/fd7fc341-2dce-4942-b3cd-4d3c4e2e25fd> a ns2:PredicateMap ;
+    ns2:constant <http://vocab.gtfs.org/terms#trip> .
+
+<http://mapping.example.com/uuid/feffaa7f-d9af-4979-9855-a53bc012d4ea> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/61fbbff2-ff0a-465d-9e7c-0bbf3248fdc1> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/95fdf91f-8e89-469d-80db-2c1a1c4326bd> .
+
+<http://mapping.example.com/uuid/ffaecb34-76d1-4b7e-a4ab-a84aec15c1d9> a ns2:PredicateObjectMap ;
+    ns2:objectMap <http://mapping.example.com/uuid/2bf441ce-2cdb-49fe-9007-fe7607e3a498> ;
+    ns2:predicateMap <http://mapping.example.com/uuid/89ea3e00-7104-4438-88f1-5ab9ff69799c> .
+
+<http://mapping.example.com/map_stops_0> a ns2:TriplesMap ;
+    rdfs:label "stops" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/d3a5ef77-8162-4729-9168-351896ced61c> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/07e348b2-6c49-4ae7-9232-aa436c104675>,
+        <http://mapping.example.com/uuid/2d8584fe-ff96-4e2d-a34d-a88bd129e897>,
+        <http://mapping.example.com/uuid/33391de1-8c95-467a-b79e-5c7d06efe6cc>,
+        <http://mapping.example.com/uuid/3a59aa36-b513-46c6-9c3c-ece08cbf4023>,
+        <http://mapping.example.com/uuid/602e7d61-b01f-4217-b9ef-3a45e599f421>,
+        <http://mapping.example.com/uuid/69156443-6847-4cc2-a2a4-e252312eb291>,
+        <http://mapping.example.com/uuid/69b20390-525c-43de-b239-d905f36ce5ae>,
+        <http://mapping.example.com/uuid/69c3fd0c-1ba0-4cf2-8a13-2ffc276eae18>,
+        <http://mapping.example.com/uuid/aa71ab7b-a3ed-47a2-af90-982594972106>,
+        <http://mapping.example.com/uuid/bba2c906-6d04-45d2-9a94-7091e4850929>,
+        <http://mapping.example.com/uuid/c5ffa326-d41e-46a7-9ea6-7c1a7448cd6a>,
+        <http://mapping.example.com/uuid/d14f873b-8ad5-4b38-9758-ed46ab63bdfd>,
+        <http://mapping.example.com/uuid/dda5c138-f37f-438d-a29a-32019032f024> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/650d20e4-60f7-44a9-b914-659809f75f59> .
+
+<http://mapping.example.com/map_trips_0> a ns2:TriplesMap ;
+    rdfs:label "trips" ;
+    ns1:logicalSource <http://mapping.example.com/uuid/23751a32-418a-4bac-9355-e73ae7fdb48c> ;
+    ns2:predicateObjectMap <http://mapping.example.com/uuid/03976f1c-9665-42c0-9c5d-2234c18eb1f0>,
+        <http://mapping.example.com/uuid/3b568f8f-df15-4517-8aa0-96d3d55e1430>,
+        <http://mapping.example.com/uuid/432dfcba-8aac-4397-ad8a-679f181a6943>,
+        <http://mapping.example.com/uuid/44b5069a-b7e6-4571-8e93-01864faca765>,
+        <http://mapping.example.com/uuid/4cebdaf5-79b2-4285-bb3b-8a1c244c1d13>,
+        <http://mapping.example.com/uuid/56e7e70c-bd15-4ed0-9a57-46bc40ceff80>,
+        <http://mapping.example.com/uuid/8d0cbedc-b577-41e8-a475-cc9ba3ee82ff>,
+        <http://mapping.example.com/uuid/bcadaf0c-f27d-468a-b61b-adfb1d43bdc0>,
+        <http://mapping.example.com/uuid/daaea56d-049b-40d9-bf78-58fb36b44c33> ;
+    ns2:subjectMap <http://mapping.example.com/uuid/9c2852a0-5ecd-463f-a10f-1caad6db27fe> .
+

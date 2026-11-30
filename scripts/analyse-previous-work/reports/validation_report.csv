@@ -1,0 +1,62 @@
+ontology,profile,violation,count
+gtfs-bench-61c2bf9,QL,Use of data range not in profile,15
+gtfs-bench-61c2bf9,QL,Datatype IRI also used as Class IRI,8
+gtfs-bench-61c2bf9,QL,Use of non-superclass expression in position that requires a superclass expression,36
+gtfs-bench-61c2bf9,QL,Use of undeclared class,33
+gtfs-bench-61c2bf9,QL,Use of undeclared object property,45
+gtfs-bench-61c2bf9,QL,Cannot pun between properties,57
+gtfs-bench-61c2bf9,QL,Use of undeclared data property,5
+gtfs-bench-61c2bf9,QL,Use of reserved vocabulary for class IRI,1
+gtfs-bench-61c2bf9,QL,Use of undeclared annotation property,4
+gtfs-bench-61c2bf9,QL,Use of reserved vocabulary for annotation property IRI,1
+gtfs-bench-61c2bf9,EL,Datatype IRI also used as Class IRI,8
+gtfs-bench-61c2bf9,EL,Use of data range not in profile,15
+gtfs-bench-61c2bf9,EL,Use of undeclared class,33
+gtfs-bench-61c2bf9,EL,Use of undeclared object property,45
+gtfs-bench-61c2bf9,EL,Cannot pun between properties,57
+gtfs-bench-61c2bf9,EL,Class expressions not allowed in profile,17
+gtfs-bench-61c2bf9,EL,Use of undeclared data property,5
+gtfs-bench-61c2bf9,EL,Use of reserved vocabulary for class IRI,1
+gtfs-bench-61c2bf9,EL,Use of undeclared annotation property,4
+gtfs-bench-61c2bf9,EL,Use of reserved vocabulary for annotation property IRI,1
+gtfs-bench-61c2bf9,RL,Datatype IRI also used as Class IRI,8
+gtfs-bench-61c2bf9,RL,Use of undeclared class,33
+gtfs-bench-61c2bf9,RL,Use of undeclared object property,45
+gtfs-bench-61c2bf9,RL,Cannot pun between properties,57
+gtfs-bench-61c2bf9,RL,Use of non-superclass expression in position that requires a superclass expression,17
+gtfs-bench-61c2bf9,RL,Use of undeclared data property,5
+gtfs-bench-61c2bf9,RL,Use of data range not in profile,5
+gtfs-bench-61c2bf9,RL,Use of reserved vocabulary for class IRI,1
+gtfs-bench-61c2bf9,RL,Use of undeclared annotation property,4
+gtfs-bench-61c2bf9,RL,Use of reserved vocabulary for annotation property IRI,1
+linked-gtfs-ac3a0eb,EL,Use of undeclared annotation property,270
+linked-gtfs-ac3a0eb,EL,Use of undeclared object property,30
+linked-gtfs-ac3a0eb,EL,Use of undeclared data property,37
+linked-gtfs-ac3a0eb,EL,Use of undeclared class,6
+linked-gtfs-ac3a0eb,EL,Use of data range not in profile,13
+linked-gtfs-ac3a0eb,EL,Use of undeclared datatype,2
+gtfs-bench-61c2bf9,DL,Datatype IRI also used as Class IRI,8
+gtfs-bench-61c2bf9,DL,Use of undeclared class,33
+gtfs-bench-61c2bf9,DL,Use of undeclared object property,45
+gtfs-bench-61c2bf9,DL,Cannot pun between properties,57
+gtfs-bench-61c2bf9,DL,Use of undeclared data property,5
+gtfs-bench-61c2bf9,DL,Use of reserved vocabulary for class IRI,1
+gtfs-bench-61c2bf9,DL,Use of undeclared annotation property,4
+gtfs-bench-61c2bf9,DL,Use of reserved vocabulary for annotation property IRI,1
+linked-gtfs-ac3a0eb,DL,Use of undeclared annotation property,270
+linked-gtfs-ac3a0eb,DL,Use of undeclared object property,30
+linked-gtfs-ac3a0eb,DL,Use of undeclared data property,37
+linked-gtfs-ac3a0eb,DL,Use of undeclared class,5
+linked-gtfs-ac3a0eb,DL,Use of undeclared datatype,2
+linked-gtfs-ac3a0eb,RL,Use of undeclared annotation property,270
+linked-gtfs-ac3a0eb,RL,Use of undeclared object property,30
+linked-gtfs-ac3a0eb,RL,Use of undeclared data property,37
+linked-gtfs-ac3a0eb,RL,Use of undeclared class,5
+linked-gtfs-ac3a0eb,RL,Use of undeclared datatype,2
+linked-gtfs-ac3a0eb,RL,Use of data range not in profile,2
+linked-gtfs-ac3a0eb,QL,Use of undeclared annotation property,270
+linked-gtfs-ac3a0eb,QL,Use of undeclared object property,30
+linked-gtfs-ac3a0eb,QL,Use of undeclared data property,37
+linked-gtfs-ac3a0eb,QL,Use of undeclared class,5
+linked-gtfs-ac3a0eb,QL,Use of data range not in profile,13
+linked-gtfs-ac3a0eb,QL,Use of undeclared datatype,2

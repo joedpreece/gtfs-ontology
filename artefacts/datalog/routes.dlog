@@ -1,0 +1,49 @@
+# Route type 0 = Tram
+[?r, rdf:type, :TramRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "0"^^xsd:integer].
+
+# Route type 1 = Subway
+[?r, rdf:type, :SubwayRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "1"^^xsd:integer].
+
+# Route type 2 = Rail
+[?r, rdf:type, :RailRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "2"^^xsd:integer].
+
+# Route type 3 = Bus
+[?r, rdf:type, :BusRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "3"^^xsd:integer].
+
+# Route type 4 = Ferry
+[?r, rdf:type, :FerryRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "4"^^xsd:integer].
+
+# Route type 5 = Cable Tram
+[?r, rdf:type, :CableTramRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "5"^^xsd:integer].
+
+# Route type 6 = Aerial Lift
+[?r, rdf:type, :AerialLiftRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "6"^^xsd:integer].
+
+# Route type 7 = Funicular
+[?r, rdf:type, :FunicularRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "7"^^xsd:integer].
+
+# Route type 11 = Trolleybus
+[?r, rdf:type, :TrolleybusRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "11"^^xsd:integer].
+
+# Route type 12 = Monorail
+[?r, rdf:type, :MonorailRoute] :-
+    [?r, rdf:type, :Route],
+    [?r, :route_type, "12"^^xsd:integer].
