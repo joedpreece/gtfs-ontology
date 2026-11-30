@@ -12,4 +12,5 @@ dependencies = [
     "morph-kgc == 2.10.0",
     "pytest == 9.1.1",
     "pyshacl == 0.31.0",
+    "requests == 2.34.2",
 ]

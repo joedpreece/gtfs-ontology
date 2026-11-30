@@ -3,6 +3,7 @@
     [?s, rdf:type, gtfs:Stop],
     NOT EXISTS ?p IN [?s, gtfs:hasParentStation, ?p].
 
+# Child stop
 [?s, rdf:type, gtfs:ChildStop] :-
     [?s, rdf:type, gtfs:Stop],
     [?s, gtfs:hasParentStation, ?p].

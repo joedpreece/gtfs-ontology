@@ -1,15 +1,15 @@
-[?a, rdf:type, gtfs:AgencyWithCEMVSupport] :-
-    [?a, gtfs:cemv_support, "1"^^xsd:integer],
-    [?a, rdf:type, gtfs:Agency].
+[?a, rdf:type, :AgencyWithCEMVSupport] :-
+    [?a, :cemv_support, "1"^^xsd:integer],
+    [?a, rdf:type, :Agency].
 
-[?a, rdf:type, gtfs:AgencyWithoutCEMVSupport] :-
-    [?a, gtfs:cemv_support, "2"^^xsd:integer],
-    [?a, rdf:type, gtfs:Agency].
+[?a, rdf:type, :AgencyWithoutCEMVSupport] :-
+    [?a, :cemv_support, "2"^^xsd:integer],
+    [?a, rdf:type, :Agency].
 
-[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
-    [?a, gtfs:cemv_support, "0"^^xsd:integer],
-    [?a, rdf:type, gtfs:Agency].
+[?a, rdf:type, :AgencyWithNoCEMVInformation] :-
+    [?a, :cemv_support, "0"^^xsd:integer],
+    [?a, rdf:type, :Agency].
 
-[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
-    NOT EXISTS ?v IN [?a, gtfs:cemv_support, ?v],
-    [?a, rdf:type, gtfs:Agency].
+[?a, rdf:type, :AgencyWithNoCEMVInformation] :-
+    NOT EXISTS ?v IN [?a, :cemv_support, ?v],
+    [?a, rdf:type, :Agency].

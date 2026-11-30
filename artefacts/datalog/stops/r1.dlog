@@ -1,0 +1,4 @@
+# Parentless stop
+[?s, rdf:type, :ParentlessStop] :-
+    [?s, rdf:type, :Stop],
+    NOT EXISTS ?p IN [?s, :hasParentStation, ?p].

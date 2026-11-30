@@ -1,0 +1,3 @@
+[?s, rdf:type, gtfs:StopOrPlatform] :-
+    [?s, rdf:type, gtfs:StopLocation],
+    [?s, gtfs:location_type, "0"^^xsd:integer].
