@@ -240,7 +240,7 @@ with gtfs:
 
     class StopLocation(Thing):
         comment = [locstr(definitions["Stop"], "en")]
-        label = [locstr("Stop", "en")]
+        label = [locstr("Stop Location", "en")]
 
 
     class Route(Thing):
@@ -255,7 +255,7 @@ with gtfs:
 
     class StopTime(Thing):
         comment = [locstr(definitions["StopTime"], "en")]
-        label = [locstr("StopTime", "en")]
+        label = [locstr("Stop Time", "en")]
 
 
     class Service(Thing):
@@ -265,12 +265,12 @@ with gtfs:
 
     class CalendarService(Service):
         comment = [locstr(definitions["CalendarService"], "en")]
-        label = [locstr("CalendarService", "en")]
+        label = [locstr("Calendar Service", "en")]
 
 
     class CalendarDateService(Service):
         comment = [locstr(definitions["CalendarDateService"], "en")]
-        label = [locstr("CalendarDateService", "en")]
+        label = [locstr("Calendar Date Service", "en")]
 
 
     class Level(Thing):
@@ -555,6 +555,9 @@ with gtfs:
         pass
 
     class ChildStopLocation(StopLocation):
+        pass
+
+    class ParentStopLocation(StopLocation):
         pass
 
     class StopOrPlatform(StopLocation):

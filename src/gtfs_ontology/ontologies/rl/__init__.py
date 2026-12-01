@@ -67,7 +67,6 @@ with gtfs:
         # For each range in the property ranges
         for r in prop.range:
 
-
             if isinstance(r, OneOf):
 
                 # Check whether all enumeration values are integers
@@ -93,14 +92,29 @@ with gtfs:
 
         prop.domain = new_domain
 
+    # Remove Thing when it's a superclass
     for cls in gtfs.classes():
         # Only remove Thing if there's either another parent class,
         # or leave it as an implicit owl:Class without an explicit SubClassOf owl:Thing axiom
         if Thing in cls.is_a:
             cls.is_a.remove(Thing)
 
-        cls.is_a = []
+        # cls.is_a = []
         cls.equivalent_to = []
+
+    # Strip all cardinality restrictions
+    for cls in gtfs.classes():
+        cls.is_a = [
+            x for x in cls.is_a
+            if not (
+                    isinstance(x, Restriction)
+                    and x.type in {
+                        EXACTLY,
+                        MIN,
+                        MAX
+                    }
+            )
+        ]
 
     for key, _ in custom_datatypes.items():
         destroy_entity(key)

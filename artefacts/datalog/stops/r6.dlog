@@ -1,0 +1,3 @@
+[?s, rdf:type, gtfs:Stop] :-
+    [?s, rdf:type, gtfs:StopOrPlatform],
+    [?s, rdf:type, gtfs:ParentlessStop].

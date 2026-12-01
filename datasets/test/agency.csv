@@ -1,0 +1,6 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email,cemv_support
+A1,Metro Transit,https://metro.example.com,Europe/London,en,+441234567890,https://metro.example.com/fares,info@metro.example.com,1
+A2,City Buses,https://citybus.example.com,Europe/London,en,+441112223334,https://citybus.example.com/fares,contact@citybus.example.com,2
+A3,Rural Transport,https://rural.example.com,Europe/London,en,+445556667778,https://rural.example.com/fares,support@rural.example.com,0
+A4,Rail Connect,https://rail.example.com,Europe/London,en,+449998887776,https://rail.example.com/fares,help@rail.example.com,
+A5,Ferry Services,https://ferry.example.com,Europe/London,,,,,

@@ -29,7 +29,7 @@
             rr:predicate gtfs:agency_id ],
         [ rr:objectMap [ rml:reference "cemv_support" ;
                     rr:datatype xsd:integer ] ;
-            rr:predicate gtfs:agency_cemv_support ],
+            rr:predicate gtfs:cemv_support ],
         [ rr:objectMap [ rml:reference "agency_fare_url" ;
                     rr:datatype xsd:string ] ;
             rr:predicate gtfs:agency_fare_url ],

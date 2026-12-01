@@ -36,7 +36,7 @@
         [ rr:objectMap [ rr:template "https://transit.ac.uk/graphs/gtfs/Level/{level_id}" ;
                     rr:termType rr:IRI ] ;
             rr:predicate gtfs:hasLevel ],
-        [ rr:objectMap [ rr:template "https://transit.ac.uk/graphs/gtfs/Stop/{parent_station}" ;
+        [ rr:objectMap [ rr:template "https://transit.ac.uk/graphs/gtfs/StopLocation/{parent_station}" ;
                     rr:termType rr:IRI ] ;
             rr:predicate gtfs:hasParentStation ],
         [ rr:objectMap [ rml:reference "stop_code" ;
@@ -57,6 +57,6 @@
         [ rr:objectMap [ rml:reference "platform_code" ;
                     rr:datatype xsd:string ] ;
             rr:predicate gtfs:platform_code ] ;
-    rr:subjectMap [ rr:class gtfs:Stop ;
-            rr:template "https://transit.ac.uk/graphs/gtfs/Stop/{stop_id}" ] .
+    rr:subjectMap [ rr:class gtfs:StopLocation ;
+            rr:template "https://transit.ac.uk/graphs/gtfs/StopLocation/{stop_id}" ] .
 

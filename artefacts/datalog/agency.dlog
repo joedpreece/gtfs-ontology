@@ -1,15 +1,24 @@
-[?a, rdf:type, :AgencyWithCEMVSupport] :-
-    [?a, :cemv_support, "1"^^xsd:integer],
-    [?a, rdf:type, :Agency].
+@prefix gtfs: <https://transit.ac.uk/ontologies/gtfs#> .
 
-[?a, rdf:type, :AgencyWithoutCEMVSupport] :-
+# Agencies that explicitly support CEMV payment methods.
+[?a, rdf:type, gtfs:AgencyWithCEMVSupport] :-
+    [?a, gtfs:cemv_support, "1"^^xsd:integer],
+    [?a, rdf:type, gtfs:Agency].
+
+# Agencies that explicitly do not support CEMV payment methods.
+[?a, rdf:type, gtfs:AgencyWithoutCEMVSupport] :-
     [?a, :cemv_support, "2"^^xsd:integer],
-    [?a, rdf:type, :Agency].
+    [?a, rdf:type, gtfs:Agency].
 
-[?a, rdf:type, :AgencyWithNoCEMVInformation] :-
+# Agencies for which no CEMV support information is available,
+# represented explicitly with the value 0.
+[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
     [?a, :cemv_support, "0"^^xsd:integer],
-    [?a, rdf:type, :Agency].
+    [?a, rdf:type, gtfs:Agency].
 
-[?a, rdf:type, :AgencyWithNoCEMVInformation] :-
-    NOT EXISTS ?v IN [?a, :cemv_support, ?v],
-    [?a, rdf:type, :Agency].
+# Agencies for which the optional cemv_support field is omitted.
+# Under GTFS semantics, an omitted value is treated the same as 0,
+# indicating that no CEMV support information is available.
+[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
+    NOT EXISTS ?v IN [?a, gtfs:cemv_support, ?v],
+    [?a, rdf:type, gtfs:Agency].

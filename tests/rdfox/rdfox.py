@@ -26,6 +26,9 @@ assert_response_ok(response, "Failed to create datastore.")
 owl_rl_file = Path(project_root / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn")
 west_midlands = Path(project_root / "artefacts" / "graphs" / "west_midlands.nt")
 trimet = Path(project_root / "artefacts" / "graphs" / "trimet.nt")
+test = Path(project_root / "artefacts" / "graphs" / "test.nt")
+
+agency_rules = Path(project_root / "artefacts" / "datalog" / "agency.dlog")
 
 with open(owl_rl_file, "rb") as f:
     response = requests.patch(
@@ -35,10 +38,17 @@ with open(owl_rl_file, "rb") as f:
     )
     assert_response_ok(response, "Failed to upload ontology.")
 
-with open(trimet, "rb") as f:
+with open(test, "rb") as f:
     response = requests.patch(
-        "http://localhost:12110/datastores/gtfs/content?operation=add-content-update-prefixes",
+        "http://localhost:12110/datastores/gtfs/content?operation=add-content",
         data=f,
         # headers={"Content-Type": ""}
     )
     assert_response_ok(response, "Failed to upload West Midlands data.")
+
+with open(agency_rules, "rb") as f:
+    response = requests.patch(
+        "http://localhost:12110/datastores/gtfs/content?operation=add-content",
+        data=f,
+    )
+    assert_response_ok(response, "Failed to upload agency rules.")
