@@ -84,15 +84,15 @@ Declaration(Class(:ServicedAdded))
 Declaration(Class(:ServicedRemoved))
 Declaration(Class(:Shape))
 Declaration(Class(:Station))
+Declaration(Class(:StationAccessPlatform))
 Declaration(Class(:Stop))
-Declaration(Class(:StopAccessibleViaStationOnly))
-Declaration(Class(:StopDirectlyAccessibleFromStreet))
 Declaration(Class(:StopLocation))
 Declaration(Class(:StopOrPlatform))
 Declaration(Class(:StopTime))
 Declaration(Class(:StopTimeAtLocation))
 Declaration(Class(:StopTimeAtLocationGroup))
 Declaration(Class(:StopTimeAtStop))
+Declaration(Class(:StreetAccessiblePlatform))
 Declaration(Class(:SubwayRoute))
 Declaration(Class(:TramRoute))
 Declaration(Class(:Trip))
@@ -1011,17 +1011,14 @@ AnnotationAssertion(rdfs:label :Shape "Shape"@en)
 # Class: :Station (:Station)
 
 
+# Class: :StationAccessPlatform (:StationAccessPlatform)
+
+SubClassOf(:StationAccessPlatform :Platform)
+DisjointClasses(:StationAccessPlatform :StreetAccessiblePlatform)
+
 # Class: :Stop (:Stop)
 
 SubClassOf(:Stop :StopOrPlatform)
-
-# Class: :StopAccessibleViaStationOnly (:StopAccessibleViaStationOnly)
-
-SubClassOf(:StopAccessibleViaStationOnly :StopLocation)
-
-# Class: :StopDirectlyAccessibleFromStreet (:StopDirectlyAccessibleFromStreet)
-
-SubClassOf(:StopDirectlyAccessibleFromStreet :StopLocation)
 
 # Class: :StopLocation (Stop Location)
 
@@ -1044,6 +1041,10 @@ SubClassOf(:StopTimeAtLocationGroup :StopTime)
 # Class: :StopTimeAtStop (:StopTimeAtStop)
 
 SubClassOf(:StopTimeAtStop :StopTime)
+
+# Class: :StreetAccessiblePlatform (:StreetAccessiblePlatform)
+
+SubClassOf(:StreetAccessiblePlatform :Platform)
 
 # Class: :SubwayRoute (:SubwayRoute)
 
@@ -1133,6 +1134,7 @@ DisjointClasses(:WheelchairAccessiblePlatform :WheelchairInaccessiblePlatform)
 # Class: :WheelchairAccessibleStopLocation (:WheelchairAccessibleStopLocation)
 
 SubClassOf(:WheelchairAccessibleStopLocation :StopLocation)
+DisjointClasses(:WheelchairAccessibleStopLocation :WheelchairInaccessibleStopLocation)
 
 # Class: :WheelchairInaccessibleEntranceOrExit (:WheelchairInaccessibleEntranceOrExit)
 

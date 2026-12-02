@@ -1,0 +1,7 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?agency
+WHERE {
+    ?agency a gtfs:AgencyWithoutCEMVSupport .
+}
+ORDER BY ?agency

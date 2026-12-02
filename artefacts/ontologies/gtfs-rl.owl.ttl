@@ -79,11 +79,9 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:subClassOf :CalendarDateService ;
     owl:disjointWith :ServicedRemoved .
 
-:StopAccessibleViaStationOnly a owl:Class ;
-    rdfs:subClassOf :StopLocation .
-
-:StopDirectlyAccessibleFromStreet a owl:Class ;
-    rdfs:subClassOf :StopLocation .
+:StationAccessPlatform a owl:Class ;
+    rdfs:subClassOf :Platform ;
+    owl:disjointWith :StreetAccessiblePlatform .
 
 :TripInDirectionA a owl:Class ;
     rdfs:subClassOf :Trip ;
@@ -507,9 +505,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :NoPickupStopTime a owl:Class ;
     rdfs:subClassOf :StopTime .
 
-:Platform a owl:Class ;
-    rdfs:subClassOf :StopOrPlatform .
-
 :RailRoute a owl:Class ;
     rdfs:subClassOf :Route .
 
@@ -559,6 +554,9 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :StopTimeAtStop a owl:Class ;
     rdfs:subClassOf :StopTime .
+
+:StreetAccessiblePlatform a owl:Class ;
+    rdfs:subClassOf :Platform .
 
 :SubwayRoute a owl:Class ;
     rdfs:subClassOf :Route .
@@ -747,9 +745,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :StopOrPlatform a owl:Class .
 
-:WheelchairInaccessibleStopLocation a owl:Class ;
-    rdfs:subClassOf :StopLocation .
-
 :belongsToTrip a owl:FunctionalProperty,
         owl:ObjectProperty ;
     rdfs:domain :StopTime ;
@@ -765,12 +760,19 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "BookingRule"@en ;
     rdfs:comment "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."@en .
 
+:Platform a owl:Class ;
+    rdfs:subClassOf :StopOrPlatform .
+
 :RecordWithAccessibilityInformation a owl:Class .
+
+:WheelchairInaccessibleStopLocation a owl:Class ;
+    rdfs:subClassOf :StopLocation .
 
 :RecordWithPickupInformation a owl:Class .
 
 :WheelchairAccessibleStopLocation a owl:Class ;
-    rdfs:subClassOf :StopLocation .
+    rdfs:subClassOf :StopLocation ;
+    owl:disjointWith :WheelchairInaccessibleStopLocation .
 
 :CalendarDateService a owl:Class ;
     rdfs:label "Calendar Date Service"@en ;
@@ -815,10 +817,16 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:hasKey ( :stop_sequence :belongsToTrip ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
+    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :TripWithNoWheelchairAccessibilityInformation :TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility ) .
+    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinationPickupStopTime :DriverCoordinationPickupStopTime ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :StopTimeAtStop :StopTimeAtLocationGroup :StopTimeAtLocation ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :ContinuousStoppingPickup :NoContinuousStoppingPickup :AgencyCoordinationRequiredForContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup ) .
@@ -827,19 +835,13 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :StopTimeAtStop :StopTimeAtLocationGroup :StopTimeAtLocation ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinationPickupStopTime :DriverCoordinationPickupStopTime ) .
-
-[] a owl:AllDisjointClasses ;
     owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinationDropOffStopTime :DriverCoordinationDropOffStopTime ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :TripWithNoWheelchairAccessibilityInformation :TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :TripWithNoBikesAllowedInformation :TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces ) .

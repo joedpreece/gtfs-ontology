@@ -583,6 +583,10 @@ with gtfs:
 
     # Define child and parentless stations.
 
+    ParentStopLocation.equivalent_to = [
+        Station
+    ]
+
     ParentlessStopLocation.equivalent_to = [
         And([
             StopLocation,
@@ -689,16 +693,10 @@ with gtfs:
     class WheelchairInaccessibleStopLocation(StopLocation):
         pass
 
-    # class StopWithNoAccessibilityInformation(RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         And([
-    #             ParentlessStopLocation,
-    #             Or([
-    #                 wheelchair_boarding.value(0),
-    #                 wheelchair_boarding.exactly(0)
-    #             ])
-    #         ])
-    #     ]
+    AllDisjoint([
+        WheelchairAccessibleStopLocation,
+        WheelchairInaccessibleStopLocation,
+    ])
 
     class WheelchairAccessibleParentlessStop(WheelchairAccessibleStopLocation):
         equivalent_to = [
@@ -717,21 +715,9 @@ with gtfs:
         ]
 
     AllDisjoint([
-        # StopWithNoAccessibilityInformation,
         WheelchairAccessibleParentlessStop,
         WheelchairInaccessibleParentlessStop,
     ])
-
-    # class PlatformInheritsAccessibilityInformation(RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         And([
-    #             Platform,
-    #             Or([
-    #                 wheelchair_boarding.value(0),
-    #                 wheelchair_boarding.exactly(0)
-    #             ])
-    #         ])
-    #     ]
 
     class WheelchairAccessiblePlatform(WheelchairAccessibleStopLocation):
         equivalent_to = [
@@ -750,7 +736,6 @@ with gtfs:
         ]
 
     AllDisjoint([
-        # PlatformInheritsAccessibilityInformation,
         WheelchairAccessiblePlatform,
         WheelchairInaccessiblePlatform,
     ])
@@ -776,111 +761,7 @@ with gtfs:
         WheelchairInaccessibleEntranceOrExit,
     ])
 
-
-    # class ParentlessStopWithPartialWheelchairAccessibility(
-    #     RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         And([
-    #             OrphanStop,
-    #             wheelchair_boarding.value(1)
-    #         ])
-    #     ]
-    #
-    #
-    # class ParentlessStopWithNoWheelchairAccessibility(
-    #     RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         And([
-    #             OrphanStop,
-    #             wheelchair_boarding.value(2)
-    #         ])
-    #     ]
-    #
-    #
-    # class ChildStopInheritingAccessibilityFromParent(
-    #     RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         And([
-    #             ChildStop,
-    #             Or([
-    #                 wheelchair_boarding.value(0),
-    #                 wheelchair_boarding.exactly(0)
-    #             ])
-    #         ])
-    #     ]
-    #
-    #
-    # class ChildStopWithAccessiblePathFromOutsideStation(
-    #     RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         And([
-    #             ChildStop,
-    #             wheelchair_boarding.value(1)
-    #         ])
-    #     ]
-    #
-    #
-    # class ChildStopWithNoAccessiblePathFromOutsideStation(
-    #     RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         And([
-    #             ChildStop,
-    #             wheelchair_boarding.value(2)
-    #         ])
-    #     ]
-    #
-    #
-    # class EntranceInheritingAccessibilityFromStation(
-    #     RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         EntranceOrExit &
-    #         (
-    #                 wheelchair_boarding.value(0) |
-    #                 wheelchair_boarding.exactly(0)
-    #         )
-    #     ]
-    #
-    #
-    # class EntranceWithWheelchairAccessibility(RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         EntranceOrExit &
-    #         wheelchair_boarding.value(1)
-    #     ]
-    #
-    #
-    # class EntranceWithNoAccessiblePathToPlatforms(RecordWithAccessibilityInformation):
-    #     equivalent_to = [
-    #         EntranceOrExit &
-    #         wheelchair_boarding.value(2)
-    #     ]
-
-    # AllDisjoint([
-    #     ChildStopInheritingAccessibilityFromParent,
-    #     ChildStopWithNoAccessiblePathFromOutsideStation,
-    #     ChildStopWithAccessiblePathFromOutsideStation,
-    # ])
-    #
-    # AllDisjoint([
-    #     EntranceInheritingAccessibilityFromStation,
-    #     EntranceWithWheelchairAccessibility,
-    #     EntranceWithNoAccessiblePathToPlatforms,
-    # ])
-
-
-    # # stop_access
-    # class StopWithStopAccessInformation(StopLocation):
-    #     pass
-    #
-    # class accessibleVia(ObjectProperty):
-    #     domain = [Platform]
-    #     range = [
-    #         Or([
-    #             Station,
-    #             EntranceOrExit,
-    #         ])
-    #     ]
-
-    class StopAccessibleViaStationOnly(StopLocation):
+    class StationAccessPlatform(Platform):
         equivalent_to = [
             And([
                 Platform,
@@ -889,13 +770,18 @@ with gtfs:
         ]
 
 
-    class StopDirectlyAccessibleFromStreet(StopLocation):
+    class StreetAccessiblePlatform(Platform):
         equivalent_to = [
             And([
                 Platform,
                 stop_access.value(1)
             ])
         ]
+
+    AllDisjoint([
+        StationAccessPlatform,
+        StreetAccessiblePlatform,
+    ])
 
 # region Routes
 

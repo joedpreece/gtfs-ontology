@@ -1,0 +1,21 @@
+stop_id,stop_code,stop_name,tts_stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding,level_id,platform_code,stop_access
+STOP1,STOP1,Standalone Stop,Standalone Stop,Parentless stop,52.4862,-1.8904,Z1,https://example.org/STOP1,0,,,0,,,
+STOP2,STOP2,Default Stop,Default Stop,Parentless stop with default location type,52.4863,-1.8905,Z1,https://example.org/STOP2,,,,0,,,
+STA1,STA1,Accessible Station,Accessible Station,Accessible parent station,52.4864,-1.8906,Z1,https://example.org/STA1,1,,Europe/London,1,,,
+STA2,STA2,Inaccessible Station,Inaccessible Station,Inaccessible parent station,52.4865,-1.8907,Z1,https://example.org/STA2,1,,Europe/London,2,,,
+STA3,STA3,Station No Entrances,Station No Entrances,Station used for access test,52.4866,-1.8908,Z1,https://example.org/STA3,1,,Europe/London,1,,,
+PLAT1,PLAT1,Accessible Platform Explicit,Accessible Platform Explicit,Platform explicitly accessible,52.4870,-1.8910,Z1,https://example.org/PLAT1,0,STA1,Europe/London,1,,1,1
+PLAT2,PLAT2,Inaccessible Platform Explicit,Inaccessible Platform Explicit,Platform explicitly inaccessible,52.4871,-1.8911,Z1,https://example.org/PLAT2,0,STA2,Europe/London,2,,2,1
+PLAT3,PLAT3,Inherited Accessible Platform,Inherited Accessible Platform,Platform inherits accessibility,52.4872,-1.8912,Z1,https://example.org/PLAT3,0,STA1,Europe/London,0,,3,0
+PLAT4,PLAT4,Inherited Inaccessible Platform,Inherited Inaccessible Platform,Platform inherits inaccessibility,52.4873,-1.8913,Z1,https://example.org/PLAT4,0,STA2,Europe/London,0,,4,0
+PLAT5,PLAT5,Missing Accessible Platform,Missing Accessible Platform,Platform inherits accessibility via missing wheelchair value,52.4874,-1.8914,Z1,https://example.org/PLAT5,0,STA1,Europe/London,,,5,0
+PLAT6,PLAT6,Missing Inaccessible Platform,Missing Inaccessible Platform,Platform inherits inaccessibility via missing wheelchair value,52.4875,-1.8915,Z1,https://example.org/PLAT6,0,STA2,Europe/London,,,6,0
+PLAT7,PLAT7,Street Platform,Street Platform,Directly accessible platform,52.4876,-1.8916,Z1,https://example.org/PLAT7,0,STA3,Europe/London,1,,7,1
+ENT1,ENT1,Accessible Entrance Explicit,Accessible Entrance Explicit,Accessible entrance,52.4880,-1.8920,Z1,https://example.org/ENT1,2,STA1,Europe/London,1,,,
+ENT2,ENT2,Inaccessible Entrance Explicit,Inaccessible Entrance Explicit,Inaccessible entrance,52.4881,-1.8921,Z1,https://example.org/ENT2,2,STA2,Europe/London,2,,,
+ENT3,ENT3,Inherited Accessible Entrance,Inherited Accessible Entrance,Entrance inherits accessibility,52.4882,-1.8922,Z1,https://example.org/ENT3,2,STA1,Europe/London,0,,,
+ENT4,ENT4,Inherited Inaccessible Entrance,Inherited Inaccessible Entrance,Entrance inherits inaccessibility,52.4883,-1.8923,Z1,https://example.org/ENT4,2,STA2,Europe/London,0,,,
+ENT5,ENT5,Missing Accessible Entrance,Missing Accessible Entrance,Entrance inherits accessibility via missing wheelchair value,52.4884,-1.8924,Z1,https://example.org/ENT5,2,STA1,Europe/London,,,,
+ENT6,ENT6,Missing Inaccessible Entrance,Missing Inaccessible Entrance,Entrance inherits inaccessibility via missing wheelchair value,52.4885,-1.8925,Z1,https://example.org/ENT6,2,STA2,Europe/London,,,,
+NODE1,NODE1,Generic Node,Generic Node,Generic navigation node,52.4890,-1.8930,Z1,https://example.org/NODE1,3,STA1,Europe/London,,,,
+BOARD1,BOARD1,Boarding Area,Boarding Area,Boarding area,52.4891,-1.8931,Z1,https://example.org/BOARD1,4,STA1,Europe/London,,,,

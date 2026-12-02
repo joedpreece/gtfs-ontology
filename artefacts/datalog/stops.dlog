@@ -1,146 +1,212 @@
 @prefix gtfs: <https://transit.ac.uk/ontologies/gtfs#> .
 
-# Parentless stop
+#
+# Stop hierarchy classification.
+#
+
+# A stop location with no parent station.
 [?s, rdf:type, gtfs:ParentlessStopLocation] :-
     [?s, rdf:type, gtfs:StopLocation],
     NOT EXISTS ?p IN [?s, gtfs:hasParentStation, ?p].
 
-# Child stop
+# A stop location that belongs to a parent station.
 [?s, rdf:type, gtfs:ChildStopLocation] :-
     [?s, rdf:type, gtfs:StopLocation],
     [?s, gtfs:hasParentStation, ?p].
 
-# Parent stop
+# A stop location that acts as the parent of one or more child stops.
 [?s, rdf:type, :ParentStopLocation] :-
     [?s, rdf:type, :StopLocation],
     [?s, :isParentStationOf, ?p].
 
 
+#
+# GTFS location type classification.
+#
+
+# GTFS location_type=0 identifies a stop or platform.
 [?s, rdf:type, gtfs:StopOrPlatform] :-
     [?s, rdf:type, gtfs:StopLocation],
     [?s, gtfs:location_type, "0"^^xsd:integer].
 
+# If location_type is omitted, GTFS specifies a default value of 0.
 [?s, rdf:type, gtfs:StopOrPlatform] :-
     [?s, rdf:type, gtfs:StopLocation],
     NOT EXISTS ?lt IN [?s, gtfs:location_type, ?lt].
 
-
+# A parentless stop/platform is classified as a stop.
 [?s, rdf:type, gtfs:Stop] :-
     [?s, rdf:type, gtfs:StopOrPlatform],
     [?s, rdf:type, gtfs:ParentlessStopLocation].
 
-
+# A child stop/platform is classified as a platform.
 [?s, rdf:type, gtfs:Platform] :-
     [?s, rdf:type, gtfs:StopOrPlatform],
     [?s, rdf:type, gtfs:ChildStopLocation].
 
-
+# GTFS location_type=1 identifies a station.
 [?s, rdf:type, gtfs:Station] :-
     [?s, rdf:type, gtfs:ParentlessStopLocation],
     [?s, gtfs:location_type, "1"^^xsd:integer].
 
-
+# GTFS location_type=2 identifies an entrance or exit.
 [?s, rdf:type, gtfs:EntranceOrExit] :-
     [?s, rdf:type, gtfs:ChildStopLocation],
     [?s, gtfs:location_type, "2"^^xsd:integer].
 
-
+# GTFS location_type=3 identifies a generic node used for navigation.
 [?s, rdf:type, gtfs:GenericNode] :-
     [?s, rdf:type, gtfs:ChildStopLocation],
     [?s, gtfs:location_type, "3"^^xsd:integer].
 
-
+# GTFS location_type=4 identifies a boarding area.
 [?s, rdf:type, gtfs:BoardingArea] :-
     [?s, rdf:type, gtfs:ChildStopLocation],
     [?s, gtfs:location_type, "4"^^xsd:integer].
 
 
+#
+# Parent station wheelchair accessibility.
+#
+
+# Parent stations marked as wheelchair accessible.
 [?s, rdf:type, gtfs:WheelchairAccessibleParentlessStop] :-
     [?s, rdf:type, gtfs:ParentlessStopLocation],
-    [?s, gtfs:location_type, "1"^^xsd:integer].
+    [?s, gtfs:wheelchair_boarding, "1"^^xsd:integer].
 
-
+# Parent stations marked as wheelchair inaccessible.
 [?s, rdf:type, gtfs:WheelchairInaccessibleParentlessStop] :-
     [?s, rdf:type, gtfs:ParentlessStopLocation],
-    [?s, gtfs:location_type, "2"^^xsd:integer].
+    [?s, gtfs:wheelchair_boarding, "2"^^xsd:integer].
 
 
-#[?s, rdf:type, gtfs:PlatformInheritsAccessibilityInformation] :-
-#    [?s, rdf:type, gtfs:ParentlessStop],
-#    [?s, gtfs:wheelchair_boarding, "0"^^xsd:integer].
 #
-#[?s, rdf:type, gtfs:PlatformInheritsAccessibilityInformation] :-
-#    [?s, rdf:type, gtfs:ParentlessStop],
-#    NOT EXISTS ?w IN [?s, gtfs:wheelchair_boarding, ?w].
+# Platform wheelchair accessibility.
+#
 
-# Explicit inheritance marker
+# Platforms inherit accessibility from an accessible parent station when wheelchair_boarding is explicitly set to 0.
 [?sl, rdf:type, gtfs:WheelchairAccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:Platform],
     [?sl, gtfs:wheelchair_boarding, "0"^^xsd:integer],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairAccessibleStopLocation].
 
-# Missing wheelchair_boarding implies inheritance
+# Platforms inherit accessibility from an accessible parent station when wheelchair_boarding is omitted.
 [?sl, rdf:type, gtfs:WheelchairAccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:Platform],
     NOT EXISTS ?w IN [?sl, gtfs:wheelchair_boarding, ?w],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairAccessibleStopLocation].
 
+# Platforms inherit inaccessibility from an inaccessible parent station when wheelchair_boarding is explicitly set to 0.
 [?sl, rdf:type, gtfs:WheelchairInaccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:Platform],
     [?sl, gtfs:wheelchair_boarding, "0"^^xsd:integer],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairInaccessibleStopLocation].
 
+# Platforms inherit inaccessibility from an inaccessible parent station when wheelchair_boarding is omitted.
 [?sl, rdf:type, gtfs:WheelchairInaccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:Platform],
     NOT EXISTS ?w IN [?sl, gtfs:wheelchair_boarding, ?w],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairInaccessibleStopLocation].
 
-#
+# Platforms explicitly marked as wheelchair accessible.
 [?s, rdf:type, gtfs:WheelchairAccessiblePlatform] :-
     [?s, rdf:type, gtfs:Platform],
     [?s, gtfs:wheelchair_boarding, "1"^^xsd:integer].
 
-#
+# Platforms explicitly marked as wheelchair inaccessible.
 [?s, rdf:type, gtfs:WheelchairInaccessiblePlatform] :-
     [?s, rdf:type, gtfs:Platform],
     [?s, gtfs:wheelchair_boarding, "2"^^xsd:integer].
 
 
-# Explicit inheritance marker
+#
+# Entrance and exit wheelchair accessibility.
+#
+
+# Entrances/exits inherit accessibility from an accessible parent station when wheelchair_boarding is explicitly set to 0.
 [?sl, rdf:type, gtfs:WheelchairAccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:EntranceOrExit],
     [?sl, gtfs:wheelchair_boarding, "0"^^xsd:integer],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairAccessibleStopLocation].
 
-# Missing wheelchair_boarding implies inheritance
+# Entrances/exits inherit accessibility from an accessible parent station when wheelchair_boarding is omitted.
 [?sl, rdf:type, gtfs:WheelchairAccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:EntranceOrExit],
     NOT EXISTS ?w IN [?sl, gtfs:wheelchair_boarding, ?w],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairAccessibleStopLocation].
 
+# Entrances/exits inherit inaccessibility from an inaccessible parent station when wheelchair_boarding is explicitly set to 0.
 [?sl, rdf:type, gtfs:WheelchairInaccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:EntranceOrExit],
     [?sl, gtfs:wheelchair_boarding, "0"^^xsd:integer],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairInaccessibleStopLocation].
 
+# Entrances/exits inherit inaccessibility from an inaccessible parent station
+# when wheelchair_boarding is omitted.
 [?sl, rdf:type, gtfs:WheelchairInaccessibleStopLocation] :-
     [?sl, rdf:type, gtfs:EntranceOrExit],
     NOT EXISTS ?w IN [?sl, gtfs:wheelchair_boarding, ?w],
     [?sl, gtfs:hasParentStation, ?s],
     [?s, rdf:type, gtfs:WheelchairInaccessibleStopLocation].
 
+# Entrances/exits explicitly marked as wheelchair accessible.
 [?s, rdf:type, gtfs:WheelchairAccessibleEntranceOrExit] :-
     [?s, rdf:type, gtfs:EntranceOrExit],
     [?s, gtfs:wheelchair_boarding, "1"^^xsd:integer].
 
-#
+# Entrances/exits explicitly marked as wheelchair inaccessible.
 [?s, rdf:type, gtfs:WheelchairInaccessibleEntranceOrExit] :-
     [?s, rdf:type, gtfs:EntranceOrExit],
     [?s, gtfs:wheelchair_boarding, "2"^^xsd:integer].
+
+
+#
+# Platform access classification.
+#
+
+# Platforms that cannot be accessed directly from the street network.
+# Access should be routed via the parent station, station entrances,
+# and any defined pathways.
+[?p, rdf:type, gtfs:StationAccessPlatform] :-
+    [?p, rdf:type, gtfs:Platform],
+    [?p, gtfs:stop_access, "0"^^xsd:integer].
+
+# Platforms that may be accessed directly from the street network,
+# independent of any parent station entrances or pathways.
+[?p, rdf:type, gtfs:StreetAccessiblePlatform] :-
+    [?p, rdf:type, gtfs:Platform],
+    [?p, gtfs:stop_access, "1"^^xsd:integer].
+
+
+#
+# Preferred access points for station-access platforms.
+#
+
+# If a station-access platform belongs to a station with no defined
+# entrances, the parent station itself is treated as the preferred
+# access point.
+[?p, gtfs:preferredAccessPoint, ?station] :-
+    [?p, rdf:type, gtfs:StationAccessPlatform],
+    [?p, gtfs:hasParentStation, ?station],
+    NOT EXISTS ?e IN [
+        ?station,
+        gtfs:isParentStationOf,
+        ?e
+    ].
+
+# If a station-access platform belongs to a station with one or more
+# entrances, each entrance is treated as a preferred access point.
+# This reflects the GTFS guidance that passenger access should be
+# routed via station entrances where available.
+[?p, gtfs:preferredAccessPoint, ?e] :-
+    [?p, rdf:type, gtfs:StationAccessPlatform],
+    [?p, gtfs:hasParentStation, ?station],
+    [?station, gtfs:isParentStationOf, ?e],
+    [?e, rdf:type, gtfs:EntranceOrExit].

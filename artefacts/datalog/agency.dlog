@@ -10,15 +10,12 @@
     [?a, :cemv_support, "2"^^xsd:integer],
     [?a, rdf:type, gtfs:Agency].
 
-# Agencies for which no CEMV support information is available,
-# represented explicitly with the value 0.
-[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
-    [?a, :cemv_support, "0"^^xsd:integer],
-    [?a, rdf:type, gtfs:Agency].
-
-# Agencies for which the optional cemv_support field is omitted.
-# Under GTFS semantics, an omitted value is treated the same as 0,
-# indicating that no CEMV support information is available.
-[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
-    NOT EXISTS ?v IN [?a, gtfs:cemv_support, ?v],
-    [?a, rdf:type, gtfs:Agency].
+## Agencies for which no CEMV support information is available, represented explicitly with the value 0.
+#[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
+#    [?a, :cemv_support, "0"^^xsd:integer],
+#    [?a, rdf:type, gtfs:Agency].
+#
+## Agencies for which the optional cemv_support field is omitted. Under GTFS semantics, an omitted value is treated the same as 0, indicating that no CEMV support information is available.
+#[?a, rdf:type, gtfs:AgencyWithNoCEMVInformation] :-
+#    NOT EXISTS ?v IN [?a, gtfs:cemv_support, ?v],
+#    [?a, rdf:type, gtfs:Agency].
