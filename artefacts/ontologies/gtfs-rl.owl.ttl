@@ -42,7 +42,7 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :RouteWithCEMVSupport a owl:Class ;
     rdfs:subClassOf :RecordWithCEMVInformation ;
-    owl:disjointWith :RouteWithNoCEMVSupport .
+    owl:disjointWith :RouteWithoutCEMVSupport .
 
 :ScheduledStopTime a owl:Class ;
     rdfs:subClassOf :StopTime .
@@ -258,6 +258,9 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :StopLocation ;
     rdfs:range xsd:string .
 
+:requiresCoordinationWithAgency a owl:ObjectProperty ;
+    rdfs:range :Agency .
+
 :route_color a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:domain :Route ;
@@ -448,7 +451,10 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :AgencyCoordinationPickupStopTime a owl:Class ;
     rdfs:subClassOf :StopTime .
 
-:AgencyCoordinationRequiredForContinuousStoppingPickup a owl:Class ;
+:AgencyCoordinationRequiredForDropOff a owl:Class ;
+    rdfs:subClassOf :RecordWithDropOffInformation .
+
+:AgencyCoordinationRequiredForPickup a owl:Class ;
     rdfs:subClassOf :RecordWithPickupInformation .
 
 :AgencyWithoutCEMVSupport a owl:Class ;
@@ -470,7 +476,16 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :ChildStopLocation a owl:Class ;
     rdfs:subClassOf :StopLocation .
 
-:ContinuousStoppingPickup a owl:Class ;
+:ContinuousDropOffAvailable a owl:Class ;
+    rdfs:subClassOf :RecordWithDropOffInformation .
+
+:ContinuousDropOffUnavailable a owl:Class ;
+    rdfs:subClassOf :RecordWithDropOffInformation .
+
+:ContinuousPickupAvailable a owl:Class ;
+    rdfs:subClassOf :RecordWithPickupInformation .
+
+:ContinuousPickupUnavailable a owl:Class ;
     rdfs:subClassOf :RecordWithPickupInformation .
 
 :DriverCoordinationDropOffStopTime a owl:Class ;
@@ -479,7 +494,10 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :DriverCoordinationPickupStopTime a owl:Class ;
     rdfs:subClassOf :StopTime .
 
-:DriverCoordinationRequiredForContinuousStoppingPickup a owl:Class ;
+:DriverCoordinationRequiredForDropOff a owl:Class ;
+    rdfs:subClassOf :RecordWithDropOffInformation .
+
+:DriverCoordinationRequiredForPickup a owl:Class ;
     rdfs:subClassOf :RecordWithPickupInformation .
 
 :EntranceOrExit a owl:Class .
@@ -496,9 +514,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :MonorailRoute a owl:Class ;
     rdfs:subClassOf :Route .
 
-:NoContinuousStoppingPickup a owl:Class ;
-    rdfs:subClassOf :RecordWithPickupInformation .
-
 :NoDropOffStopTime a owl:Class ;
     rdfs:subClassOf :StopTime .
 
@@ -514,7 +529,7 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :RegularPickupStopTime a owl:Class ;
     rdfs:subClassOf :StopTime .
 
-:RouteWithNoCEMVSupport a owl:Class ;
+:RouteWithoutCEMVSupport a owl:Class ;
     rdfs:subClassOf :RecordWithCEMVInformation .
 
 :ServiceNotAvailableFriday a owl:Class ;
@@ -598,7 +613,7 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:subClassOf :Route .
 
 :WheelchairInaccessibleEntranceOrExit a owl:Class ;
-    rdfs:subClassOf :WheelchairAccessibleStopLocation .
+    rdfs:subClassOf :WheelchairInaccessibleStopLocation .
 
 :WheelchairInaccessibleParentlessStop a owl:Class ;
     rdfs:subClassOf :WheelchairInaccessibleStopLocation .
@@ -765,14 +780,16 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :RecordWithAccessibilityInformation a owl:Class .
 
-:WheelchairInaccessibleStopLocation a owl:Class ;
-    rdfs:subClassOf :StopLocation .
-
-:RecordWithPickupInformation a owl:Class .
-
 :WheelchairAccessibleStopLocation a owl:Class ;
     rdfs:subClassOf :StopLocation ;
     owl:disjointWith :WheelchairInaccessibleStopLocation .
+
+:RecordWithDropOffInformation a owl:Class .
+
+:RecordWithPickupInformation a owl:Class .
+
+:WheelchairInaccessibleStopLocation a owl:Class ;
+    rdfs:subClassOf :StopLocation .
 
 :CalendarDateService a owl:Class ;
     rdfs:label "Calendar Date Service"@en ;
@@ -817,32 +834,35 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:hasKey ( :stop_sequence :belongsToTrip ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
+    owl:members ( :ContinuousPickupAvailable :ContinuousPickupUnavailable :AgencyCoordinationRequiredForPickup :DriverCoordinationRequiredForPickup ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinationPickupStopTime :DriverCoordinationPickupStopTime ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
-
-[] a owl:AllDisjointClasses ;
     owl:members ( :StopTimeAtStop :StopTimeAtLocationGroup :StopTimeAtLocation ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :ContinuousStoppingPickup :NoContinuousStoppingPickup :AgencyCoordinationRequiredForContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinationDropOffStopTime :DriverCoordinationDropOffStopTime ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :TripWithNoWheelchairAccessibilityInformation :TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility ) .
 
 [] a owl:AllDisjointClasses ;
+    owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :ContinuousDropOffAvailable :ContinuousDropOffUnavailable :AgencyCoordinationRequiredForDropOff :DriverCoordinationRequiredForDropOff ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinationDropOffStopTime :DriverCoordinationDropOffStopTime ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
+
+[] a owl:AllDisjointClasses ;
     owl:members ( :TripWithNoBikesAllowedInformation :TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :TripWithNoCarsAllowedInformation :TripWithAtLeastOneCarSpace :TripWithNoCarSpaces ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
 

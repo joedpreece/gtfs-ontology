@@ -748,7 +748,7 @@ with gtfs:
             ])
         ]
 
-    class WheelchairInaccessibleEntranceOrExit(WheelchairAccessibleStopLocation):
+    class WheelchairInaccessibleEntranceOrExit(WheelchairInaccessibleStopLocation):
         equivalent_to = [
             And([
                 EntranceOrExit,
@@ -992,7 +992,7 @@ with gtfs:
         pass
 
 
-    class ContinuousStoppingPickup(RecordWithPickupInformation):
+    class ContinuousPickupAvailable(RecordWithPickupInformation):
         equivalent_to = [
             And([
                 Or([
@@ -1004,7 +1004,7 @@ with gtfs:
         ]
 
 
-    class NoContinuousStoppingPickup(RecordWithPickupInformation):
+    class ContinuousPickupUnavailable(RecordWithPickupInformation):
         equivalent_to = [
             And([
                 Or([
@@ -1019,7 +1019,7 @@ with gtfs:
         ]
 
 
-    class AgencyCoordinationRequiredForContinuousStoppingPickup(
+    class AgencyCoordinationRequiredForPickup(
         RecordWithPickupInformation):
         equivalent_to = [
             And([
@@ -1032,7 +1032,7 @@ with gtfs:
         ]
 
 
-    class DriverCoordinationRequiredForContinuousStoppingPickup(
+    class DriverCoordinationRequiredForPickup(
         RecordWithPickupInformation):
         equivalent_to = [
             And([
@@ -1046,19 +1046,92 @@ with gtfs:
 
 
     AllDisjoint([
-        ContinuousStoppingPickup,
-        NoContinuousStoppingPickup,
-        AgencyCoordinationRequiredForContinuousStoppingPickup,
-        DriverCoordinationRequiredForContinuousStoppingPickup,
+        ContinuousPickupAvailable,
+        ContinuousPickupUnavailable,
+        AgencyCoordinationRequiredForPickup,
+        DriverCoordinationRequiredForPickup,
+    ])
+
+    class RecordWithDropOffInformation(Thing):
+        pass
+
+
+    class ContinuousDropOffAvailable(RecordWithDropOffInformation):
+        equivalent_to = [
+            And([
+                Or([
+                    Route,
+                    StopTime
+                ]),
+                continuous_pickup.value(0)
+            ])
+        ]
+
+
+    class ContinuousDropOffUnavailable(RecordWithDropOffInformation):
+        equivalent_to = [
+            And([
+                Or([
+                    Route,
+                    StopTime
+                ]),
+                Or([
+                    continuous_pickup.value(1),
+                    continuous_pickup.exactly(0)
+                ])
+            ])
+        ]
+
+
+    class AgencyCoordinationRequiredForDropOff(
+        RecordWithDropOffInformation):
+        equivalent_to = [
+            And([
+                Or([
+                    Route,
+                    StopTime
+                ]),
+                continuous_pickup.value(2)
+            ])
+        ]
+
+    class requiresCoordinationWithAgency(ObjectProperty):
+        domain = [
+            Or([
+                Route,
+                StopTime
+            ])
+        ]
+        range = [Agency]
+
+    AgencyCoordinationRequiredForPickup.is_a.extend([
+        requiresCoordinationWithAgency.exactly(1)
+    ])
+
+    AgencyCoordinationRequiredForDropOff.is_a.extend([
+        requiresCoordinationWithAgency.exactly(1)
     ])
 
 
-    # CEMV informations
-    # class RouteWithNoCEMVInformation(RecordWithCEMVInformation):
-    #     equivalent_to = [
-    #         Route &
-    #         cemv_support.value(0)
-    #     ]
+    class DriverCoordinationRequiredForDropOff(
+        RecordWithDropOffInformation):
+        equivalent_to = [
+            And([
+                Or([
+                    Route,
+                    StopTime
+                ]),
+                continuous_pickup.value(3)
+            ])
+        ]
+
+
+    AllDisjoint([
+        ContinuousDropOffAvailable,
+        ContinuousDropOffUnavailable,
+        AgencyCoordinationRequiredForDropOff,
+        DriverCoordinationRequiredForDropOff,
+    ])
 
 
     class RouteWithCEMVSupport(RecordWithCEMVInformation):
@@ -1068,7 +1141,7 @@ with gtfs:
         ]
 
 
-    class RouteWithNoCEMVSupport(RecordWithCEMVInformation):
+    class RouteWithoutCEMVSupport(RecordWithCEMVInformation):
         equivalent_to = [
             Route &
             cemv_support.value(2)
@@ -1076,9 +1149,8 @@ with gtfs:
 
 
     AllDisjoint([
-        # RouteWithNoCEMVInformation,
         RouteWithCEMVSupport,
-        RouteWithNoCEMVSupport,
+        RouteWithoutCEMVSupport,
     ])
 
 # region Trips

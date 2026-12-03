@@ -23,7 +23,8 @@ Declaration(Class(:AerialLiftRoute))
 Declaration(Class(:Agency))
 Declaration(Class(:AgencyCoordinationDropOffStopTime))
 Declaration(Class(:AgencyCoordinationPickupStopTime))
-Declaration(Class(:AgencyCoordinationRequiredForContinuousStoppingPickup))
+Declaration(Class(:AgencyCoordinationRequiredForDropOff))
+Declaration(Class(:AgencyCoordinationRequiredForPickup))
 Declaration(Class(:AgencyWithCEMVSupport))
 Declaration(Class(:AgencyWithoutCEMVSupport))
 Declaration(Class(:ApproximateStopTime))
@@ -34,11 +35,15 @@ Declaration(Class(:CableTramRoute))
 Declaration(Class(:CalendarDateService))
 Declaration(Class(:CalendarService))
 Declaration(Class(:ChildStopLocation))
-Declaration(Class(:ContinuousStoppingPickup))
+Declaration(Class(:ContinuousDropOffAvailable))
+Declaration(Class(:ContinuousDropOffUnavailable))
+Declaration(Class(:ContinuousPickupAvailable))
+Declaration(Class(:ContinuousPickupUnavailable))
 Declaration(Class(:DailyService))
 Declaration(Class(:DriverCoordinationDropOffStopTime))
 Declaration(Class(:DriverCoordinationPickupStopTime))
-Declaration(Class(:DriverCoordinationRequiredForContinuousStoppingPickup))
+Declaration(Class(:DriverCoordinationRequiredForDropOff))
+Declaration(Class(:DriverCoordinationRequiredForPickup))
 Declaration(Class(:EntranceOrExit))
 Declaration(Class(:ExactStopTime))
 Declaration(Class(:FerryRoute))
@@ -48,7 +53,6 @@ Declaration(Class(:Level))
 Declaration(Class(:Location))
 Declaration(Class(:LocationGroup))
 Declaration(Class(:MonorailRoute))
-Declaration(Class(:NoContinuousStoppingPickup))
 Declaration(Class(:NoDropOffStopTime))
 Declaration(Class(:NoPickupStopTime))
 Declaration(Class(:OnDemandStopTime))
@@ -58,12 +62,13 @@ Declaration(Class(:Platform))
 Declaration(Class(:RailRoute))
 Declaration(Class(:RecordWithAccessibilityInformation))
 Declaration(Class(:RecordWithCEMVInformation))
+Declaration(Class(:RecordWithDropOffInformation))
 Declaration(Class(:RecordWithPickupInformation))
 Declaration(Class(:RegularDropOffStopTime))
 Declaration(Class(:RegularPickupStopTime))
 Declaration(Class(:Route))
 Declaration(Class(:RouteWithCEMVSupport))
-Declaration(Class(:RouteWithNoCEMVSupport))
+Declaration(Class(:RouteWithoutCEMVSupport))
 Declaration(Class(:ScheduledStopTime))
 Declaration(Class(:Service))
 Declaration(Class(:ServiceAvailableFriday))
@@ -140,6 +145,7 @@ Declaration(ObjectProperty(:isStopLocationOf))
 Declaration(ObjectProperty(:operatedBy))
 Declaration(ObjectProperty(:operatesRoute))
 Declaration(ObjectProperty(:pickup_booking_rule_id))
+Declaration(ObjectProperty(:requiresCoordinationWithAgency))
 Declaration(DataProperty(:agency_email))
 Declaration(DataProperty(:agency_fare_url))
 Declaration(DataProperty(:agency_id))
@@ -309,6 +315,10 @@ ObjectPropertyRange(:operatedBy :Agency)
 FunctionalObjectProperty(:pickup_booking_rule_id)
 ObjectPropertyDomain(:pickup_booking_rule_id :StopTime)
 ObjectPropertyRange(:pickup_booking_rule_id :BookingRule)
+
+# Object Property: :requiresCoordinationWithAgency (:requiresCoordinationWithAgency)
+
+ObjectPropertyRange(:requiresCoordinationWithAgency :Agency)
 
 
 ############################
@@ -755,9 +765,13 @@ SubClassOf(:AgencyCoordinationDropOffStopTime :StopTime)
 
 SubClassOf(:AgencyCoordinationPickupStopTime :StopTime)
 
-# Class: :AgencyCoordinationRequiredForContinuousStoppingPickup (:AgencyCoordinationRequiredForContinuousStoppingPickup)
+# Class: :AgencyCoordinationRequiredForDropOff (:AgencyCoordinationRequiredForDropOff)
 
-SubClassOf(:AgencyCoordinationRequiredForContinuousStoppingPickup :RecordWithPickupInformation)
+SubClassOf(:AgencyCoordinationRequiredForDropOff :RecordWithDropOffInformation)
+
+# Class: :AgencyCoordinationRequiredForPickup (:AgencyCoordinationRequiredForPickup)
+
+SubClassOf(:AgencyCoordinationRequiredForPickup :RecordWithPickupInformation)
 
 # Class: :AgencyWithCEMVSupport (agency with CEMV support)
 
@@ -810,9 +824,21 @@ SubClassOf(:CalendarService :Service)
 SubClassOf(:ChildStopLocation :StopLocation)
 DisjointClasses(:ChildStopLocation :ParentlessStopLocation)
 
-# Class: :ContinuousStoppingPickup (:ContinuousStoppingPickup)
+# Class: :ContinuousDropOffAvailable (:ContinuousDropOffAvailable)
 
-SubClassOf(:ContinuousStoppingPickup :RecordWithPickupInformation)
+SubClassOf(:ContinuousDropOffAvailable :RecordWithDropOffInformation)
+
+# Class: :ContinuousDropOffUnavailable (:ContinuousDropOffUnavailable)
+
+SubClassOf(:ContinuousDropOffUnavailable :RecordWithDropOffInformation)
+
+# Class: :ContinuousPickupAvailable (:ContinuousPickupAvailable)
+
+SubClassOf(:ContinuousPickupAvailable :RecordWithPickupInformation)
+
+# Class: :ContinuousPickupUnavailable (:ContinuousPickupUnavailable)
+
+SubClassOf(:ContinuousPickupUnavailable :RecordWithPickupInformation)
 
 # Class: :DailyService (:DailyService)
 
@@ -826,9 +852,13 @@ SubClassOf(:DriverCoordinationDropOffStopTime :StopTime)
 
 SubClassOf(:DriverCoordinationPickupStopTime :StopTime)
 
-# Class: :DriverCoordinationRequiredForContinuousStoppingPickup (:DriverCoordinationRequiredForContinuousStoppingPickup)
+# Class: :DriverCoordinationRequiredForDropOff (:DriverCoordinationRequiredForDropOff)
 
-SubClassOf(:DriverCoordinationRequiredForContinuousStoppingPickup :RecordWithPickupInformation)
+SubClassOf(:DriverCoordinationRequiredForDropOff :RecordWithDropOffInformation)
+
+# Class: :DriverCoordinationRequiredForPickup (:DriverCoordinationRequiredForPickup)
+
+SubClassOf(:DriverCoordinationRequiredForPickup :RecordWithPickupInformation)
 
 # Class: :EntranceOrExit (:EntranceOrExit)
 
@@ -867,10 +897,6 @@ AnnotationAssertion(rdfs:label :LocationGroup "LocationGroup"@en)
 # Class: :MonorailRoute (:MonorailRoute)
 
 SubClassOf(:MonorailRoute :Route)
-
-# Class: :NoContinuousStoppingPickup (:NoContinuousStoppingPickup)
-
-SubClassOf(:NoContinuousStoppingPickup :RecordWithPickupInformation)
 
 # Class: :NoDropOffStopTime (:NoDropOffStopTime)
 
@@ -916,11 +942,11 @@ AnnotationAssertion(rdfs:label :Route "Route"@en)
 # Class: :RouteWithCEMVSupport (:RouteWithCEMVSupport)
 
 SubClassOf(:RouteWithCEMVSupport :RecordWithCEMVInformation)
-DisjointClasses(:RouteWithCEMVSupport :RouteWithNoCEMVSupport)
+DisjointClasses(:RouteWithCEMVSupport :RouteWithoutCEMVSupport)
 
-# Class: :RouteWithNoCEMVSupport (:RouteWithNoCEMVSupport)
+# Class: :RouteWithoutCEMVSupport (:RouteWithoutCEMVSupport)
 
-SubClassOf(:RouteWithNoCEMVSupport :RecordWithCEMVInformation)
+SubClassOf(:RouteWithoutCEMVSupport :RecordWithCEMVInformation)
 
 # Class: :ScheduledStopTime (:ScheduledStopTime)
 
@@ -1138,7 +1164,7 @@ DisjointClasses(:WheelchairAccessibleStopLocation :WheelchairInaccessibleStopLoc
 
 # Class: :WheelchairInaccessibleEntranceOrExit (:WheelchairInaccessibleEntranceOrExit)
 
-SubClassOf(:WheelchairInaccessibleEntranceOrExit :WheelchairAccessibleStopLocation)
+SubClassOf(:WheelchairInaccessibleEntranceOrExit :WheelchairInaccessibleStopLocation)
 
 # Class: :WheelchairInaccessibleParentlessStop (:WheelchairInaccessibleParentlessStop)
 
@@ -1157,7 +1183,8 @@ DisjointClasses(:AerialLiftRoute :BusRoute :CableTramRoute :FerryRoute :Funicula
 DisjointClasses(:Agency :BookingRule :Level :Location :LocationGroup :Route :Service :Shape :StopLocation :StopTime :Trip)
 DisjointClasses(:AgencyCoordinationDropOffStopTime :DriverCoordinationDropOffStopTime :NoDropOffStopTime :RegularDropOffStopTime)
 DisjointClasses(:AgencyCoordinationPickupStopTime :DriverCoordinationPickupStopTime :NoPickupStopTime :RegularPickupStopTime)
-DisjointClasses(:AgencyCoordinationRequiredForContinuousStoppingPickup :ContinuousStoppingPickup :DriverCoordinationRequiredForContinuousStoppingPickup :NoContinuousStoppingPickup)
+DisjointClasses(:AgencyCoordinationRequiredForDropOff :ContinuousDropOffAvailable :ContinuousDropOffUnavailable :DriverCoordinationRequiredForDropOff)
+DisjointClasses(:AgencyCoordinationRequiredForPickup :ContinuousPickupAvailable :ContinuousPickupUnavailable :DriverCoordinationRequiredForPickup)
 DisjointClasses(:BoardingArea :EntranceOrExit :GenericNode :Platform :Station :Stop)
 DisjointClasses(:StopTimeAtLocation :StopTimeAtLocationGroup :StopTimeAtStop)
 DisjointClasses(:TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces :TripWithNoBikesAllowedInformation)

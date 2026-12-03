@@ -19,6 +19,24 @@ def assert_response_ok(response, message):
             f"{response.text}"
         )
 
+def update_prefixes():
+
+    prefixes = f"""
+    @prefix test: <{IRI}> .
+    @prefix gtfs: <https://transit.ac.uk/ontologies/gtfs#> .
+    """
+
+    response = requests.put(
+        f"{RDFOX}/datastores/{DATASTORE}/prefixes",
+        data=prefixes,
+        # params=params,
+        headers={
+            "Content-Type": "text/turtle"
+        }
+    )
+
+    assert_response_ok(response, "Failed to upload prefixes.")
+
 
 def upload_content(path: Path, update_prefixes: bool = False):
     with open(path, "rb") as f:
@@ -65,6 +83,8 @@ def datastore():
     )
     assert_response_ok(response, "Failed to create datastore.")
 
+    # update_prefixes()
+
     # Load ontology
     upload_content(
         PROJECT_ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn",
@@ -73,7 +93,8 @@ def datastore():
 
     # Load data
     upload_content(
-        PROJECT_ROOT / "artefacts" / "graphs" / "test.nt"
+        PROJECT_ROOT / "artefacts" / "graphs" / "test.nt",
+        update_prefixes=True,
     )
 
     # Load rules
@@ -83,6 +104,10 @@ def datastore():
 
     upload_content(
         PROJECT_ROOT / "artefacts" / "datalog" / "stops.dlog"
+    )
+
+    upload_content(
+        PROJECT_ROOT / "artefacts" / "datalog" / "routes.dlog"
     )
 
     return DATASTORE

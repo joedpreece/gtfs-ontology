@@ -1,17 +1,29 @@
 #Q2: List all stops where the latitude is bigger than its mean
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-PREFIX gtfs: <http://vocab.gtfs.org/terms#>
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
 PREFIX geo: <http://www.w3.org/2003/01/geo/wgs84_pos#>
 PREFIX dct: <http://purl.org/dc/terms/>
 
-SELECT * WHERE {
-	?stop a gtfs:Stop .
-	OPTIONAL { ?stop dct:description ?stopDescription . }
-	OPTIONAL { ?stop gtfs:wheelchairAccessible ?wheelchairAccesible }
-	?stop geo:lat ?stopLat .
-	?stop geo:long ?stopLong .
-	FILTER (?stopLat > %LATMEAN% ) .
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?stop ?stopName ?stopLat ?stopLon
+WHERE {
+    {
+        SELECT (AVG(?lat) AS ?meanLat)
+        WHERE {
+            ?s a gtfs:StopLocation ;
+               gtfs:stop_lat ?lat .
+        }
+    }
+
+    ?stop a gtfs:StopLocation ;
+          gtfs:stop_lat ?stopLat ;
+          gtfs:stop_lon ?stopLon .
+
+    OPTIONAL {
+        ?stop gtfs:stop_name ?stopName .
+    }
+
+    FILTER (?stopLat > ?meanLat)
 }
+ORDER BY ?stopLat

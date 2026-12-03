@@ -1,49 +1,151 @@
-# Route type 0 = Tram
+#
+# Route type classification.
+#
+
+# GTFS route_type=0 identifies a tram or light rail service.
 [?r, rdf:type, :TramRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "0"^^xsd:integer].
 
-# Route type 1 = Subway
+# GTFS route_type=1 identifies a subway or metro service.
 [?r, rdf:type, :SubwayRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "1"^^xsd:integer].
 
-# Route type 2 = Rail
+# GTFS route_type=2 identifies a rail service.
 [?r, rdf:type, :RailRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "2"^^xsd:integer].
 
-# Route type 3 = Bus
+# GTFS route_type=3 identifies a bus service.
 [?r, rdf:type, :BusRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "3"^^xsd:integer].
 
-# Route type 4 = Ferry
+# GTFS route_type=4 identifies a ferry service.
 [?r, rdf:type, :FerryRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "4"^^xsd:integer].
 
-# Route type 5 = Cable Tram
+# GTFS route_type=5 identifies a cable tram service.
 [?r, rdf:type, :CableTramRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "5"^^xsd:integer].
 
-# Route type 6 = Aerial Lift
+# GTFS route_type=6 identifies an aerial lift or gondola service.
 [?r, rdf:type, :AerialLiftRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "6"^^xsd:integer].
 
-# Route type 7 = Funicular
+# GTFS route_type=7 identifies a funicular service.
 [?r, rdf:type, :FunicularRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "7"^^xsd:integer].
 
-# Route type 11 = Trolleybus
+# GTFS route_type=11 identifies a trolleybus service.
 [?r, rdf:type, :TrolleybusRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "11"^^xsd:integer].
 
-# Route type 12 = Monorail
+# GTFS route_type=12 identifies a monorail service.
 [?r, rdf:type, :MonorailRoute] :-
     [?r, rdf:type, :Route],
     [?r, :route_type, "12"^^xsd:integer].
+
+
+#
+# Continuous pickup classification.
+#
+
+# Continuous pickup is available anywhere along the route.
+[?x, rdf:type, :ContinuousPickupAvailable] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_pickup, "0"^^xsd:integer].
+
+# Continuous pickup is not available.
+[?x, rdf:type, :ContinuousPickupUnavailable] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_pickup, "1"^^xsd:integer].
+
+# If continuous_pickup is omitted, treat it as unavailable.
+# This reflects the OWL formulation in which no value is present.
+[?x, rdf:type, :ContinuousPickupUnavailable] :-
+    [?x, rdf:type, :Route],
+    NOT EXISTS ?v IN [?x, :continuous_pickup, ?v].
+
+# Continuous pickup is available only through prior coordination
+# with the operating agency.
+[?x, rdf:type, :AgencyCoordinationRequiredForPickup] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_pickup, "2"^^xsd:integer].
+
+# Continuous pickup is available only through prior coordination
+# with the driver.
+[?x, rdf:type, :DriverCoordinationRequiredForPickup] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_pickup, "3"^^xsd:integer].
+
+
+#
+# Continuous drop-off classification.
+#
+
+# Continuous drop-off is available anywhere along the route.
+[?x, rdf:type, :ContinuousDropOffAvailable] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_drop_off, "0"^^xsd:integer].
+
+# Continuous drop-off is not available.
+[?x, rdf:type, :ContinuousDropOffUnavailable] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_drop_off, "1"^^xsd:integer].
+
+# If continuous_drop_off is omitted, treat it as unavailable.
+# This reflects the OWL formulation in which no value is present.
+[?x, rdf:type, :ContinuousDropOffUnavailable] :-
+    [?x, rdf:type, :Route],
+    NOT EXISTS ?v IN [?x, :continuous_drop_off, ?v].
+
+# Continuous drop-off is available only through prior coordination
+# with the operating agency.
+[?x, rdf:type, :AgencyCoordinationRequiredForDropOff] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_drop_off, "2"^^xsd:integer].
+
+# Continuous drop-off is available only through prior coordination
+# with the driver.
+[?x, rdf:type, :DriverCoordinationRequiredForDropOff] :-
+    [?x, rdf:type, :Route],
+    [?x, :continuous_drop_off, "3"^^xsd:integer].
+
+
+#
+# Agency coordination.
+#
+
+# Routes requiring agency coordination for pickup are linked to the
+# operating agency responsible for arranging the service.
+[?r, :requiresCoordinationWithAgency, ?a] :-
+    [?r, rdf:type, :AgencyCoordinationRequiredForPickup],
+    [?r, :operatedBy, ?a].
+
+# Routes requiring agency coordination for drop-off are linked to the
+# operating agency responsible for arranging the service.
+[?r, :requiresCoordinationWithAgency, ?a] :-
+    [?r, rdf:type, :AgencyCoordinationRequiredForDropOff],
+    [?r, :operatedBy, ?a].
+
+
+#
+# Route CEMV support.
+#
+
+# The route supports CEMV contactless payment.
+[?r, rdf:type, :RouteWithCEMVSupport] :-
+    [?r, rdf:type, :Route],
+    [?r, :cemv_support, "1"^^xsd:integer].
+
+# The route does not support CEMV contactless payment.
+[?r, rdf:type, :RouteWithoutCEMVSupport] :-
+    [?r, rdf:type, :Route],
+    [?r, :cemv_support, "2"^^xsd:integer].
