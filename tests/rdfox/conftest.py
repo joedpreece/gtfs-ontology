@@ -110,4 +110,16 @@ def datastore():
         PROJECT_ROOT / "artefacts" / "datalog" / "routes.dlog"
     )
 
+    upload_content(
+        PROJECT_ROOT / "artefacts" / "datalog" / "trips.dlog"
+    )
+
+    upload_content(
+        PROJECT_ROOT / "artefacts" / "datalog" / "stop_times.dlog"
+    )
+
+    upload_content(
+        PROJECT_ROOT / "artefacts" / "datalog" / "services.dlog"
+    )
+
     return DATASTORE

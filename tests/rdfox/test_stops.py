@@ -2,58 +2,6 @@ import pytest
 
 from conftest import IRI, SPARQL_PATH, run_query
 
-# TEST_CASES = [
-#     (
-#         "stops/q1.rq",
-#         "s",
-#         {
-#             f"{IRI}StopLocation/STOP1",
-#             f"{IRI}StopLocation/STOP2",
-#             f"{IRI}StopLocation/STA1",
-#             f"{IRI}StopLocation/STA2",
-#             f"{IRI}StopLocation/STA3",
-#         },
-#     ),
-#     (
-#         "stops/q2.rq",
-#         "s",
-#         {
-#             f"{IRI}StopLocation/PLAT1",
-#             f"{IRI}StopLocation/PLAT2",
-#             f"{IRI}StopLocation/PLAT3",
-#             f"{IRI}StopLocation/PLAT4",
-#             f"{IRI}StopLocation/PLAT5",
-#             f"{IRI}StopLocation/PLAT6",
-#             f"{IRI}StopLocation/PLAT7",
-#             f"{IRI}StopLocation/ENT1",
-#             f"{IRI}StopLocation/ENT2",
-#             f"{IRI}StopLocation/ENT3",
-#             f"{IRI}StopLocation/ENT4",
-#             f"{IRI}StopLocation/ENT5",
-#             f"{IRI}StopLocation/ENT6",
-#             f"{IRI}StopLocation/NODE1",
-#             f"{IRI}StopLocation/BOARD1",
-#         },
-#     ),
-#     (
-#         "stops/q3.rq",
-#         "s",
-#         {
-#             f"{IRI}StopLocation/STA1",
-#             f"{IRI}StopLocation/STA2",
-#             f"{IRI}StopLocation/STA3",
-#         },
-#     ),
-#     (
-#         "stops/q4.rq",
-#         "s",
-#         {
-#             f"{IRI}StopLocation/STOP1",
-#             f"{IRI}StopLocation/STOP2",
-#         },
-#     ),
-# ]
-
 TEST_CASES = [
     (
         "stops/q1.rq",

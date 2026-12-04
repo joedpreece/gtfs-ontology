@@ -1,3 +1,0 @@
-[?s, rdf:type, gtfs:StopOrPlatform] :-
-    [?s, rdf:type, gtfs:StopLocation],
-    NOT EXISTS ?lt IN [?s, gtfs:location_type, ?lt].

@@ -19,74 +19,65 @@ Annotation(vann:preferredNamespaceUri <https://transit.ac.uk/ontologies/gtfs>)
 Annotation(rdfs:label "gtfs"@en)
 Annotation(owl:versionInfo "0.4.0")
 
+Declaration(Class(:AddedService))
 Declaration(Class(:AerialLiftRoute))
 Declaration(Class(:Agency))
-Declaration(Class(:AgencyCoordinationDropOffStopTime))
-Declaration(Class(:AgencyCoordinationPickupStopTime))
+Declaration(Class(:AgencyCoordinatedDropOffStopTime))
+Declaration(Class(:AgencyCoordinatedPickupStopTime))
 Declaration(Class(:AgencyCoordinationRequiredForDropOff))
 Declaration(Class(:AgencyCoordinationRequiredForPickup))
 Declaration(Class(:AgencyWithCEMVSupport))
 Declaration(Class(:AgencyWithoutCEMVSupport))
 Declaration(Class(:ApproximateStopTime))
+Declaration(Class(:BicycleAccessibleTrip))
+Declaration(Class(:BicycleInaccessibleTrip))
 Declaration(Class(:BoardingArea))
 Declaration(Class(:BookingRule))
 Declaration(Class(:BusRoute))
 Declaration(Class(:CableTramRoute))
 Declaration(Class(:CalendarDateService))
 Declaration(Class(:CalendarService))
+Declaration(Class(:CarAccessibleTrip))
+Declaration(Class(:CarInaccessibleTrip))
 Declaration(Class(:ChildStopLocation))
 Declaration(Class(:ContinuousDropOffAvailable))
 Declaration(Class(:ContinuousDropOffUnavailable))
 Declaration(Class(:ContinuousPickupAvailable))
 Declaration(Class(:ContinuousPickupUnavailable))
-Declaration(Class(:DailyService))
-Declaration(Class(:DriverCoordinationDropOffStopTime))
-Declaration(Class(:DriverCoordinationPickupStopTime))
+Declaration(Class(:DriverCoordinatedDropOffStopTime))
+Declaration(Class(:DriverCoordinatedPickupStopTime))
 Declaration(Class(:DriverCoordinationRequiredForDropOff))
 Declaration(Class(:DriverCoordinationRequiredForPickup))
 Declaration(Class(:EntranceOrExit))
 Declaration(Class(:ExactStopTime))
 Declaration(Class(:FerryRoute))
+Declaration(Class(:FridayService))
 Declaration(Class(:FunicularRoute))
 Declaration(Class(:GenericNode))
 Declaration(Class(:Level))
 Declaration(Class(:Location))
 Declaration(Class(:LocationGroup))
+Declaration(Class(:MondayService))
 Declaration(Class(:MonorailRoute))
 Declaration(Class(:NoDropOffStopTime))
 Declaration(Class(:NoPickupStopTime))
-Declaration(Class(:OnDemandStopTime))
 Declaration(Class(:ParentStopLocation))
 Declaration(Class(:ParentlessStopLocation))
 Declaration(Class(:Platform))
 Declaration(Class(:RailRoute))
 Declaration(Class(:RecordWithAccessibilityInformation))
-Declaration(Class(:RecordWithCEMVInformation))
+Declaration(Class(:RecordWithCEMVSupport))
 Declaration(Class(:RecordWithDropOffInformation))
 Declaration(Class(:RecordWithPickupInformation))
+Declaration(Class(:RecordWithoutCEMVSupport))
 Declaration(Class(:RegularDropOffStopTime))
 Declaration(Class(:RegularPickupStopTime))
+Declaration(Class(:RemovedService))
 Declaration(Class(:Route))
 Declaration(Class(:RouteWithCEMVSupport))
 Declaration(Class(:RouteWithoutCEMVSupport))
-Declaration(Class(:ScheduledStopTime))
+Declaration(Class(:SaturdayService))
 Declaration(Class(:Service))
-Declaration(Class(:ServiceAvailableFriday))
-Declaration(Class(:ServiceAvailableMonday))
-Declaration(Class(:ServiceAvailableSaturday))
-Declaration(Class(:ServiceAvailableSunday))
-Declaration(Class(:ServiceAvailableThursday))
-Declaration(Class(:ServiceAvailableTuesday))
-Declaration(Class(:ServiceAvailableWednesday))
-Declaration(Class(:ServiceNotAvailableFriday))
-Declaration(Class(:ServiceNotAvailableMonday))
-Declaration(Class(:ServiceNotAvailableSaturday))
-Declaration(Class(:ServiceNotAvailableSunday))
-Declaration(Class(:ServiceNotAvailableThursday))
-Declaration(Class(:ServiceNotAvailableTuesday))
-Declaration(Class(:ServiceNotAvailableWednesday))
-Declaration(Class(:ServicedAdded))
-Declaration(Class(:ServicedRemoved))
 Declaration(Class(:Shape))
 Declaration(Class(:Station))
 Declaration(Class(:StationAccessPlatform))
@@ -94,35 +85,27 @@ Declaration(Class(:Stop))
 Declaration(Class(:StopLocation))
 Declaration(Class(:StopOrPlatform))
 Declaration(Class(:StopTime))
-Declaration(Class(:StopTimeAtLocation))
-Declaration(Class(:StopTimeAtLocationGroup))
-Declaration(Class(:StopTimeAtStop))
 Declaration(Class(:StreetAccessiblePlatform))
 Declaration(Class(:SubwayRoute))
+Declaration(Class(:SundayService))
+Declaration(Class(:ThursdayService))
 Declaration(Class(:TramRoute))
 Declaration(Class(:Trip))
 Declaration(Class(:TripInDirectionA))
 Declaration(Class(:TripInDirectionB))
-Declaration(Class(:TripWithAtLeastOneBicycleSpace))
-Declaration(Class(:TripWithAtLeastOneCarSpace))
-Declaration(Class(:TripWithAtLeastOneWheelchairSpace))
-Declaration(Class(:TripWithNoBicycleSpaces))
-Declaration(Class(:TripWithNoBikesAllowedInformation))
-Declaration(Class(:TripWithNoCarSpaces))
-Declaration(Class(:TripWithNoCarsAllowedInformation))
-Declaration(Class(:TripWithNoWheelchairAccessibility))
-Declaration(Class(:TripWithNoWheelchairAccessibilityInformation))
 Declaration(Class(:TrolleybusRoute))
-Declaration(Class(:WeekdayService))
-Declaration(Class(:WeekendService))
+Declaration(Class(:TuesdayService))
+Declaration(Class(:WednesdayService))
 Declaration(Class(:WheelchairAccessibleEntranceOrExit))
 Declaration(Class(:WheelchairAccessibleParentlessStop))
 Declaration(Class(:WheelchairAccessiblePlatform))
 Declaration(Class(:WheelchairAccessibleStopLocation))
+Declaration(Class(:WheelchairAccessibleTrip))
 Declaration(Class(:WheelchairInaccessibleEntranceOrExit))
 Declaration(Class(:WheelchairInaccessibleParentlessStop))
 Declaration(Class(:WheelchairInaccessiblePlatform))
 Declaration(Class(:WheelchairInaccessibleStopLocation))
+Declaration(Class(:WheelchairInaccessibleTrip))
 Declaration(ObjectProperty(:belongsToTrip))
 Declaration(ObjectProperty(:drop_off_booking_rule_id))
 Declaration(ObjectProperty(:hasLevel))
@@ -748,6 +731,11 @@ DataPropertyRange(:zone_id xsd:string)
 #   Classes
 ############################
 
+# Class: :AddedService (:AddedService)
+
+SubClassOf(:AddedService :CalendarDateService)
+DisjointClasses(:AddedService :RemovedService)
+
 # Class: :AerialLiftRoute (:AerialLiftRoute)
 
 SubClassOf(:AerialLiftRoute :Route)
@@ -757,13 +745,13 @@ SubClassOf(:AerialLiftRoute :Route)
 AnnotationAssertion(rdfs:comment :Agency "An organisation responsible for planning, operating, or managing one or more public transport services."@en)
 AnnotationAssertion(rdfs:label :Agency "Agency"@en)
 
-# Class: :AgencyCoordinationDropOffStopTime (:AgencyCoordinationDropOffStopTime)
+# Class: :AgencyCoordinatedDropOffStopTime (:AgencyCoordinatedDropOffStopTime)
 
-SubClassOf(:AgencyCoordinationDropOffStopTime :StopTime)
+SubClassOf(:AgencyCoordinatedDropOffStopTime :StopTime)
 
-# Class: :AgencyCoordinationPickupStopTime (:AgencyCoordinationPickupStopTime)
+# Class: :AgencyCoordinatedPickupStopTime (:AgencyCoordinatedPickupStopTime)
 
-SubClassOf(:AgencyCoordinationPickupStopTime :StopTime)
+SubClassOf(:AgencyCoordinatedPickupStopTime :StopTime)
 
 # Class: :AgencyCoordinationRequiredForDropOff (:AgencyCoordinationRequiredForDropOff)
 
@@ -777,17 +765,27 @@ SubClassOf(:AgencyCoordinationRequiredForPickup :RecordWithPickupInformation)
 
 AnnotationAssertion(rdfs:label :AgencyWithCEMVSupport "agency with CEMV support"@en)
 SubClassOf(:AgencyWithCEMVSupport :Agency)
-DisjointClasses(:AgencyWithCEMVSupport :AgencyWithoutCEMVSupport)
+SubClassOf(:AgencyWithCEMVSupport :RecordWithCEMVSupport)
 
 # Class: :AgencyWithoutCEMVSupport (agency without CEMV support)
 
 AnnotationAssertion(rdfs:label :AgencyWithoutCEMVSupport "agency without CEMV support"@en)
 SubClassOf(:AgencyWithoutCEMVSupport :Agency)
+SubClassOf(:AgencyWithoutCEMVSupport :RecordWithoutCEMVSupport)
 
 # Class: :ApproximateStopTime (:ApproximateStopTime)
 
 SubClassOf(:ApproximateStopTime :StopTime)
 DisjointClasses(:ApproximateStopTime :ExactStopTime)
+
+# Class: :BicycleAccessibleTrip (:BicycleAccessibleTrip)
+
+SubClassOf(:BicycleAccessibleTrip :Trip)
+DisjointClasses(:BicycleAccessibleTrip :BicycleInaccessibleTrip)
+
+# Class: :BicycleInaccessibleTrip (:BicycleInaccessibleTrip)
+
+SubClassOf(:BicycleInaccessibleTrip :Trip)
 
 # Class: :BoardingArea (:BoardingArea)
 
@@ -819,6 +817,15 @@ AnnotationAssertion(rdfs:comment :CalendarService "A regularly recurring service
 AnnotationAssertion(rdfs:label :CalendarService "Calendar Service"@en)
 SubClassOf(:CalendarService :Service)
 
+# Class: :CarAccessibleTrip (:CarAccessibleTrip)
+
+SubClassOf(:CarAccessibleTrip :Trip)
+DisjointClasses(:CarAccessibleTrip :CarInaccessibleTrip)
+
+# Class: :CarInaccessibleTrip (:CarInaccessibleTrip)
+
+SubClassOf(:CarInaccessibleTrip :Trip)
+
 # Class: :ChildStopLocation (:ChildStopLocation)
 
 SubClassOf(:ChildStopLocation :StopLocation)
@@ -840,17 +847,13 @@ SubClassOf(:ContinuousPickupAvailable :RecordWithPickupInformation)
 
 SubClassOf(:ContinuousPickupUnavailable :RecordWithPickupInformation)
 
-# Class: :DailyService (:DailyService)
+# Class: :DriverCoordinatedDropOffStopTime (:DriverCoordinatedDropOffStopTime)
 
-SubClassOf(:DailyService :CalendarService)
+SubClassOf(:DriverCoordinatedDropOffStopTime :StopTime)
 
-# Class: :DriverCoordinationDropOffStopTime (:DriverCoordinationDropOffStopTime)
+# Class: :DriverCoordinatedPickupStopTime (:DriverCoordinatedPickupStopTime)
 
-SubClassOf(:DriverCoordinationDropOffStopTime :StopTime)
-
-# Class: :DriverCoordinationPickupStopTime (:DriverCoordinationPickupStopTime)
-
-SubClassOf(:DriverCoordinationPickupStopTime :StopTime)
+SubClassOf(:DriverCoordinatedPickupStopTime :StopTime)
 
 # Class: :DriverCoordinationRequiredForDropOff (:DriverCoordinationRequiredForDropOff)
 
@@ -870,6 +873,10 @@ SubClassOf(:ExactStopTime :StopTime)
 # Class: :FerryRoute (:FerryRoute)
 
 SubClassOf(:FerryRoute :Route)
+
+# Class: :FridayService (:FridayService)
+
+SubClassOf(:FridayService :CalendarService)
 
 # Class: :FunicularRoute (:FunicularRoute)
 
@@ -894,6 +901,10 @@ AnnotationAssertion(rdfs:label :Location "Location"@en)
 AnnotationAssertion(rdfs:comment :LocationGroup "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."@en)
 AnnotationAssertion(rdfs:label :LocationGroup "LocationGroup"@en)
 
+# Class: :MondayService (:MondayService)
+
+SubClassOf(:MondayService :CalendarService)
+
 # Class: :MonorailRoute (:MonorailRoute)
 
 SubClassOf(:MonorailRoute :Route)
@@ -905,10 +916,6 @@ SubClassOf(:NoDropOffStopTime :StopTime)
 # Class: :NoPickupStopTime (:NoPickupStopTime)
 
 SubClassOf(:NoPickupStopTime :StopTime)
-
-# Class: :OnDemandStopTime (:OnDemandStopTime)
-
-SubClassOf(:OnDemandStopTime :StopTime)
 
 # Class: :ParentStopLocation (:ParentStopLocation)
 
@@ -926,6 +933,10 @@ SubClassOf(:Platform :StopOrPlatform)
 
 SubClassOf(:RailRoute :Route)
 
+# Class: :RecordWithCEMVSupport (:RecordWithCEMVSupport)
+
+DisjointClasses(:RecordWithCEMVSupport :RecordWithoutCEMVSupport)
+
 # Class: :RegularDropOffStopTime (:RegularDropOffStopTime)
 
 SubClassOf(:RegularDropOffStopTime :StopTime)
@@ -934,6 +945,10 @@ SubClassOf(:RegularDropOffStopTime :StopTime)
 
 SubClassOf(:RegularPickupStopTime :StopTime)
 
+# Class: :RemovedService (:RemovedService)
+
+SubClassOf(:RemovedService :CalendarDateService)
+
 # Class: :Route (Route)
 
 AnnotationAssertion(rdfs:comment :Route "A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity."@en)
@@ -941,93 +956,23 @@ AnnotationAssertion(rdfs:label :Route "Route"@en)
 
 # Class: :RouteWithCEMVSupport (:RouteWithCEMVSupport)
 
-SubClassOf(:RouteWithCEMVSupport :RecordWithCEMVInformation)
+SubClassOf(:RouteWithCEMVSupport :RecordWithCEMVSupport)
+SubClassOf(:RouteWithCEMVSupport :Route)
 DisjointClasses(:RouteWithCEMVSupport :RouteWithoutCEMVSupport)
 
 # Class: :RouteWithoutCEMVSupport (:RouteWithoutCEMVSupport)
 
-SubClassOf(:RouteWithoutCEMVSupport :RecordWithCEMVInformation)
+SubClassOf(:RouteWithoutCEMVSupport :RecordWithoutCEMVSupport)
+SubClassOf(:RouteWithoutCEMVSupport :Route)
 
-# Class: :ScheduledStopTime (:ScheduledStopTime)
+# Class: :SaturdayService (:SaturdayService)
 
-SubClassOf(:ScheduledStopTime :StopTime)
+SubClassOf(:SaturdayService :CalendarService)
 
 # Class: :Service (Service)
 
 AnnotationAssertion(rdfs:comment :Service "A specification of the dates and times on which transport operations are available to passengers."@en)
 AnnotationAssertion(rdfs:label :Service "Service"@en)
-
-# Class: :ServiceAvailableFriday (:ServiceAvailableFriday)
-
-SubClassOf(:ServiceAvailableFriday :CalendarService)
-DisjointClasses(:ServiceAvailableFriday :ServiceNotAvailableFriday)
-
-# Class: :ServiceAvailableMonday (:ServiceAvailableMonday)
-
-SubClassOf(:ServiceAvailableMonday :CalendarService)
-DisjointClasses(:ServiceAvailableMonday :ServiceNotAvailableMonday)
-
-# Class: :ServiceAvailableSaturday (:ServiceAvailableSaturday)
-
-SubClassOf(:ServiceAvailableSaturday :CalendarService)
-DisjointClasses(:ServiceAvailableSaturday :ServiceNotAvailableSaturday)
-
-# Class: :ServiceAvailableSunday (:ServiceAvailableSunday)
-
-SubClassOf(:ServiceAvailableSunday :CalendarService)
-DisjointClasses(:ServiceAvailableSunday :ServiceNotAvailableSunday)
-
-# Class: :ServiceAvailableThursday (:ServiceAvailableThursday)
-
-SubClassOf(:ServiceAvailableThursday :CalendarService)
-DisjointClasses(:ServiceAvailableThursday :ServiceNotAvailableThursday)
-
-# Class: :ServiceAvailableTuesday (:ServiceAvailableTuesday)
-
-SubClassOf(:ServiceAvailableTuesday :CalendarService)
-DisjointClasses(:ServiceAvailableTuesday :ServiceNotAvailableTuesday)
-
-# Class: :ServiceAvailableWednesday (:ServiceAvailableWednesday)
-
-SubClassOf(:ServiceAvailableWednesday :CalendarService)
-DisjointClasses(:ServiceAvailableWednesday :ServiceNotAvailableWednesday)
-
-# Class: :ServiceNotAvailableFriday (:ServiceNotAvailableFriday)
-
-SubClassOf(:ServiceNotAvailableFriday :CalendarService)
-
-# Class: :ServiceNotAvailableMonday (:ServiceNotAvailableMonday)
-
-SubClassOf(:ServiceNotAvailableMonday :CalendarService)
-
-# Class: :ServiceNotAvailableSaturday (:ServiceNotAvailableSaturday)
-
-SubClassOf(:ServiceNotAvailableSaturday :CalendarService)
-
-# Class: :ServiceNotAvailableSunday (:ServiceNotAvailableSunday)
-
-SubClassOf(:ServiceNotAvailableSunday :CalendarService)
-
-# Class: :ServiceNotAvailableThursday (:ServiceNotAvailableThursday)
-
-SubClassOf(:ServiceNotAvailableThursday :CalendarService)
-
-# Class: :ServiceNotAvailableTuesday (:ServiceNotAvailableTuesday)
-
-SubClassOf(:ServiceNotAvailableTuesday :CalendarService)
-
-# Class: :ServiceNotAvailableWednesday (:ServiceNotAvailableWednesday)
-
-SubClassOf(:ServiceNotAvailableWednesday :CalendarService)
-
-# Class: :ServicedAdded (:ServicedAdded)
-
-SubClassOf(:ServicedAdded :CalendarDateService)
-DisjointClasses(:ServicedAdded :ServicedRemoved)
-
-# Class: :ServicedRemoved (:ServicedRemoved)
-
-SubClassOf(:ServicedRemoved :CalendarDateService)
 
 # Class: :Shape (Shape)
 
@@ -1056,18 +1001,6 @@ AnnotationAssertion(rdfs:label :StopLocation "Stop Location"@en)
 AnnotationAssertion(rdfs:comment :StopTime "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."@en)
 AnnotationAssertion(rdfs:label :StopTime "Stop Time"@en)
 
-# Class: :StopTimeAtLocation (:StopTimeAtLocation)
-
-SubClassOf(:StopTimeAtLocation :StopTime)
-
-# Class: :StopTimeAtLocationGroup (:StopTimeAtLocationGroup)
-
-SubClassOf(:StopTimeAtLocationGroup :StopTime)
-
-# Class: :StopTimeAtStop (:StopTimeAtStop)
-
-SubClassOf(:StopTimeAtStop :StopTime)
-
 # Class: :StreetAccessiblePlatform (:StreetAccessiblePlatform)
 
 SubClassOf(:StreetAccessiblePlatform :Platform)
@@ -1075,6 +1008,14 @@ SubClassOf(:StreetAccessiblePlatform :Platform)
 # Class: :SubwayRoute (:SubwayRoute)
 
 SubClassOf(:SubwayRoute :Route)
+
+# Class: :SundayService (:SundayService)
+
+SubClassOf(:SundayService :CalendarService)
+
+# Class: :ThursdayService (:ThursdayService)
+
+SubClassOf(:ThursdayService :CalendarService)
 
 # Class: :TramRoute (:TramRoute)
 
@@ -1094,53 +1035,17 @@ DisjointClasses(:TripInDirectionA :TripInDirectionB)
 
 SubClassOf(:TripInDirectionB :Trip)
 
-# Class: :TripWithAtLeastOneBicycleSpace (:TripWithAtLeastOneBicycleSpace)
-
-SubClassOf(:TripWithAtLeastOneBicycleSpace :Trip)
-
-# Class: :TripWithAtLeastOneCarSpace (:TripWithAtLeastOneCarSpace)
-
-SubClassOf(:TripWithAtLeastOneCarSpace :Trip)
-
-# Class: :TripWithAtLeastOneWheelchairSpace (:TripWithAtLeastOneWheelchairSpace)
-
-SubClassOf(:TripWithAtLeastOneWheelchairSpace :RecordWithAccessibilityInformation)
-
-# Class: :TripWithNoBicycleSpaces (:TripWithNoBicycleSpaces)
-
-SubClassOf(:TripWithNoBicycleSpaces :Trip)
-
-# Class: :TripWithNoBikesAllowedInformation (:TripWithNoBikesAllowedInformation)
-
-SubClassOf(:TripWithNoBikesAllowedInformation :Trip)
-
-# Class: :TripWithNoCarSpaces (:TripWithNoCarSpaces)
-
-SubClassOf(:TripWithNoCarSpaces :Trip)
-
-# Class: :TripWithNoCarsAllowedInformation (:TripWithNoCarsAllowedInformation)
-
-SubClassOf(:TripWithNoCarsAllowedInformation :Trip)
-
-# Class: :TripWithNoWheelchairAccessibility (:TripWithNoWheelchairAccessibility)
-
-SubClassOf(:TripWithNoWheelchairAccessibility :RecordWithAccessibilityInformation)
-
-# Class: :TripWithNoWheelchairAccessibilityInformation (:TripWithNoWheelchairAccessibilityInformation)
-
-SubClassOf(:TripWithNoWheelchairAccessibilityInformation :RecordWithAccessibilityInformation)
-
 # Class: :TrolleybusRoute (:TrolleybusRoute)
 
 SubClassOf(:TrolleybusRoute :Route)
 
-# Class: :WeekdayService (:WeekdayService)
+# Class: :TuesdayService (:TuesdayService)
 
-SubClassOf(:WeekdayService :CalendarService)
+SubClassOf(:TuesdayService :CalendarService)
 
-# Class: :WeekendService (:WeekendService)
+# Class: :WednesdayService (:WednesdayService)
 
-SubClassOf(:WeekendService :CalendarService)
+SubClassOf(:WednesdayService :CalendarService)
 
 # Class: :WheelchairAccessibleEntranceOrExit (:WheelchairAccessibleEntranceOrExit)
 
@@ -1162,6 +1067,11 @@ DisjointClasses(:WheelchairAccessiblePlatform :WheelchairInaccessiblePlatform)
 SubClassOf(:WheelchairAccessibleStopLocation :StopLocation)
 DisjointClasses(:WheelchairAccessibleStopLocation :WheelchairInaccessibleStopLocation)
 
+# Class: :WheelchairAccessibleTrip (:WheelchairAccessibleTrip)
+
+SubClassOf(:WheelchairAccessibleTrip :RecordWithAccessibilityInformation)
+DisjointClasses(:WheelchairAccessibleTrip :WheelchairInaccessibleTrip)
+
 # Class: :WheelchairInaccessibleEntranceOrExit (:WheelchairInaccessibleEntranceOrExit)
 
 SubClassOf(:WheelchairInaccessibleEntranceOrExit :WheelchairInaccessibleStopLocation)
@@ -1178,18 +1088,18 @@ SubClassOf(:WheelchairInaccessiblePlatform :WheelchairInaccessibleStopLocation)
 
 SubClassOf(:WheelchairInaccessibleStopLocation :StopLocation)
 
+# Class: :WheelchairInaccessibleTrip (:WheelchairInaccessibleTrip)
+
+SubClassOf(:WheelchairInaccessibleTrip :RecordWithAccessibilityInformation)
+
 
 DisjointClasses(:AerialLiftRoute :BusRoute :CableTramRoute :FerryRoute :FunicularRoute :MonorailRoute :RailRoute :SubwayRoute :TramRoute :TrolleybusRoute)
 DisjointClasses(:Agency :BookingRule :Level :Location :LocationGroup :Route :Service :Shape :StopLocation :StopTime :Trip)
-DisjointClasses(:AgencyCoordinationDropOffStopTime :DriverCoordinationDropOffStopTime :NoDropOffStopTime :RegularDropOffStopTime)
-DisjointClasses(:AgencyCoordinationPickupStopTime :DriverCoordinationPickupStopTime :NoPickupStopTime :RegularPickupStopTime)
+DisjointClasses(:AgencyCoordinatedDropOffStopTime :DriverCoordinatedDropOffStopTime :NoDropOffStopTime :RegularDropOffStopTime)
+DisjointClasses(:AgencyCoordinatedPickupStopTime :DriverCoordinatedPickupStopTime :NoPickupStopTime :RegularPickupStopTime)
 DisjointClasses(:AgencyCoordinationRequiredForDropOff :ContinuousDropOffAvailable :ContinuousDropOffUnavailable :DriverCoordinationRequiredForDropOff)
 DisjointClasses(:AgencyCoordinationRequiredForPickup :ContinuousPickupAvailable :ContinuousPickupUnavailable :DriverCoordinationRequiredForPickup)
 DisjointClasses(:BoardingArea :EntranceOrExit :GenericNode :Platform :Station :Stop)
-DisjointClasses(:StopTimeAtLocation :StopTimeAtLocationGroup :StopTimeAtStop)
-DisjointClasses(:TripWithAtLeastOneBicycleSpace :TripWithNoBicycleSpaces :TripWithNoBikesAllowedInformation)
-DisjointClasses(:TripWithAtLeastOneCarSpace :TripWithNoCarSpaces :TripWithNoCarsAllowedInformation)
-DisjointClasses(:TripWithAtLeastOneWheelchairSpace :TripWithNoWheelchairAccessibility :TripWithNoWheelchairAccessibilityInformation)
 HasKey(:Agency () (:agency_id))
 HasKey(:CalendarDateService () (:date :service_id))
 HasKey(:CalendarService () (:service_id))

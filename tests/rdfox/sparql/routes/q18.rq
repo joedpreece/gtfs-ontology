@@ -1,6 +1,7 @@
 PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
 
 SELECT ?r WHERE {
-    ?r a gtfs:DriverCoordinationRequiredForDropOff .
+    ?r a gtfs:DriverCoordinationRequiredForDropOff ;
+        a gtfs:Route .
 }
 ORDER BY ?r

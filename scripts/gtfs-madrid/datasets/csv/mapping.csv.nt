@@ -803,7 +803,7 @@
     ns2:termType ns2:IRI .
 
 <http://mapping.example.com/uuid/9c2852a0-5ecd-463f-a10f-1caad6db27fe> a ns2:SubjectMap ;
-    ns2:template "http://transport.linkeddata.es/madrid/metro/trips/{trip_id}" .
+    ns2:template "http://transport.linkeddata.es/madrid/metro/trips.dlog/{trip_id}" .
 
 <http://mapping.example.com/uuid/9ca20d34-1ab8-44ac-897a-8655fa065049> a ns2:ObjectMap ;
     ns1:reference "route_desc" ;
@@ -1229,7 +1229,7 @@
     ns2:subjectMap <http://mapping.example.com/uuid/650d20e4-60f7-44a9-b914-659809f75f59> .
 
 <http://mapping.example.com/map_trips_0> a ns2:TriplesMap ;
-    rdfs:label "trips" ;
+    rdfs:label "trips.dlog" ;
     ns1:logicalSource <http://mapping.example.com/uuid/23751a32-418a-4bac-9355-e73ae7fdb48c> ;
     ns2:predicateObjectMap <http://mapping.example.com/uuid/03976f1c-9665-42c0-9c5d-2234c18eb1f0>,
         <http://mapping.example.com/uuid/3b568f8f-df15-4517-8aa0-96d3d55e1430>,

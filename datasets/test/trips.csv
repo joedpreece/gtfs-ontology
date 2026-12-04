@@ -1,0 +1,8 @@
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed,cars_allowed,safe_duration_factor,safe_duration_offset
+R_TRAM,SVC1,T1,City Centre,T1A,0,B1,SH1,1,1,1,1.0,0.0
+R_TRAM,SVC1,T2,City Centre,T1B,1,B1,SH1,2,2,2,1.0,0.0
+R_BUS,SVC1,T3,Airport,T3A,0,B2,SH2,1,2,1,1.0,0.0
+R_BUS,SVC1,T4,Airport,T3B,1,B2,SH2,2,1,2,1.0,0.0
+R_RAIL,SVC1,T5,Central Station,T5A,0,B3,SH3,1,1,2,1.0,0.0
+R_RAIL,SVC1,T6,Central Station,T5B,1,B3,SH3,2,2,1,1.0,0.0
+R_FERRY,SVC1,T7,Harbour,T7A,0,B4,SH4,,,,1.0,0.0

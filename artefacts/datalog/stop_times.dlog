@@ -1,0 +1,128 @@
+#
+# Stop time precision classification.
+#
+
+# Arrival and departure times are considered exact.
+[?st, rdf:type, :ExactStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :timepoint, "1"^^xsd:integer].
+
+# Arrival and departure times are considered approximate.
+[?st, rdf:type, :ApproximateStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :timepoint, "0"^^xsd:integer].
+
+
+#
+# Pickup classification.
+#
+
+# Passengers may be picked up normally at the stop.
+[?st, rdf:type, :RegularPickupStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :pickup_type, "0"^^xsd:integer].
+
+# Passenger pickup is not permitted at the stop.
+[?st, rdf:type, :NoPickupStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :pickup_type, "1"^^xsd:integer].
+
+# Pickup is available only through prior coordination with the agency.
+[?st, rdf:type, :AgencyCoordinatedPickupStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :pickup_type, "2"^^xsd:integer].
+
+# Pickup is available only through prior coordination with the driver.
+[?st, rdf:type, :DriverCoordinatedPickupStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :pickup_type, "3"^^xsd:integer].
+
+
+#
+# Drop-off classification.
+#
+
+# Passengers may be dropped off normally at the stop.
+[?st, rdf:type, :RegularDropOffStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :drop_off_type, "0"^^xsd:integer].
+
+# Passenger drop-off is not permitted at the stop.
+[?st, rdf:type, :NoDropOffStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :drop_off_type, "1"^^xsd:integer].
+
+# Drop-off is available only through prior coordination with the agency.
+[?st, rdf:type, :AgencyCoordinatedDropOffStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :drop_off_type, "2"^^xsd:integer].
+
+# Drop-off is available only through prior coordination with the driver.
+[?st, rdf:type, :DriverCoordinatedDropOffStopTime] :-
+    [?st, rdf:type, :StopTime],
+    [?st, :drop_off_type, "3"^^xsd:integer].
+
+#
+# Continuous pickup classification.
+#
+
+# Continuous pickup is available at the stop time.
+[?x, rdf:type, :ContinuousPickupAvailable] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_pickup, "0"^^xsd:integer].
+
+# Continuous pickup is not available.
+[?x, rdf:type, :ContinuousPickupUnavailable] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_pickup, "1"^^xsd:integer].
+
+# If continuous_pickup is omitted, treat it as unavailable.
+# This reflects the OWL formulation in which no value is present.
+[?x, rdf:type, :ContinuousPickupUnavailable] :-
+    [?x, rdf:type, :StopTime],
+    NOT EXISTS ?v IN [?x, :continuous_pickup, ?v].
+
+# Continuous pickup is available only through prior coordination
+# with the operating agency.
+[?x, rdf:type, :AgencyCoordinationRequiredForPickup] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_pickup, "2"^^xsd:integer].
+
+# Continuous pickup is available only through prior coordination
+# with the driver.
+[?x, rdf:type, :DriverCoordinationRequiredForPickup] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_pickup, "3"^^xsd:integer].
+
+
+#
+# Continuous drop-off classification.
+#
+
+# Continuous drop-off is available at the stop time.
+[?x, rdf:type, :ContinuousDropOffAvailable] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_drop_off, "0"^^xsd:integer].
+
+# Continuous drop-off is not available.
+[?x, rdf:type, :ContinuousDropOffUnavailable] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_drop_off, "1"^^xsd:integer].
+
+# If continuous_drop_off is omitted, treat it as unavailable.
+# This reflects the OWL formulation in which no value is present.
+[?x, rdf:type, :ContinuousDropOffUnavailable] :-
+    [?x, rdf:type, :StopTime],
+    NOT EXISTS ?v IN [?x, :continuous_drop_off, ?v].
+
+# Continuous drop-off is available only through prior coordination
+# with the operating agency.
+[?x, rdf:type, :AgencyCoordinationRequiredForDropOff] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_drop_off, "2"^^xsd:integer].
+
+# Continuous drop-off is available only through prior coordination
+# with the driver.
+[?x, rdf:type, :DriverCoordinationRequiredForDropOff] :-
+    [?x, rdf:type, :StopTime],
+    [?x, :continuous_drop_off, "3"^^xsd:integer].

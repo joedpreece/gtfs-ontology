@@ -1,3 +1,0 @@
-[?a, rdf:type, :AgencyWithNoCEMVInformation] :-
-    NOT EXISTS ?v IN [?a, :cemv_support, ?v],
-    [?a, rdf:type, :Agency].

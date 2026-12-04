@@ -2,6 +2,7 @@ PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
 
 SELECT ?route ?agency
 WHERE {
-    ?route gtfs:requiresCoordinationWithAgency ?agency .
+    ?route gtfs:requiresCoordinationWithAgency ?agency ;
+        a gtfs:Route .
 }
 ORDER BY ?route

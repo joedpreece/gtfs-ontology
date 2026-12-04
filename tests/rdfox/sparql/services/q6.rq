@@ -1,0 +1,7 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?s
+WHERE {
+    ?s a gtfs:SaturdayService .
+}
+ORDER BY ?s

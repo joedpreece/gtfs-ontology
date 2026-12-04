@@ -1,0 +1,7 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?st
+WHERE {
+    ?st a gtfs:DriverCoordinatedDropOffStopTime .
+}
+ORDER BY ?st

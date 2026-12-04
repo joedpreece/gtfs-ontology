@@ -298,12 +298,6 @@ with gtfs:
         label = [locstr("BookingRule", "en")]
 
 
-    class RecordWithCEMVInformation(Thing):
-        pass
-        # comment = [locstr(definitions["RecordWithCEMVInformation"], "en")]
-        # label = [locstr("RecordWithCEMVInformation", "en")]
-
-
     AllDisjoint(
         [Agency, StopLocation, Route, Trip, StopTime, Service, Level, Shape, LocationGroup,
          Location, BookingRule])
@@ -408,8 +402,18 @@ with gtfs:
     #         ])
     #     ]
 
+    class RecordWithCEMVSupport(Thing):
+        pass
 
-    class AgencyWithCEMVSupport(Agency):
+    class RecordWithoutCEMVSupport(Thing):
+        pass
+
+    AllDisjoint([
+        RecordWithCEMVSupport,
+        RecordWithoutCEMVSupport,
+    ])
+
+    class AgencyWithCEMVSupport(Agency, RecordWithCEMVSupport):
         label = [locstr("agency with CEMV support", "en")]
         equivalent_to = [
             And([
@@ -419,7 +423,7 @@ with gtfs:
         ]
 
 
-    class AgencyWithoutCEMVSupport(Agency):
+    class AgencyWithoutCEMVSupport(Agency, RecordWithoutCEMVSupport):
         label = [locstr("agency without CEMV support", "en")]
         equivalent_to = [
             And([
@@ -428,7 +432,7 @@ with gtfs:
             ])
         ]
 
-    AllDisjoint([AgencyWithCEMVSupport, AgencyWithoutCEMVSupport])
+    # AllDisjoint([AgencyWithCEMVSupport, AgencyWithoutCEMVSupport])
 
 # region Stops
 
@@ -1113,8 +1117,7 @@ with gtfs:
     ])
 
 
-    class DriverCoordinationRequiredForDropOff(
-        RecordWithDropOffInformation):
+    class DriverCoordinationRequiredForDropOff(RecordWithDropOffInformation):
         equivalent_to = [
             And([
                 Or([
@@ -1134,14 +1137,14 @@ with gtfs:
     ])
 
 
-    class RouteWithCEMVSupport(RecordWithCEMVInformation):
+    class RouteWithCEMVSupport(Route, RecordWithCEMVSupport):
         equivalent_to = [
             Route &
             cemv_support.value(1)
         ]
 
 
-    class RouteWithoutCEMVSupport(RecordWithCEMVInformation):
+    class RouteWithoutCEMVSupport(Route, RecordWithoutCEMVSupport):
         equivalent_to = [
             Route &
             cemv_support.value(2)
@@ -1272,25 +1275,14 @@ with gtfs:
     ])
 
 
-    class TripWithNoWheelchairAccessibilityInformation(
-        RecordWithAccessibilityInformation):
-        equivalent_to = [
-            Trip &
-            (
-                    wheelchair_accessible.value(0) |
-                    wheelchair_accessible.exactly(0)
-            )
-        ]
-
-
-    class TripWithAtLeastOneWheelchairSpace(RecordWithAccessibilityInformation):
+    class WheelchairAccessibleTrip(RecordWithAccessibilityInformation):
         equivalent_to = [
             Trip &
             wheelchair_accessible.value(1)
         ]
 
 
-    class TripWithNoWheelchairAccessibility(RecordWithAccessibilityInformation):
+    class WheelchairInaccessibleTrip(RecordWithAccessibilityInformation):
         equivalent_to = [
             Trip &
             wheelchair_accessible.value(2)
@@ -1298,32 +1290,22 @@ with gtfs:
 
 
     AllDisjoint([
-        TripWithNoWheelchairAccessibilityInformation,
-        TripWithAtLeastOneWheelchairSpace,
-        TripWithNoWheelchairAccessibility
+        WheelchairAccessibleTrip,
+        WheelchairInaccessibleTrip
     ])
 
 
     # bikes_allowed
 
-    class TripWithNoBikesAllowedInformation(Trip):
-        equivalent_to = [
-            Trip &
-            (
-                    bikes_allowed.value(0) |
-                    bikes_allowed.exactly(0)
-            )
-        ]
 
-
-    class TripWithAtLeastOneBicycleSpace(Trip):
+    class BicycleAccessibleTrip(Trip):
         equivalent_to = [
             Trip &
             bikes_allowed.value(1)
         ]
 
 
-    class TripWithNoBicycleSpaces(Trip):
+    class BicycleInaccessibleTrip(Trip):
         equivalent_to = [
             Trip &
             bikes_allowed.value(2)
@@ -1331,32 +1313,21 @@ with gtfs:
 
 
     AllDisjoint([
-        TripWithNoBikesAllowedInformation,
-        TripWithAtLeastOneBicycleSpace,
-        TripWithNoBicycleSpaces
+        BicycleAccessibleTrip,
+        BicycleInaccessibleTrip
     ])
 
 
     # cars_allowed
 
-    class TripWithNoCarsAllowedInformation(Trip):
-        equivalent_to = [
-            Trip &
-            (
-                    cars_allowed.value(0) |
-                    cars_allowed.exactly(0)
-            )
-        ]
-
-
-    class TripWithAtLeastOneCarSpace(Trip):
+    class CarAccessibleTrip(Trip):
         equivalent_to = [
             Trip &
             cars_allowed.value(1)
         ]
 
 
-    class TripWithNoCarSpaces(Trip):
+    class CarInaccessibleTrip(Trip):
         equivalent_to = [
             Trip &
             cars_allowed.value(2)
@@ -1364,9 +1335,8 @@ with gtfs:
 
 
     AllDisjoint([
-        TripWithNoCarsAllowedInformation,
-        TripWithAtLeastOneCarSpace,
-        TripWithNoCarSpaces
+        CarAccessibleTrip,
+        CarInaccessibleTrip
     ])
 
 # region Stop Times
@@ -1492,57 +1462,57 @@ with gtfs:
         drop_off_booking_rule_id.max(1)
     ])
 
-    class StopTimeAtStop(StopTime):
-        equivalent_to = [
-            And([
-                StopTime,
-                hasStopLocation.exactly(1)
-            ])
-        ]
+    # class StopTimeAtStop(StopTime):
+    #     equivalent_to = [
+    #         And([
+    #             StopTime,
+    #             hasStopLocation.exactly(1)
+    #         ])
+    #     ]
+    #
+    #
+    # class StopTimeAtLocationGroup(StopTime):
+    #     equivalent_to = [
+    #         And([
+    #             StopTime,
+    #             hasLocationGroup.exactly(1)
+    #         ])
+    #     ]
+    #
+    #
+    # class StopTimeAtLocation(StopTime):
+    #     equivalent_to = [
+    #         And([
+    #             StopTime,
+    #             hasLocation.exactly(1)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     StopTimeAtStop,
+    #     StopTimeAtLocationGroup,
+    #     StopTimeAtLocation,
+    # ])
 
-
-    class StopTimeAtLocationGroup(StopTime):
-        equivalent_to = [
-            And([
-                StopTime,
-                hasLocationGroup.exactly(1)
-            ])
-        ]
-
-
-    class StopTimeAtLocation(StopTime):
-        equivalent_to = [
-            And([
-                StopTime,
-                hasLocation.exactly(1)
-            ])
-        ]
-
-
-    AllDisjoint([
-        StopTimeAtStop,
-        StopTimeAtLocationGroup,
-        StopTimeAtLocation,
-    ])
-
-    class ScheduledStopTime(StopTime):
-        equivalent_to = [
-            And([
-                StopTime,
-                arrival_time.exactly(1),
-                departure_time.exactly(1),
-            ])
-        ]
-
-
-    class OnDemandStopTime(StopTime):
-        equivalent_to = [
-            And([
-                StopTime,
-                start_pickup_drop_off_window.exactly(1),
-                end_pickup_drop_off_window.exactly(1),
-            ])
-        ]
+    # class ScheduledStopTime(StopTime):
+    #     equivalent_to = [
+    #         And([
+    #             StopTime,
+    #             arrival_time.exactly(1),
+    #             departure_time.exactly(1),
+    #         ])
+    #     ]
+    #
+    #
+    # class OnDemandStopTime(StopTime):
+    #     equivalent_to = [
+    #         And([
+    #             StopTime,
+    #             start_pickup_drop_off_window.exactly(1),
+    #             end_pickup_drop_off_window.exactly(1),
+    #         ])
+    #     ]
 
 
     class ExactStopTime(StopTime):
@@ -1586,7 +1556,7 @@ with gtfs:
         ]
 
 
-    class AgencyCoordinationPickupStopTime(StopTime):
+    class AgencyCoordinatedPickupStopTime(StopTime):
         equivalent_to = [
             And([
                 StopTime,
@@ -1595,7 +1565,7 @@ with gtfs:
         ]
 
 
-    class DriverCoordinationPickupStopTime(StopTime):
+    class DriverCoordinatedPickupStopTime(StopTime):
         equivalent_to = [
             And([
                 StopTime,
@@ -1606,8 +1576,8 @@ with gtfs:
     AllDisjoint([
         RegularPickupStopTime,
         NoPickupStopTime,
-        AgencyCoordinationPickupStopTime,
-        DriverCoordinationPickupStopTime,
+        AgencyCoordinatedPickupStopTime,
+        DriverCoordinatedPickupStopTime,
     ])
 
 
@@ -1629,7 +1599,7 @@ with gtfs:
         ]
 
 
-    class AgencyCoordinationDropOffStopTime(StopTime):
+    class AgencyCoordinatedDropOffStopTime(StopTime):
         equivalent_to = [
             And([
                 StopTime,
@@ -1638,7 +1608,7 @@ with gtfs:
         ]
 
 
-    class DriverCoordinationDropOffStopTime(StopTime):
+    class DriverCoordinatedDropOffStopTime(StopTime):
         equivalent_to = [
             And([
                 StopTime,
@@ -1650,8 +1620,8 @@ with gtfs:
     AllDisjoint([
         RegularDropOffStopTime,
         NoDropOffStopTime,
-        AgencyCoordinationDropOffStopTime,
-        DriverCoordinationDropOffStopTime,
+        AgencyCoordinatedDropOffStopTime,
+        DriverCoordinatedDropOffStopTime,
     ])
 
 
@@ -1765,7 +1735,7 @@ with gtfs:
     ])
 
 
-    class ServiceAvailableMonday(CalendarService):
+    class MondayService(CalendarService):
         equivalent_to = [
             And([
                 CalendarService,
@@ -1774,22 +1744,22 @@ with gtfs:
         ]
 
 
-    class ServiceNotAvailableMonday(CalendarService):
-        equivalent_to = [
-            And([
-                CalendarService,
-                monday.value(0)
-            ])
-        ]
+    # class ServiceNotAvailableMonday(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             CalendarService,
+    #             monday.value(0)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     MondayService,
+    #     ServiceNotAvailableMonday,
+    # ])
 
 
-    AllDisjoint([
-        ServiceAvailableMonday,
-        ServiceNotAvailableMonday,
-    ])
-
-
-    class ServiceAvailableTuesday(CalendarService):
+    class TuesdayService(CalendarService):
         equivalent_to = [
             And([
                 CalendarService,
@@ -1798,22 +1768,22 @@ with gtfs:
         ]
 
 
-    class ServiceNotAvailableTuesday(CalendarService):
-        equivalent_to = [
-            And([
-                CalendarService,
-                tuesday.value(0)
-            ])
-        ]
+    # class ServiceNotAvailableTuesday(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             CalendarService,
+    #             tuesday.value(0)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     TuesdayService,
+    #     ServiceNotAvailableTuesday,
+    # ])
 
 
-    AllDisjoint([
-        ServiceAvailableTuesday,
-        ServiceNotAvailableTuesday,
-    ])
-
-
-    class ServiceAvailableWednesday(CalendarService):
+    class WednesdayService(CalendarService):
         equivalent_to = [
             And([
                 CalendarService,
@@ -1822,22 +1792,22 @@ with gtfs:
         ]
 
 
-    class ServiceNotAvailableWednesday(CalendarService):
-        equivalent_to = [
-            And([
-                CalendarService,
-                wednesday.value(0)
-            ])
-        ]
+    # class ServiceNotAvailableWednesday(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             CalendarService,
+    #             wednesday.value(0)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     WednesdayService,
+    #     ServiceNotAvailableWednesday,
+    # ])
 
 
-    AllDisjoint([
-        ServiceAvailableWednesday,
-        ServiceNotAvailableWednesday,
-    ])
-
-
-    class ServiceAvailableThursday(CalendarService):
+    class ThursdayService(CalendarService):
         equivalent_to = [
             And([
                 CalendarService,
@@ -1846,22 +1816,22 @@ with gtfs:
         ]
 
 
-    class ServiceNotAvailableThursday(CalendarService):
-        equivalent_to = [
-            And([
-                CalendarService,
-                thursday.value(0)
-            ])
-        ]
+    # class ServiceNotAvailableThursday(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             CalendarService,
+    #             thursday.value(0)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     ThursdayService,
+    #     ServiceNotAvailableThursday,
+    # ])
 
 
-    AllDisjoint([
-        ServiceAvailableThursday,
-        ServiceNotAvailableThursday,
-    ])
-
-
-    class ServiceAvailableFriday(CalendarService):
+    class FridayService(CalendarService):
         equivalent_to = [
             And([
                 CalendarService,
@@ -1870,22 +1840,22 @@ with gtfs:
         ]
 
 
-    class ServiceNotAvailableFriday(CalendarService):
-        equivalent_to = [
-            And([
-                CalendarService,
-                friday.value(0)
-            ])
-        ]
+    # class ServiceNotAvailableFriday(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             CalendarService,
+    #             friday.value(0)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     FridayService,
+    #     ServiceNotAvailableFriday,
+    # ])
 
 
-    AllDisjoint([
-        ServiceAvailableFriday,
-        ServiceNotAvailableFriday,
-    ])
-
-
-    class ServiceAvailableSaturday(CalendarService):
+    class SaturdayService(CalendarService):
         equivalent_to = [
             And([
                 CalendarService,
@@ -1894,22 +1864,22 @@ with gtfs:
         ]
 
 
-    class ServiceNotAvailableSaturday(CalendarService):
-        equivalent_to = [
-            And([
-                CalendarService,
-                saturday.value(0)
-            ])
-        ]
+    # class ServiceNotAvailableSaturday(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             CalendarService,
+    #             saturday.value(0)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     SaturdayService,
+    #     ServiceNotAvailableSaturday,
+    # ])
 
 
-    AllDisjoint([
-        ServiceAvailableSaturday,
-        ServiceNotAvailableSaturday,
-    ])
-
-
-    class ServiceAvailableSunday(CalendarService):
+    class SundayService(CalendarService):
         equivalent_to = [
             And([
                 CalendarService,
@@ -1918,19 +1888,19 @@ with gtfs:
         ]
 
 
-    class ServiceNotAvailableSunday(CalendarService):
-        equivalent_to = [
-            And([
-                CalendarService,
-                sunday.value(0)
-            ])
-        ]
-
-
-    AllDisjoint([
-        ServiceAvailableSunday,
-        ServiceNotAvailableSunday,
-    ])
+    # class ServiceNotAvailableSunday(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             CalendarService,
+    #             sunday.value(0)
+    #         ])
+    #     ]
+    #
+    #
+    # AllDisjoint([
+    #     SundayService,
+    #     ServiceNotAvailableSunday,
+    # ])
 
     CalendarDateService.is_a.extend([
         date.exactly(1),
@@ -1938,7 +1908,7 @@ with gtfs:
     ])
 
 
-    class ServicedAdded(CalendarDateService):
+    class AddedService(CalendarDateService):
         equivalent_to = [
             And([
                 CalendarDateService,
@@ -1947,7 +1917,7 @@ with gtfs:
         ]
 
 
-    class ServicedRemoved(CalendarDateService):
+    class RemovedService(CalendarDateService):
         equivalent_to = [
             And([
                 CalendarDateService,
@@ -1957,41 +1927,41 @@ with gtfs:
 
 
     AllDisjoint([
-        ServicedAdded,
-        ServicedRemoved,
+        AddedService,
+        RemovedService,
     ])
 
-    class DailyService(CalendarService):
-        equivalent_to = [
-            And([
-                ServiceAvailableMonday,
-                ServiceAvailableTuesday,
-                ServiceAvailableWednesday,
-                ServiceAvailableThursday,
-                ServiceAvailableFriday,
-                ServiceAvailableSaturday,
-                ServiceAvailableSunday,
-            ])
-        ]
-
-    class WeekdayService(CalendarService):
-        equivalent_to = [
-            And([
-                ServiceAvailableMonday,
-                ServiceAvailableTuesday,
-                ServiceAvailableWednesday,
-                ServiceAvailableThursday,
-                ServiceAvailableFriday,
-            ])
-        ]
-
-    class WeekendService(CalendarService):
-        equivalent_to = [
-            And([
-                ServiceAvailableSaturday,
-                ServiceAvailableSunday,
-            ])
-        ]
+    # class DailyService(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             MondayService,
+    #             TuesdayService,
+    #             WednesdayService,
+    #             ThursdayService,
+    #             FridayService,
+    #             SaturdayService,
+    #             SundayService,
+    #         ])
+    #     ]
+    #
+    # class WeekdayService(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             MondayService,
+    #             TuesdayService,
+    #             WednesdayService,
+    #             ThursdayService,
+    #             FridayService,
+    #         ])
+    #     ]
+    #
+    # class WeekendService(CalendarService):
+    #     equivalent_to = [
+    #         And([
+    #             SaturdayService,
+    #             SundayService,
+    #         ])
+    #     ]
 
 
 def build_dl_ontology():

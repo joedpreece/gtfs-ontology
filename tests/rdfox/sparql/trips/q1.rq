@@ -1,0 +1,6 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?t WHERE {
+    ?t a gtfs:TripInDirectionA .
+}
+ORDER BY ?t

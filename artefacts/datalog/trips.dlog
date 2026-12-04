@@ -1,0 +1,58 @@
+#
+# Trip direction classification.
+#
+
+# Trips operating in direction 0.
+[?t, rdf:type, :TripInDirectionA] :-
+    [?t, rdf:type, :Trip],
+    [?t, :direction_id, "0"^^xsd:integer].
+
+# Trips operating in direction 1.
+[?t, rdf:type, :TripInDirectionB] :-
+    [?t, rdf:type, :Trip],
+    [?t, :direction_id, "1"^^xsd:integer].
+
+
+#
+# Wheelchair accessibility classification.
+#
+
+# Trips that are wheelchair accessible.
+[?t, rdf:type, :WheelchairAccessibleTrip] :-
+    [?t, rdf:type, :Trip],
+    [?t, :wheelchair_accessible, "1"^^xsd:integer].
+
+# Trips that are wheelchair inaccessible.
+[?t, rdf:type, :WheelchairInaccessibleTrip] :-
+    [?t, rdf:type, :Trip],
+    [?t, :wheelchair_accessible, "2"^^xsd:integer].
+
+
+#
+# Bicycle accessibility classification.
+#
+
+# Trips that permit bicycles.
+[?t, rdf:type, :BicycleAccessibleTrip] :-
+    [?t, rdf:type, :Trip],
+    [?t, :bikes_allowed, "1"^^xsd:integer].
+
+# Trips that do not permit bicycles.
+[?t, rdf:type, :BicycleInaccessibleTrip] :-
+    [?t, rdf:type, :Trip],
+    [?t, :bikes_allowed, "2"^^xsd:integer].
+
+
+#
+# Car accessibility classification.
+#
+
+# Trips that permit cars to be transported.
+[?t, rdf:type, :CarAccessibleTrip] :-
+    [?t, rdf:type, :Trip],
+    [?t, :cars_allowed, "1"^^xsd:integer].
+
+# Trips that do not permit cars to be transported.
+[?t, rdf:type, :CarInaccessibleTrip] :-
+    [?t, rdf:type, :Trip],
+    [?t, :cars_allowed, "2"^^xsd:integer].

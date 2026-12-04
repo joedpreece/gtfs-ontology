@@ -42,9 +42,9 @@ ROUTE_FILE = DATA_DIR / "routes.txt"
 ROUTE_RML_FILE = MAPPINGS_DIR / "routes.rml.ttl"
 ROUTE_KG_FILE = GRAPHS_DIR / "routes.nt"
 
-TRIP_FILE = DATA_DIR / "trips.txt"
-TRIP_RML_FILE = MAPPINGS_DIR / "trips.rml.ttl"
-TRIP_KG_FILE = GRAPHS_DIR / "trips.nt"
+TRIP_FILE = DATA_DIR / "trips.dlog.txt"
+TRIP_RML_FILE = MAPPINGS_DIR / "trips.dlog.rml.ttl"
+TRIP_KG_FILE = GRAPHS_DIR / "trips.dlog.nt"
 
 STOP_TIME_FILE = DATA_DIR / "stop_times.txt"
 STOP_TIME_RML_FILE = MAPPINGS_DIR / "stop_times.rml.ttl"

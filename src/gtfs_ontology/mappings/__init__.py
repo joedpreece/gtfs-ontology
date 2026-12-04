@@ -289,7 +289,7 @@ def build_trips_mapping():
     add_logical_source(
         g=g,
         triples_map=triples_map,
-        csv_name="trips.txt",
+        csv_name="trips.dlog.txt",
     )
 
     add_subject_map(

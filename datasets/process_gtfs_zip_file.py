@@ -19,7 +19,7 @@ GTFS_SCHEMAS = {
         "route_sort_order",
         "continuous_pickup", "continuous_drop_off", "network_id", "cemv_support"
     ],
-    "trips": [
+    "trips.dlog": [
         "route_id", "service_id", "trip_id", "trip_headsign", "trip_short_name",
         "direction_id", "block_id", "shape_id", "wheelchair_accessible", "bikes_allowed", "cars_allowed", "safe_duration_factor", "safe_duration_offset"
     ],

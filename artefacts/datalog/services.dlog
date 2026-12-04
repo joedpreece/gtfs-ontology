@@ -1,0 +1,53 @@
+#
+# Service availability by day of week.
+#
+
+# Service operates on Mondays.
+[?s, rdf:type, :MondayService] :-
+    [?s, rdf:type, :CalendarService],
+    [?s, :monday, "1"^^xsd:integer].
+
+# Service operates on Tuesdays.
+[?s, rdf:type, :TuesdayService] :-
+    [?s, rdf:type, :CalendarService],
+    [?s, :tuesday, "1"^^xsd:integer].
+
+# Service operates on Wednesdays.
+[?s, rdf:type, :WednesdayService] :-
+    [?s, rdf:type, :CalendarService],
+    [?s, :wednesday, "1"^^xsd:integer].
+
+# Service operates on Thursdays.
+[?s, rdf:type, :ThursdayService] :-
+    [?s, rdf:type, :CalendarService],
+    [?s, :thursday, "1"^^xsd:integer].
+
+# Service operates on Fridays.
+[?s, rdf:type, :FridayService] :-
+    [?s, rdf:type, :CalendarService],
+    [?s, :friday, "1"^^xsd:integer].
+
+# Service operates on Saturdays.
+[?s, rdf:type, :SaturdayService] :-
+    [?s, rdf:type, :CalendarService],
+    [?s, :saturday, "1"^^xsd:integer].
+
+# Service operates on Sundays.
+[?s, rdf:type, :SundayService] :-
+    [?s, rdf:type, :CalendarService],
+    [?s, :sunday, "1"^^xsd:integer].
+
+
+#
+# Calendar date exceptions.
+#
+
+# Service is explicitly added for the specified date.
+[?s, rdf:type, :AddedService] :-
+    [?s, rdf:type, :CalendarDateService],
+    [?s, :exception_type, "1"^^xsd:integer].
+
+# Service is explicitly removed for the specified date.
+[?s, rdf:type, :RemovedService] :-
+    [?s, rdf:type, :CalendarDateService],
+    [?s, :exception_type, "2"^^xsd:integer].

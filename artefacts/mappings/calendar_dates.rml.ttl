@@ -19,5 +19,5 @@
                     rr:datatype xsd:string ] ;
             rr:predicate gtfs:date ] ;
     rr:subjectMap [ rr:class gtfs:CalendarService ;
-            rr:template "https://transit.ac.uk/graphs/gtfs/CalendarDateService/{service_id}" ] .
+            rr:template "https://transit.ac.uk/graphs/gtfs/CalendarDateService/{service_id}_{date}" ] .
 

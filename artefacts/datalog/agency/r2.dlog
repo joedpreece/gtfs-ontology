@@ -1,3 +1,0 @@
-[?a, rdf:type, :AgencyWithoutCEMVSupport] :-
-    [?a, :cemv_support, "2"^^xsd:integer],
-    [?a, rdf:type, :Agency].

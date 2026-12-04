@@ -1,4 +1,0 @@
-# Parent stop
-[?s, rdf:type, :ParentStop] :-
-    [?s, rdf:type, :Stop],
-    [?s, :isParentStationOf, ?p].
