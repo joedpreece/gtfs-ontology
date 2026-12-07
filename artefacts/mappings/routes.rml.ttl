@@ -12,45 +12,45 @@
     rr:predicateObjectMap [ rr:objectMap [ rml:reference "route_short_name" ;
                     rr:datatype xsd:string ] ;
             rr:predicate gtfs:route_short_name ],
-        [ rr:objectMap [ rml:reference "route_sort_order" ;
-                    rr:datatype xsd:nonNegativeInteger ] ;
-            rr:predicate gtfs:route_sort_order ],
-        [ rr:objectMap [ rml:reference "route_desc" ;
-                    rr:datatype xsd:string ] ;
-            rr:predicate gtfs:route_desc ],
-        [ rr:objectMap [ rml:reference "continuous_drop_off" ;
-                    rr:datatype xsd:integer ] ;
-            rr:predicate gtfs:continuous_drop_off ],
-        [ rr:objectMap [ rml:reference "route_url" ;
-                    rr:datatype xsd:string ] ;
-            rr:predicate gtfs:route_url ],
-        [ rr:objectMap [ rr:template "https://transit.ac.uk/graphs/gtfs/Agency/{agency_id}" ;
-                    rr:termType rr:IRI ] ;
-            rr:predicate gtfs:operatedBy ],
-        [ rr:objectMap [ rml:reference "route_type" ;
-                    rr:datatype xsd:integer ] ;
-            rr:predicate gtfs:route_type ],
-        [ rr:objectMap [ rml:reference "route_text_color" ;
-                    rr:datatype xsd:string ] ;
-            rr:predicate gtfs:route_text_color ],
         [ rr:objectMap [ rml:reference "route_color" ;
                     rr:datatype xsd:string ] ;
             rr:predicate gtfs:route_color ],
-        [ rr:objectMap [ rml:reference "network_id" ;
+        [ rr:objectMap [ rml:reference "route_desc" ;
                     rr:datatype xsd:string ] ;
-            rr:predicate gtfs:network_id ],
-        [ rr:objectMap [ rml:reference "cemv_support" ;
-                    rr:datatype xsd:integer ] ;
-            rr:predicate gtfs:cemv_support ],
+            rr:predicate gtfs:route_desc ],
         [ rr:objectMap [ rml:reference "continuous_pickup" ;
                     rr:datatype xsd:integer ] ;
             rr:predicate gtfs:continuous_pickup ],
         [ rr:objectMap [ rml:reference "route_long_name" ;
                     rr:datatype xsd:string ] ;
             rr:predicate gtfs:route_long_name ],
+        [ rr:objectMap [ rml:reference "route_url" ;
+                    rr:datatype xsd:string ] ;
+            rr:predicate gtfs:route_url ],
+        [ rr:objectMap [ rml:reference "route_text_color" ;
+                    rr:datatype xsd:string ] ;
+            rr:predicate gtfs:route_text_color ],
+        [ rr:objectMap [ rml:reference "route_sort_order" ;
+                    rr:datatype xsd:nonNegativeInteger ] ;
+            rr:predicate gtfs:route_sort_order ],
         [ rr:objectMap [ rml:reference "route_id" ;
                     rr:datatype xsd:string ] ;
-            rr:predicate gtfs:route_id ] ;
+            rr:predicate gtfs:route_id ],
+        [ rr:objectMap [ rr:template "https://transit.ac.uk/graphs/gtfs/Agency/{agency_id}" ;
+                    rr:termType rr:IRI ] ;
+            rr:predicate gtfs:operatedBy ],
+        [ rr:objectMap [ rml:reference "continuous_drop_off" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:continuous_drop_off ],
+        [ rr:objectMap [ rml:reference "cemv_support" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:cemv_support ],
+        [ rr:objectMap [ rml:reference "route_type" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:route_type ],
+        [ rr:objectMap [ rml:reference "network_id" ;
+                    rr:datatype xsd:string ] ;
+            rr:predicate gtfs:network_id ] ;
     rr:subjectMap [ rr:class gtfs:Route ;
             rr:template "https://transit.ac.uk/graphs/gtfs/Route/{route_id}" ] .
 

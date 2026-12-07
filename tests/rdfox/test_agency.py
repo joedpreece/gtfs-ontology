@@ -1,6 +1,8 @@
-from conftest import IRI, run_query, SPARQL_PATH
+from conftest import IRI, run_query, SPARQL_PATH, pytestmark
 
 import pytest
+
+pytestmark = pytestmark
 
 
 TEST_CASES = [

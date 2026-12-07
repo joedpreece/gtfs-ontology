@@ -106,7 +106,6 @@ Declaration(Class(:WheelchairInaccessibleParentlessStop))
 Declaration(Class(:WheelchairInaccessiblePlatform))
 Declaration(Class(:WheelchairInaccessibleStopLocation))
 Declaration(Class(:WheelchairInaccessibleTrip))
-Declaration(ObjectProperty(:belongsToTrip))
 Declaration(ObjectProperty(:drop_off_booking_rule_id))
 Declaration(ObjectProperty(:hasLevel))
 Declaration(ObjectProperty(:hasLocation))
@@ -116,7 +115,7 @@ Declaration(ObjectProperty(:hasRoute))
 Declaration(ObjectProperty(:hasService))
 Declaration(ObjectProperty(:hasShape))
 Declaration(ObjectProperty(:hasStopLocation))
-Declaration(ObjectProperty(:hasStopTime))
+Declaration(ObjectProperty(:hasTrip))
 Declaration(ObjectProperty(:isLevelOf))
 Declaration(ObjectProperty(:isLocationGroupOf))
 Declaration(ObjectProperty(:isLocationOf))
@@ -125,6 +124,7 @@ Declaration(ObjectProperty(:isRouteOf))
 Declaration(ObjectProperty(:isServiceOf))
 Declaration(ObjectProperty(:isShapeOf))
 Declaration(ObjectProperty(:isStopLocationOf))
+Declaration(ObjectProperty(:isTripOf))
 Declaration(ObjectProperty(:operatedBy))
 Declaration(ObjectProperty(:operatesRoute))
 Declaration(ObjectProperty(:pickup_booking_rule_id))
@@ -208,13 +208,6 @@ Declaration(Datatype(xsd:date))
 #   Object Properties
 ############################
 
-# Object Property: :belongsToTrip (:belongsToTrip)
-
-InverseObjectProperties(:belongsToTrip :hasStopTime)
-FunctionalObjectProperty(:belongsToTrip)
-ObjectPropertyDomain(:belongsToTrip :StopTime)
-ObjectPropertyRange(:belongsToTrip :Trip)
-
 # Object Property: :drop_off_booking_rule_id (:drop_off_booking_rule_id)
 
 FunctionalObjectProperty(:drop_off_booking_rule_id)
@@ -277,14 +270,21 @@ FunctionalObjectProperty(:hasStopLocation)
 ObjectPropertyDomain(:hasStopLocation :StopTime)
 ObjectPropertyRange(:hasStopLocation :StopLocation)
 
-# Object Property: :hasStopTime (:hasStopTime)
+# Object Property: :hasTrip (:hasTrip)
 
-FunctionalObjectProperty(:hasStopTime)
+InverseObjectProperties(:hasTrip :isTripOf)
+FunctionalObjectProperty(:hasTrip)
+ObjectPropertyDomain(:hasTrip :StopTime)
+ObjectPropertyRange(:hasTrip :Trip)
 
 # Object Property: :isParentStationOf (:isParentStationOf)
 
 ObjectPropertyDomain(:isParentStationOf :StopLocation)
 ObjectPropertyRange(:isParentStationOf :StopLocation)
+
+# Object Property: :isTripOf (:isTripOf)
+
+FunctionalObjectProperty(:isTripOf)
 
 # Object Property: :operatedBy (:operatedBy)
 
@@ -1105,6 +1105,6 @@ HasKey(:CalendarDateService () (:date :service_id))
 HasKey(:CalendarService () (:service_id))
 HasKey(:Route () (:route_id))
 HasKey(:StopLocation () (:stop_id))
-HasKey(:StopTime (:belongsToTrip) (:stop_sequence))
+HasKey(:StopTime (:hasTrip) (:stop_sequence))
 HasKey(:Trip () (:trip_id))
 )

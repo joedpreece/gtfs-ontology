@@ -15,9 +15,9 @@ MAPPINGS_DIR = PROJECT_ROOT / "artefacts" / "mappings"
 DATA_DIR = PROJECT_ROOT / "data"
 
 # Make directories if they don't exist
-GRAPHS_DIR.mkdir(parents=True, exist_ok=True)
+# GRAPHS_DIR.mkdir(parents=True, exist_ok=True)
 ONTOLOGIES_DIR.mkdir(parents=True, exist_ok=True)
-SHAPES_DIR.mkdir(parents=True, exist_ok=True)
+# SHAPES_DIR.mkdir(parents=True, exist_ok=True)
 MAPPINGS_DIR.mkdir(parents=True, exist_ok=True)
 
 # String IRIs
@@ -42,9 +42,9 @@ ROUTE_FILE = DATA_DIR / "routes.txt"
 ROUTE_RML_FILE = MAPPINGS_DIR / "routes.rml.ttl"
 ROUTE_KG_FILE = GRAPHS_DIR / "routes.nt"
 
-TRIP_FILE = DATA_DIR / "trips.dlog.txt"
-TRIP_RML_FILE = MAPPINGS_DIR / "trips.dlog.rml.ttl"
-TRIP_KG_FILE = GRAPHS_DIR / "trips.dlog.nt"
+TRIP_FILE = DATA_DIR / "trips.txt"
+TRIP_RML_FILE = MAPPINGS_DIR / "trips.rml.ttl"
+TRIP_KG_FILE = GRAPHS_DIR / "trips.nt"
 
 STOP_TIME_FILE = DATA_DIR / "stop_times.txt"
 STOP_TIME_RML_FILE = MAPPINGS_DIR / "stop_times.rml.ttl"

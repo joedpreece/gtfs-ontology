@@ -1,0 +1,713 @@
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Agency> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Agency> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Agency> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Agency> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Agency> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20260704> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/DAILY_20260831> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20261225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SAT_20261225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SUN_20260101> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20260704> <https://transit.ac.uk/ontologies/gtfs#date> "20260704" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/DAILY_20260831> <https://transit.ac.uk/ontologies/gtfs#date> "20260831" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SAT_20261225> <https://transit.ac.uk/ontologies/gtfs#date> "20261225" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20261225> <https://transit.ac.uk/ontologies/gtfs#date> "20261225" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SUN_20260101> <https://transit.ac.uk/ontologies/gtfs#date> "20260101" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Subway with no continuous pickup/drop-off" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Aerial lift with pickup omitted" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Trolleybus" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Tram with continuous pickup/drop-off" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Ferry requiring agency coordination for both" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Bus requiring agency coordination for drop-off" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Funicular with drop-off omitted" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Monorail" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Cable tram requiring driver coordination" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_desc> "Rail requiring agency coordination for pickup" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_BUS" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_FUNICULAR" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_RAIL" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_MONORAIL" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_FERRY" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_TRAM" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_TROLLEY" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_SUBWAY" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_CABLE" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_id> "R_AERIAL" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Trolleybus Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Cable Tram Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Bus Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Ferry Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Aerial Lift Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Rail Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Funicular Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Monorail Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Tram Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_long_name> "Subway Route" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "3"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "6"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "7"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "8"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "4"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "5"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "10"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_sort_order> "9"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "TB1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "B1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "T1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "C1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "A1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "R1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "S1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "F1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "FU1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_short_name> "M1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "FFFFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "FFFFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "000000" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "FFFFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "FFFFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "FFFFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "000000" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "FFFFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "FFFFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_text_color> "000000" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_type> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_type> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_type> "11"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_type> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_type> "12"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_type> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_type> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_CABLE" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_FUNICULAR" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_MONORAIL" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_RAIL" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_SUBWAY" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_FERRY" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_TRAM" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_BUS" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_AERIAL" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_url> "https://example.org/routes/R_TROLLEY" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#platform_code> "2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#platform_code> "3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#platform_code> "6" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#platform_code> "7" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#platform_code> "1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#platform_code> "4" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#platform_code> "5" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#location_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#location_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#location_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#location_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#location_type> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#location_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#location_type> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#location_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#location_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#location_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#location_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#location_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_access> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_access> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_access> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_access> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_access> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_access> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_access> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_code> "PLAT1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_code> "NODE1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_code> "ENT4" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_code> "ENT5" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_code> "ENT6" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_code> "PLAT6" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_code> "ENT2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_code> "PLAT4" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_code> "BOARD1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_code> "PLAT2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#stop_code> "STOP1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_code> "PLAT5" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_code> "ENT3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_code> "PLAT7" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_code> "ENT1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_code> "STA2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_code> "PLAT3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_code> "STA3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_code> "STA1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#stop_code> "STOP2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Platform explicitly inaccessible" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Generic navigation node" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Inaccessible entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Parentless stop with default location type" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Platform inherits accessibility" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Entrance inherits accessibility via missing wheelchair value" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Platform inherits inaccessibility via missing wheelchair value" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Accessible parent station" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Accessible entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Inaccessible parent station" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Entrance inherits inaccessibility" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Station used for access test" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Platform explicitly accessible" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Entrance inherits inaccessibility via missing wheelchair value" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Parentless stop" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Platform inherits accessibility via missing wheelchair value" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Directly accessible platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Platform inherits inaccessibility" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Entrance inherits accessibility" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_desc> "Boarding area" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#CalendarService> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#end_date> "20261231" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#end_date> "20261231" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#end_date> "20261231" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#end_date> "20261231" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#end_date> "20261231" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#wednesday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#wednesday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#wednesday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#wednesday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#wednesday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8906"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8904"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8931"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8914"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8923"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8920"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8925"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8921"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8911"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8915"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8924"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8922"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8912"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8910"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8908"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8913"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8930"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8905"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8916"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_lon> "-1.8907"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_id> "PLAT3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_id> "STA1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_id> "PLAT1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_id> "ENT6" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_id> "NODE1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_id> "STA3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_id> "ENT4" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#stop_id> "STOP2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_id> "BOARD1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#stop_id> "STOP1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_id> "PLAT4" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_id> "ENT1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_id> "STA2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_id> "PLAT7" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_id> "PLAT5" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_id> "PLAT2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_id> "ENT5" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_id> "ENT2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_id> "ENT3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_id> "PLAT6" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Route> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Standalone Stop" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Inherited Accessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Missing Accessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Missing Accessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Boarding Area" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Street Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Inherited Accessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Inaccessible Station" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Accessible Platform Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Missing Inaccessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Station No Entrances" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Accessible Station" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Accessible Entrance Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Missing Inaccessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Default Stop" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Inherited Inaccessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Inaccessible Platform Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Inherited Inaccessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Inaccessible Entrance Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_name> "Generic Node" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/PLAT5" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/ENT3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/PLAT4" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/STA1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/PLAT3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/STOP1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/BOARD1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/PLAT7" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/ENT2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/ENT4" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/STA2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/PLAT1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/ENT1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/PLAT6" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/ENT5" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/ENT6" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/PLAT2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/NODE1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/STOP2" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_url> "https://example.org/STA3" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Inherited Inaccessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Default Stop" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Generic Node" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Inaccessible Platform Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Accessible Platform Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Inherited Accessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Missing Inaccessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Missing Inaccessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Missing Accessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Missing Accessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Inherited Accessible Entrance" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Inaccessible Station" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Inherited Inaccessible Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Accessible Entrance Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Street Platform" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Boarding Area" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Station No Entrances" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Inaccessible Entrance Explicit" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Accessible Station" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> "Standalone Stop" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4866"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4870"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4880"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4864"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4882"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4891"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4881"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4863"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4875"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4890"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4873"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4885"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4871"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4883"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4874"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4872"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4884"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4865"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4862"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#stop_lat> "52.4876"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT6> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT1> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT4> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT2> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT3> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT5> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT7> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STOP2> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT3> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT5> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT1> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA1> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT4> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/PLAT2> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA3> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/NODE1> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/BOARD1> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/ENT6> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopLocation/STA2> <https://transit.ac.uk/ontologies/gtfs#zone_id> "Z1" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#arrival_time> "10:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#arrival_time> "08:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#arrival_time> "13:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#arrival_time> "09:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#arrival_time> "12:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#arrival_time> "11:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#drop_off_booking_rule_id> <https://transit.ac.uk/graphs/gtfs/BookingRule/BR2> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A5> <https://transit.ac.uk/ontologies/gtfs#agency_name> "Ferry Services" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_name> "Metro Transit" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_name> "Rural Transport" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_name> "City Buses" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_name> "Rail Connect" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#drop_off_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#drop_off_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#drop_off_type> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#drop_off_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_phone> "+445556667778" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_phone> "+441112223334" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_phone> "+449998887776" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_phone> "+441234567890" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#departure_time> "12:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#departure_time> "09:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#departure_time> "11:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#departure_time> "10:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#departure_time> "13:00:00" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#departure_time> "08:00:00" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#saturday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#saturday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#saturday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#saturday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#saturday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#hasTrip> <https://transit.ac.uk/graphs/gtfs/Trip/T3> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#hasTrip> <https://transit.ac.uk/graphs/gtfs/Trip/T4> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#hasTrip> <https://transit.ac.uk/graphs/gtfs/Trip/T5> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#hasTrip> <https://transit.ac.uk/graphs/gtfs/Trip/T1> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#hasTrip> <https://transit.ac.uk/graphs/gtfs/Trip/T6> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#hasTrip> <https://transit.ac.uk/graphs/gtfs/Trip/T2> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <https://transit.ac.uk/graphs/gtfs/StopLocation/STOP1> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#service_id> "TTH" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#service_id> "SUN" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#service_id> "WKD" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#service_id> "SAT" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#service_id> "DAILY" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#pickup_type> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#pickup_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#pickup_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#pickup_type> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#pickup_booking_rule_id> <https://transit.ac.uk/graphs/gtfs/BookingRule/BR1> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#stop_sequence> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#stop_sequence> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#stop_sequence> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#stop_sequence> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#stop_sequence> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#stop_sequence> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Trip> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Trip> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Trip> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Trip> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Trip> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Trip> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://transit.ac.uk/ontologies/gtfs#Trip> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#block_id> "B2" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#block_id> "B1" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#block_id> "B2" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#block_id> "B3" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#block_id> "B1" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#block_id> "B3" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#block_id> "B4" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> "4.0"^^<http://www.w3.org/2001/XMLSchema#double> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> "3.0"^^<http://www.w3.org/2001/XMLSchema#double> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> "5.0"^^<http://www.w3.org/2001/XMLSchema#double> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> "0.0"^^<http://www.w3.org/2001/XMLSchema#double> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> "2.0"^^<http://www.w3.org/2001/XMLSchema#double> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> "1.0"^^<http://www.w3.org/2001/XMLSchema#double> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#direction_id> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#direction_id> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#direction_id> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#direction_id> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#direction_id> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#direction_id> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#direction_id> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#stop_headsign> "University" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#stop_headsign> "Downtown" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#stop_headsign> "University" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#stop_headsign> "Central" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#stop_headsign> "Harbour" .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#stop_headsign> "Airport" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#cars_allowed> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#cars_allowed> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#cars_allowed> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#cars_allowed> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#cars_allowed> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#cars_allowed> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#hasRoute> <https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#hasRoute> <https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#hasRoute> <https://transit.ac.uk/graphs/gtfs/Route/R_BUS> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#hasRoute> <https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#hasRoute> <https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#hasRoute> <https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#hasRoute> <https://transit.ac.uk/graphs/gtfs/Route/R_BUS> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T6_1> <https://transit.ac.uk/ontologies/gtfs#timepoint> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T2_1> <https://transit.ac.uk/ontologies/gtfs#timepoint> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T3_1> <https://transit.ac.uk/ontologies/gtfs#timepoint> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T5_1> <https://transit.ac.uk/ontologies/gtfs#timepoint> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T4_1> <https://transit.ac.uk/ontologies/gtfs#timepoint> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/StopTime/T1_1> <https://transit.ac.uk/ontologies/gtfs#timepoint> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#hasService> <https://transit.ac.uk/graphs/gtfs/Service/SVC1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#hasService> <https://transit.ac.uk/graphs/gtfs/Service/SVC1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#hasService> <https://transit.ac.uk/graphs/gtfs/Service/SVC1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#hasService> <https://transit.ac.uk/graphs/gtfs/Service/SVC1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#hasService> <https://transit.ac.uk/graphs/gtfs/Service/SVC1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#hasService> <https://transit.ac.uk/graphs/gtfs/Service/SVC1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#hasService> <https://transit.ac.uk/graphs/gtfs/Service/SVC1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#trip_headsign> "Airport" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#trip_headsign> "Central Station" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#trip_headsign> "City Centre" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#trip_headsign> "Central Station" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#trip_headsign> "Harbour" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#trip_headsign> "City Centre" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#trip_headsign> "Airport" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_id> "A2" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_id> "A4" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A5> <https://transit.ac.uk/ontologies/gtfs#agency_id> "A5" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_id> "A1" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_id> "A3" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#trip_short_name> "T5B" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#trip_short_name> "T7A" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#trip_short_name> "T1B" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#trip_short_name> "T5A" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#trip_short_name> "T3B" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#trip_short_name> "T1A" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#trip_short_name> "T3A" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#hasShape> <https://transit.ac.uk/graphs/gtfs/Shape/SH3> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#hasShape> <https://transit.ac.uk/graphs/gtfs/Shape/SH3> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#hasShape> <https://transit.ac.uk/graphs/gtfs/Shape/SH2> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#hasShape> <https://transit.ac.uk/graphs/gtfs/Shape/SH4> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#hasShape> <https://transit.ac.uk/graphs/gtfs/Shape/SH2> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#hasShape> <https://transit.ac.uk/graphs/gtfs/Shape/SH1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#hasShape> <https://transit.ac.uk/graphs/gtfs/Shape/SH1> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#trip_id> "T6" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#trip_id> "T2" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#trip_id> "T4" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#trip_id> "T1" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#trip_id> "T5" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#trip_id> "T7" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#trip_id> "T3" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_lang> "en" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_lang> "en" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_lang> "en" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_lang> "en" .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T5> <https://transit.ac.uk/ontologies/gtfs#safe_duration_offset> "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T2> <https://transit.ac.uk/ontologies/gtfs#safe_duration_offset> "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T4> <https://transit.ac.uk/ontologies/gtfs#safe_duration_offset> "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T7> <https://transit.ac.uk/ontologies/gtfs#safe_duration_offset> "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T1> <https://transit.ac.uk/ontologies/gtfs#safe_duration_offset> "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T3> <https://transit.ac.uk/ontologies/gtfs#safe_duration_offset> "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Trip/T6> <https://transit.ac.uk/ontologies/gtfs#safe_duration_offset> "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#cemv_support> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_email> "help@rail.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_email> "contact@citybus.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_email> "support@rural.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_email> "info@metro.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A5> <https://transit.ac.uk/ontologies/gtfs#agency_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_timezone> "Europe/London" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_fare_url> "https://rail.example.com/fares" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_fare_url> "https://citybus.example.com/fares" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_fare_url> "https://rural.example.com/fares" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_fare_url> "https://metro.example.com/fares" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A5> <https://transit.ac.uk/ontologies/gtfs#agency_url> "https://ferry.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A4> <https://transit.ac.uk/ontologies/gtfs#agency_url> "https://rail.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A3> <https://transit.ac.uk/ontologies/gtfs#agency_url> "https://rural.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A2> <https://transit.ac.uk/ontologies/gtfs#agency_url> "https://citybus.example.com" .
+<https://transit.ac.uk/graphs/gtfs/Agency/A1> <https://transit.ac.uk/ontologies/gtfs#agency_url> "https://metro.example.com" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#thursday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#thursday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#thursday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#thursday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#thursday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#tuesday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#tuesday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#tuesday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#tuesday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#tuesday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SUN_20260101> <https://transit.ac.uk/ontologies/gtfs#exception_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20261225> <https://transit.ac.uk/ontologies/gtfs#exception_type> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20260704> <https://transit.ac.uk/ontologies/gtfs#exception_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/DAILY_20260831> <https://transit.ac.uk/ontologies/gtfs#exception_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SAT_20261225> <https://transit.ac.uk/ontologies/gtfs#exception_type> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20260704> <https://transit.ac.uk/ontologies/gtfs#service_id> "WKD" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/DAILY_20260831> <https://transit.ac.uk/ontologies/gtfs#service_id> "DAILY" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/WKD_20261225> <https://transit.ac.uk/ontologies/gtfs#service_id> "WKD" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SUN_20260101> <https://transit.ac.uk/ontologies/gtfs#service_id> "SUN" .
+<https://transit.ac.uk/graphs/gtfs/CalendarDateService/SAT_20261225> <https://transit.ac.uk/ontologies/gtfs#service_id> "SAT" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#friday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#friday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#friday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#friday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#friday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#operatedBy> <https://transit.ac.uk/graphs/gtfs/Agency/A1> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#network_id> "N1" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#monday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#monday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#monday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#monday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#monday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/Route/R_SUBWAY> <https://transit.ac.uk/ontologies/gtfs#route_color> "0000FF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FUNICULAR> <https://transit.ac.uk/ontologies/gtfs#route_color> "800080" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TRAM> <https://transit.ac.uk/ontologies/gtfs#route_color> "FF0000" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_AERIAL> <https://transit.ac.uk/ontologies/gtfs#route_color> "C0C0C0" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_RAIL> <https://transit.ac.uk/ontologies/gtfs#route_color> "008000" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_MONORAIL> <https://transit.ac.uk/ontologies/gtfs#route_color> "404040" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_TROLLEY> <https://transit.ac.uk/ontologies/gtfs#route_color> "804000" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_FERRY> <https://transit.ac.uk/ontologies/gtfs#route_color> "00FFFF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_CABLE> <https://transit.ac.uk/ontologies/gtfs#route_color> "FF00FF" .
+<https://transit.ac.uk/graphs/gtfs/Route/R_BUS> <https://transit.ac.uk/ontologies/gtfs#route_color> "FFFF00" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#start_date> "20260101" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#start_date> "20260101" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#start_date> "20260101" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#start_date> "20260101" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#start_date> "20260101" .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/WKD> <https://transit.ac.uk/ontologies/gtfs#sunday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/TTH> <https://transit.ac.uk/ontologies/gtfs#sunday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SUN> <https://transit.ac.uk/ontologies/gtfs#sunday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/SAT> <https://transit.ac.uk/ontologies/gtfs#sunday> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://transit.ac.uk/graphs/gtfs/CalendarService/DAILY> <https://transit.ac.uk/ontologies/gtfs#sunday> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .

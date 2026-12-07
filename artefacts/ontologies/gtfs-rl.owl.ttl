@@ -626,10 +626,6 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:range :StopLocation ;
     owl:inverseOf :isStopLocationOf .
 
-:hasStopTime a owl:FunctionalProperty,
-        owl:ObjectProperty ;
-    owl:inverseOf :belongsToTrip .
-
 :isLevelOf a owl:ObjectProperty ;
     owl:inverseOf :hasLevel .
 
@@ -655,6 +651,10 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :isStopLocationOf a owl:ObjectProperty ;
     owl:inverseOf :hasStopLocation .
+
+:isTripOf a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    owl:inverseOf :hasTrip .
 
 :operatedBy a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -708,11 +708,11 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :StopOrPlatform a owl:Class .
 
-:belongsToTrip a owl:FunctionalProperty,
+:hasTrip a owl:FunctionalProperty,
         owl:ObjectProperty ;
     rdfs:domain :StopTime ;
     rdfs:range :Trip ;
-    owl:inverseOf :hasStopTime .
+    owl:inverseOf :isTripOf .
 
 :service_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -774,7 +774,7 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :StopTime a owl:Class ;
     rdfs:label "Stop Time"@en ;
     rdfs:comment "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."@en ;
-    owl:hasKey ( :stop_sequence :belongsToTrip ) .
+    owl:hasKey ( :stop_sequence :hasTrip ) .
 
 :StopLocation a owl:Class ;
     rdfs:label "Stop Location"@en ;
@@ -782,13 +782,13 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:hasKey ( :stop_id ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
+    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinatedDropOffStopTime :DriverCoordinatedDropOffStopTime ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :ContinuousDropOffAvailable :ContinuousDropOffUnavailable :AgencyCoordinationRequiredForDropOff :DriverCoordinationRequiredForDropOff ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinatedPickupStopTime :DriverCoordinatedPickupStopTime ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
@@ -797,8 +797,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:members ( :ContinuousPickupAvailable :ContinuousPickupUnavailable :AgencyCoordinationRequiredForPickup :DriverCoordinationRequiredForPickup ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinatedDropOffStopTime :DriverCoordinatedDropOffStopTime ) .
+    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinatedPickupStopTime :DriverCoordinatedPickupStopTime ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
+    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
 

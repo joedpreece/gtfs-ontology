@@ -221,3 +221,10 @@ __marimo__/
 
 /data
 /artefacts/graphs
+
+# Ignore CSV and ZIP files under trimet
+datasets/trimet/*.csv
+datasets/trimet/*.zip
+datasets/trimet/*.nt
+
+tests/owl-compliance/*.owl.ttl

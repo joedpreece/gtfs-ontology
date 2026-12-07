@@ -1,0 +1,10 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?service ?date
+WHERE {
+    ?service a gtfs:AddedService ;
+             gtfs:date ?date .
+
+    FILTER (?date > "20260601")
+}
+ORDER BY ?date

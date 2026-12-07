@@ -23,7 +23,7 @@ from gtfs_ontology.ontologies.dl import Agency, agency_id, agency_name, agency_u
     drop_off_type, shape_dist_traveled, timepoint, pickup_booking_rule_id, \
     drop_off_booking_rule_id, hasParentStation, CalendarService, service_id, monday, \
     tuesday, wednesday, thursday, friday, saturday, sunday, start_date, end_date, date, \
-    exception_type, agency_cemv_support
+    exception_type, hasTrip, StopTime, CalendarDateService
 
 import gtfs_ontology.ontologies.rl
 
@@ -150,7 +150,7 @@ def build_agency_mapping():
         ("agency_phone", agency_phone),
         ("agency_fare_url", agency_fare_url),
         ("agency_email", agency_email),
-        ("cemv_support", agency_cemv_support),
+        ("cemv_support", cemv_support),
     ]
 
     for column_name, data_property in data_properties:
@@ -179,7 +179,7 @@ def build_stop_mapping():
     add_subject_map(
         g=g,
         triples_map=triples_map,
-        template=f"{gtfs_kg_iri}/Stop/{{stop_id}}",
+        template=f"{gtfs_kg_iri}/StopLocation/{{stop_id}}",
         cost_model_classes=[StopLocation],
     )
 
@@ -201,7 +201,7 @@ def build_stop_mapping():
     ]
 
     object_properties = [
-        (hasParentStation, f"{gtfs_kg_iri}/Stop/{{stop_id}}"),
+        (hasParentStation, f"{gtfs_kg_iri}/StopLocation/{{parent_station}}"),
         (hasLevel, f"{gtfs_kg_iri}/Level/{{level_id}}"),
     ]
 
@@ -289,7 +289,7 @@ def build_trips_mapping():
     add_logical_source(
         g=g,
         triples_map=triples_map,
-        csv_name="trips.dlog.txt",
+        csv_name="trips.txt",
     )
 
     add_subject_map(
@@ -352,13 +352,14 @@ def build_stop_time_mapping():
         g=g,
         triples_map=triples_map,
         template=f"{gtfs_kg_iri}/StopTime/{{trip_id}}_{{stop_sequence}}",
-        cost_model_classes=[Trip],
+        cost_model_classes=[StopTime],
     )
 
     data_properties = [
-        ("trip_id", trip_id),
+        # ("trip_id", trip_id),
         ("arrival_time", arrival_time),
         ("departure_time", departure_time),
+        # ("stop_id", stop_id),
         ("stop_sequence", stop_sequence),
         ("stop_headsign", stop_headsign),
         ("start_pickup_drop_off_window", start_pickup_drop_off_window),
@@ -372,7 +373,8 @@ def build_stop_time_mapping():
     ]
 
     object_properties = [
-        (hasStopLocation, f"{gtfs_kg_iri}/Stop/{{stop_id}}"),
+        (hasStopLocation, f"{gtfs_kg_iri}/StopLocation/{{stop_id}}"),
+        (hasTrip, f"{gtfs_kg_iri}/Trip/{{trip_id}}"),
         (hasLocation, f"{gtfs_kg_iri}/Location/{{location_id}}"),
         (hasLocationGroup, f"{gtfs_kg_iri}/LocationGroup/{{location_group_id}}"),
         (pickup_booking_rule_id, f"{gtfs_kg_iri}/BookingRule/{{pickup_booking_rule_id}}"),
@@ -455,8 +457,8 @@ def build_calendar_date_service_mapping():
     add_subject_map(
         g=g,
         triples_map=triples_map,
-        template=f"{gtfs_kg_iri}/CalendarDateService/{{service_id}}",
-        cost_model_classes=[CalendarService],
+        template=f"{gtfs_kg_iri}/CalendarDateService/{{service_id}}_{{date}}",
+        cost_model_classes=[CalendarDateService],
     )
 
     data_properties = [

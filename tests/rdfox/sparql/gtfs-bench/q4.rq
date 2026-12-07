@@ -1,0 +1,27 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?agency ?agencyName ?agencyPhone
+       ?route ?routeShortName ?routeLongName
+WHERE {
+    ?route a gtfs:Route ;
+           gtfs:operatedBy ?agency .
+
+    OPTIONAL {
+        ?route gtfs:route_short_name ?routeShortName .
+    }
+
+    OPTIONAL {
+        ?route gtfs:route_long_name ?routeLongName .
+    }
+
+    ?agency a gtfs:Agency .
+
+    OPTIONAL {
+        ?agency gtfs:agency_name ?agencyName .
+    }
+
+    OPTIONAL {
+        ?agency gtfs:agency_phone ?agencyPhone .
+    }
+}
+ORDER BY ?agency ?route

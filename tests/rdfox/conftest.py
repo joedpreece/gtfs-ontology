@@ -1,14 +1,117 @@
+import logging
 from pathlib import Path
 
 import pytest
 import requests
 
-PROJECT_ROOT = Path(__file__).parent.parent.parent
+logger = logging.getLogger(__name__)
 
 RDFOX = "http://localhost:12110"
 DATASTORE = "gtfs"
 IRI = "https://transit.ac.uk/graphs/gtfs/"
 SPARQL_PATH = Path(__file__).parent / "sparql"
+
+pytestmark = pytest.mark.datalog
+
+import subprocess
+import time
+
+IMAGE = "obolibrary/robot:v1.9.8"
+ROOT = Path(__file__).resolve().parents[2]
+
+@pytest.fixture(scope="session", autouse=True)
+def ensure_image():
+
+    logger.info("Checking Docker image...")
+
+    result = subprocess.run(
+        ["docker", "image", "inspect", IMAGE],
+        capture_output=True,
+    )
+
+    if result.returncode != 0:
+        logger.info("Pulling Docker image...")
+        subprocess.run(
+            ["docker", "pull", IMAGE],
+            check=True,
+        )
+
+@pytest.fixture(scope="session")
+def convert_rl_to_ofn(ensure_image):
+
+    logger.info("Converting RL ontology to OFN format...")
+    ofn = ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn"
+
+    subprocess.run(
+        [
+            "docker",
+            "run",
+            "--rm",
+            "-v",
+            f"{ROOT}:/data",
+            "-w",
+            "/data",
+            IMAGE,
+            "robot",
+            "convert",
+            "--input",
+            "/data/artefacts/ontologies/gtfs-rl.owl.ttl",
+            "--format",
+            "ofn",
+            "--output",
+            f"/data/artefacts/ontologies/gtfs-rl.owl.ofn",
+        ],
+        check=True,
+    )
+
+    yield ofn
+
+@pytest.fixture(scope="session", autouse=True)
+def rdfox_server():
+
+    # Start RDFox
+    logger.info("Starting RDFOX server...")
+    rdfox = subprocess.Popen(
+        [
+            "RDFox",
+            "sandbox",
+        ],
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+    )
+
+    try:
+
+        logger.info("Starting RDFox endpoint...")
+
+        # Start endpoint
+        rdfox.stdin.write("endpoint start\n")
+        rdfox.stdin.flush()
+
+        # Give endpoint a moment to come up
+        time.sleep(2)
+
+        yield rdfox
+
+    finally:
+        # Stop endpoint cleanly
+        try:
+            logger.info("Stopping RDFox endpoint...")
+
+            rdfox.stdin.write("endpoint stop\n")
+            rdfox.stdin.flush()
+        except Exception:
+            pass
+
+        logger.info("Terminating RDFox server...")
+        rdfox.terminate()
+
+        try:
+            rdfox.wait(timeout=10)
+        except subprocess.TimeoutExpired:
+            rdfox.kill()
 
 
 def assert_response_ok(response, message):
@@ -73,53 +176,57 @@ def run_query(query_file: Path):
 
 
 @pytest.fixture(scope="session")
-def datastore():
+def datastore(rdfox_server, convert_rl_to_ofn):
+
+    logger.info("Deleting existing datastores...")
     # Delete datastore if present
     requests.delete(f"{RDFOX}/datastores/{DATASTORE}")
 
     # Create datastore
+    logger.info("Creating new datastores...")
     response = requests.post(
         f"{RDFOX}/datastores/{DATASTORE}"
     )
     assert_response_ok(response, "Failed to create datastore.")
 
-    # update_prefixes()
-
+    logger.info("Loading OWL RL ontology...")
     # Load ontology
     upload_content(
-        PROJECT_ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn",
+        ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn",
         update_prefixes=True,
     )
 
+    logger.info("Loading test triples...")
     # Load data
     upload_content(
-        PROJECT_ROOT / "artefacts" / "graphs" / "test.nt",
+        ROOT / "datasets" / "test" / "test.nt",
         update_prefixes=True,
     )
 
     # Load rules
+    logger.info("Loading datalog rules...")
     upload_content(
-        PROJECT_ROOT / "artefacts" / "datalog" / "agency.dlog"
+        ROOT / "artefacts" / "datalog" / "agency.dlog"
     )
 
     upload_content(
-        PROJECT_ROOT / "artefacts" / "datalog" / "stops.dlog"
+        ROOT / "artefacts" / "datalog" / "stops.dlog"
     )
 
     upload_content(
-        PROJECT_ROOT / "artefacts" / "datalog" / "routes.dlog"
+        ROOT / "artefacts" / "datalog" / "routes.dlog"
     )
 
     upload_content(
-        PROJECT_ROOT / "artefacts" / "datalog" / "trips.dlog"
+        ROOT / "artefacts" / "datalog" / "trips.dlog"
     )
 
     upload_content(
-        PROJECT_ROOT / "artefacts" / "datalog" / "stop_times.dlog"
+        ROOT / "artefacts" / "datalog" / "stop_times.dlog"
     )
 
     upload_content(
-        PROJECT_ROOT / "artefacts" / "datalog" / "services.dlog"
+        ROOT / "artefacts" / "datalog" / "services.dlog"
     )
 
     return DATASTORE

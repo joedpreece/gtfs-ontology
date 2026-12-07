@@ -1343,12 +1343,12 @@ with gtfs:
 
 with gtfs:
 
-    class belongsToTrip(ObjectProperty, FunctionalProperty):
+    class hasTrip(ObjectProperty, FunctionalProperty):
         domain = [StopTime]
         range = [Trip]
 
-    class hasStopTime(ObjectProperty, FunctionalProperty):
-        inverse_property = belongsToTrip
+    class isTripOf(ObjectProperty, FunctionalProperty):
+        inverse_property = hasTrip
 
     class arrival_time(DataProperty, FunctionalProperty):
         domain = [StopTime]
@@ -1386,12 +1386,11 @@ with gtfs:
     class stop_sequence(DataProperty, FunctionalProperty):
         domain = [StopTime]
 
-
     g.add((URIRef(stop_sequence.iri), RDFS.range, XSD.nonNegativeInteger))
 
     # Add the trip_id and stop_sequence as the primary key
     list_node = BNode()
-    Collection(g, list_node, [URIRef(stop_sequence.iri), URIRef(belongsToTrip.iri)])
+    Collection(g, list_node, [URIRef(stop_sequence.iri), URIRef(hasTrip.iri)])
     g.add((URIRef(StopTime.iri), OWL.hasKey, list_node))
 
 
@@ -1442,10 +1441,10 @@ with gtfs:
 # region Stop Times DL
 
     StopTime.is_a.extend([
-        trip_id.exactly(1),
+        hasTrip.max(1),
         arrival_time.max(1),
         departure_time.max(1),
-        stop_id.max(1),
+        hasStopLocation.max(1),
         hasLocationGroup.max(1),
         hasLocation.max(1),
         stop_sequence.exactly(1),
@@ -1461,58 +1460,6 @@ with gtfs:
         pickup_booking_rule_id.max(1),
         drop_off_booking_rule_id.max(1)
     ])
-
-    # class StopTimeAtStop(StopTime):
-    #     equivalent_to = [
-    #         And([
-    #             StopTime,
-    #             hasStopLocation.exactly(1)
-    #         ])
-    #     ]
-    #
-    #
-    # class StopTimeAtLocationGroup(StopTime):
-    #     equivalent_to = [
-    #         And([
-    #             StopTime,
-    #             hasLocationGroup.exactly(1)
-    #         ])
-    #     ]
-    #
-    #
-    # class StopTimeAtLocation(StopTime):
-    #     equivalent_to = [
-    #         And([
-    #             StopTime,
-    #             hasLocation.exactly(1)
-    #         ])
-    #     ]
-    #
-    #
-    # AllDisjoint([
-    #     StopTimeAtStop,
-    #     StopTimeAtLocationGroup,
-    #     StopTimeAtLocation,
-    # ])
-
-    # class ScheduledStopTime(StopTime):
-    #     equivalent_to = [
-    #         And([
-    #             StopTime,
-    #             arrival_time.exactly(1),
-    #             departure_time.exactly(1),
-    #         ])
-    #     ]
-    #
-    #
-    # class OnDemandStopTime(StopTime):
-    #     equivalent_to = [
-    #         And([
-    #             StopTime,
-    #             start_pickup_drop_off_window.exactly(1),
-    #             end_pickup_drop_off_window.exactly(1),
-    #         ])
-    #     ]
 
 
     class ExactStopTime(StopTime):
