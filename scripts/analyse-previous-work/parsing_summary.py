@@ -6,7 +6,7 @@ import csv
 
 parse_dir = Path("reports/parse")
 
-with open("reports/parse/parse-summary.csv", "w", newline="") as csvfile:
+with open("reports/parse-summary.csv", "w", newline="") as csvfile:
 
     writer = csv.writer(csvfile)
 
@@ -28,7 +28,6 @@ with open("reports/parse/parse-summary.csv", "w", newline="") as csvfile:
             triples = ""
 
         else:
-            print("twat")
             status = "PARSED"
 
             match = re.search(

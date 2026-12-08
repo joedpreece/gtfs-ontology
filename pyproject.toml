@@ -23,6 +23,6 @@ markers = [
     "consistency: OWL DL consistency and satisfiability tests",
     "datalog: RDFox inference and classification tests",
 ]
-
+addopts = "-s"
 log_cli = true
 log_cli_level = "INFO"

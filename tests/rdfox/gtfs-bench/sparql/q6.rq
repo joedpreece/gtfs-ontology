@@ -1,0 +1,9 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?agency (COUNT(?route) AS ?nRoutes)
+WHERE {
+    ?route a gtfs:Route ;
+           gtfs:operatedBy ?agency .
+}
+GROUP BY ?agency
+ORDER BY ?agency

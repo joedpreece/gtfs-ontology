@@ -1,0 +1,11 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?agency ?route
+WHERE {
+    ?route a gtfs:Route ;
+           gtfs:operatedBy ?agency .
+
+    ?agency a gtfs:Agency .
+
+}
+ORDER BY ?agency ?route

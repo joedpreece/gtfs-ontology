@@ -6,10 +6,11 @@ import requests
 
 logger = logging.getLogger(__name__)
 
+ROOT = Path(__file__).resolve().parents[2]
 RDFOX = "http://localhost:12110"
 DATASTORE = "gtfs"
 IRI = "https://transit.ac.uk/graphs/gtfs/"
-SPARQL_PATH = Path(__file__).parent / "sparql"
+SPARQL_PATH = ROOT / "tests" / "rdfox" / "datalog" / "sparql"
 
 pytestmark = pytest.mark.datalog
 
@@ -17,7 +18,6 @@ import subprocess
 import time
 
 IMAGE = "obolibrary/robot:v1.9.8"
-ROOT = Path(__file__).resolve().parents[2]
 
 @pytest.fixture(scope="session", autouse=True)
 def ensure_image():
@@ -97,7 +97,15 @@ def rdfox_server():
 
     finally:
         # Stop endpoint cleanly
+
+        # input(
+        #     "\nRDFox is still running.\n"
+        #     "Open the RDFox console and explore as needed.\n"
+        #     "Press Enter when you are ready to shut down RDFox..."
+        # )
+
         try:
+
             logger.info("Stopping RDFox endpoint...")
 
             rdfox.stdin.write("endpoint stop\n")
@@ -113,6 +121,10 @@ def rdfox_server():
         except subprocess.TimeoutExpired:
             rdfox.kill()
 
+
+@pytest.fixture(scope="session")
+def graph_file():
+    return ROOT / "datasets" / "test" / "test.nt"
 
 def assert_response_ok(response, message):
     if not response.ok:
@@ -175,8 +187,8 @@ def run_query(query_file: Path):
     return response.json()
 
 
-@pytest.fixture(scope="session")
-def datastore(rdfox_server, convert_rl_to_ofn):
+
+def create_datastore(graph_file):
 
     logger.info("Deleting existing datastores...")
     # Delete datastore if present
@@ -199,12 +211,12 @@ def datastore(rdfox_server, convert_rl_to_ofn):
     logger.info("Loading test triples...")
     # Load data
     upload_content(
-        ROOT / "datasets" / "test" / "test.nt",
+        graph_file,
         update_prefixes=True,
     )
 
     # Load rules
-    logger.info("Loading datalog rules...")
+    logger.info("Loading rdfox rules...")
     upload_content(
         ROOT / "artefacts" / "datalog" / "agency.dlog"
     )
@@ -230,3 +242,60 @@ def datastore(rdfox_server, convert_rl_to_ofn):
     )
 
     return DATASTORE
+#
+#
+# @pytest.fixture(scope="session")
+# def datastore(rdfox_server, convert_rl_to_ofn, graph_file):
+#
+#     logger.info("Deleting existing datastores...")
+#     # Delete datastore if present
+#     requests.delete(f"{RDFOX}/datastores/{DATASTORE}")
+#
+#     # Create datastore
+#     logger.info("Creating new datastores...")
+#     response = requests.post(
+#         f"{RDFOX}/datastores/{DATASTORE}"
+#     )
+#     assert_response_ok(response, "Failed to create datastore.")
+#
+#     logger.info("Loading OWL RL ontology...")
+#     # Load ontology
+#     upload_content(
+#         ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn",
+#         update_prefixes=True,
+#     )
+#
+#     logger.info("Loading test triples...")
+#     # Load data
+#     upload_content(
+#         graph_file,
+#         update_prefixes=True,
+#     )
+#
+#     # Load rules
+#     logger.info("Loading rdfox rules...")
+#     upload_content(
+#         ROOT / "artefacts" / "datalog" / "agency.dlog"
+#     )
+#
+#     upload_content(
+#         ROOT / "artefacts" / "datalog" / "stops.dlog"
+#     )
+#
+#     upload_content(
+#         ROOT / "artefacts" / "datalog" / "routes.dlog"
+#     )
+#
+#     upload_content(
+#         ROOT / "artefacts" / "datalog" / "trips.dlog"
+#     )
+#
+#     upload_content(
+#         ROOT / "artefacts" / "datalog" / "stop_times.dlog"
+#     )
+#
+#     upload_content(
+#         ROOT / "artefacts" / "datalog" / "services.dlog"
+#     )
+#
+#     return DATASTORE

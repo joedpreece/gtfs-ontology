@@ -1,0 +1,17 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT ?stop ?accessibility
+WHERE {
+    ?stop a gtfs:EntranceOrExit .
+
+    OPTIONAL {
+        ?stop a gtfs:WheelchairAccessibleEntranceOrExit .
+        BIND("Accessible" AS ?accessibility)
+    }
+
+    OPTIONAL {
+        ?stop a gtfs:WheelchairInaccessibleEntranceOrExit .
+        BIND("Inaccessible" AS ?accessibility)
+    }
+}
+ORDER BY ?stop

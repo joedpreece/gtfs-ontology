@@ -1,4 +1,0 @@
-2026-11-12 10:55:20,456 ERROR org.obolibrary.robot.IOHelper - Input ontology contains 2 triple(s) that could not be parsed:
- - <http://vocab.gtfs.org/terms#nonNegativeFloat> <http://www.w3.org/2002/07/owl#onDatatype> <http://www.w3.org/2001/XMLSchema#float>.
- - <http://vocab.gtfs.org/terms#nonNegativeFloat> <http://www.w3.org/2002/07/owl#withRestrictions> _:genid-nodeid-node1k77mbllvx124.
-

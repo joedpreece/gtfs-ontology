@@ -228,3 +228,5 @@ datasets/trimet/*.zip
 datasets/trimet/*.nt
 
 tests/owl-compliance/*.owl.ttl
+tests/rdfox/gtfs-bench/datasets/*.csv
+tests/rdfox/gtfs-bench/datasets/*.nt

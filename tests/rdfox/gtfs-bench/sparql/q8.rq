@@ -1,0 +1,44 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT
+    ?route
+    ?routeShortName
+    ?routeDescription
+    ?trip
+    # ?tripShortName
+    # ?service
+    # ?stopTime
+    # ?stop
+    # ?stopDescription
+WHERE {
+    ?route a gtfs:Route .
+
+    OPTIONAL {
+        ?route gtfs:route_short_name ?routeShortName .
+    }
+
+    OPTIONAL {
+        ?route gtfs:route_desc ?routeDescription .
+    }
+
+    ?trip a gtfs:Trip ;
+          gtfs:hasRoute ?route ;
+          gtfs:hasService ?service .
+
+    # OPTIONAL {
+    #     ?trip gtfs:trip_short_name ?tripShortName .
+    # }
+
+    ?stopTime a gtfs:StopTime ;
+              gtfs:hasTrip ?trip ;
+              gtfs:hasStopLocation ?stop .
+
+    ?stop a gtfs:StopLocation .
+
+    # OPTIONAL {
+    #     ?stop gtfs:stop_desc ?stopDescription .
+    # }
+
+    # ?service a gtfs:CalendarService .
+}
+# ORDER BY ?route ?trip ?stopTime

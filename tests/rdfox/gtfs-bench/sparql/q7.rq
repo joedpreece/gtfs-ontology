@@ -1,0 +1,33 @@
+PREFIX gtfs: <https://transit.ac.uk/ontologies/gtfs#>
+
+SELECT DISTINCT
+    ?route
+    ?trip
+    ?stop
+    # ?stopName
+    # ?stopLat
+    # ?stopLon
+WHERE {
+    ?route a gtfs:Route .
+
+    ?trip a gtfs:Trip ;
+          gtfs:hasRoute ?route .
+
+    ?stopTime a gtfs:StopTime ;
+              gtfs:hasTrip ?trip ;
+              gtfs:hasStopLocation ?stop .
+
+    ?stop a gtfs:WheelchairAccessibleStopLocation .
+
+    # OPTIONAL {
+    #     ?stop gtfs:stop_name ?stopName .
+    # }
+
+    # OPTIONAL {
+    #     ?stop gtfs:stop_lat ?stopLat ;
+    #           gtfs:stop_lon ?stopLon .
+    # }
+
+    # FILTER (?route = <https://transit.ac.uk/id/Route/%ROUTEID%>)
+}
+# ORDER BY ?stop
