@@ -1,6 +1,8 @@
 import pytest
 
-from rdfox.conftest import IRI, run_query, pytestmark, SPARQL_PATH
+from rdfox.conftest import IRI, run_query, SPARQL_PATH
+
+from conftest import pytestmark
 
 # from conftest import IRI, SPARQL_PATH, run_query, pytestmark
 

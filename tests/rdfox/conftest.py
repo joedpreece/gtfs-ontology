@@ -12,7 +12,9 @@ DATASTORE = "gtfs"
 IRI = "https://transit.ac.uk/graphs/gtfs/"
 SPARQL_PATH = ROOT / "tests" / "rdfox" / "datalog" / "sparql"
 
-pytestmark = pytest.mark.datalog
+pytestmark = [
+    pytest.mark.rdfox
+]
 
 import subprocess
 import time

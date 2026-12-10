@@ -21,8 +21,10 @@ testpaths = ["tests"]
 markers = [
     "profile: OWL profile validation tests",
     "consistency: OWL DL consistency and satisfiability tests",
+    "rdfox: All RDFox tests",
     "datalog: RDFox inference and classification tests",
+    "gtfs_bench: gtfs-bench tests"
 ]
 addopts = "-s"
-log_cli = true
-log_cli_level = "INFO"
+#log_cli = true
+#log_cli_level = "INFO"
