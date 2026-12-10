@@ -782,23 +782,23 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     owl:hasKey ( :stop_id ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
+    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinatedPickupStopTime :DriverCoordinatedPickupStopTime ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :ContinuousDropOffAvailable :ContinuousDropOffUnavailable :AgencyCoordinationRequiredForDropOff :DriverCoordinationRequiredForDropOff ) .
+    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinatedDropOffStopTime :DriverCoordinatedDropOffStopTime ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :ContinuousPickupAvailable :ContinuousPickupUnavailable :AgencyCoordinationRequiredForPickup :DriverCoordinationRequiredForPickup ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinatedDropOffStopTime :DriverCoordinatedDropOffStopTime ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinatedPickupStopTime :DriverCoordinatedPickupStopTime ) .
+    owl:members ( :ContinuousDropOffAvailable :ContinuousDropOffUnavailable :AgencyCoordinationRequiredForDropOff :DriverCoordinationRequiredForDropOff ) .
 
