@@ -10,7 +10,7 @@ Prefix(dcterms:=<http://purl.org/dc/terms/>)
 
 Ontology(<https://transit.ac.uk/ontologies/gtfs>
 <https://transit.ac.uk/ontologies/gtfs/0.4.0>
-Annotation(dcterms:created "2026-11-04"^^xsd:date)
+Annotation(dcterms:created "2026-12-17"^^xsd:date)
 Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0>)
 Annotation(dcterms:source <https://gtfs.org/documentation/overview/>)
 Annotation(dcterms:title "A GTFS Application Ontology")
@@ -214,8 +214,10 @@ FunctionalObjectProperty(:drop_off_booking_rule_id)
 ObjectPropertyDomain(:drop_off_booking_rule_id :StopTime)
 ObjectPropertyRange(:drop_off_booking_rule_id :BookingRule)
 
-# Object Property: :hasLevel (:hasLevel)
+# Object Property: :hasLevel (has level)
 
+AnnotationAssertion(rdfs:comment :hasLevel "Relates a stop location to the level of a passenger facility on which it is situated."@en)
+AnnotationAssertion(rdfs:label :hasLevel "has level"@en)
 InverseObjectProperties(:hasLevel :isLevelOf)
 FunctionalObjectProperty(:hasLevel)
 ObjectPropertyDomain(:hasLevel :StopLocation)
@@ -235,8 +237,10 @@ FunctionalObjectProperty(:hasLocationGroup)
 ObjectPropertyDomain(:hasLocationGroup :StopTime)
 ObjectPropertyRange(:hasLocationGroup :LocationGroup)
 
-# Object Property: :hasParentStation (:hasParentStation)
+# Object Property: :hasParentStation (has parent station)
 
+AnnotationAssertion(rdfs:comment :hasParentStation "Relates a stop location to its parent location within the hierarchy of passenger facilities. The parent may be a station or platform, depending on the type of stop location."@en)
+AnnotationAssertion(rdfs:label :hasParentStation "has parent station"@en)
 InverseObjectProperties(:hasParentStation :isParentStationOf)
 FunctionalObjectProperty(:hasParentStation)
 ObjectPropertyDomain(:hasParentStation :StopLocation)
@@ -277,8 +281,15 @@ FunctionalObjectProperty(:hasTrip)
 ObjectPropertyDomain(:hasTrip :StopTime)
 ObjectPropertyRange(:hasTrip :Trip)
 
-# Object Property: :isParentStationOf (:isParentStationOf)
+# Object Property: :isLevelOf (is level of)
 
+AnnotationAssertion(rdfs:comment :isLevelOf "Relates a level of a passenger facility to a stop location situated on that level. This property is the inverse of hasLevel."@en)
+AnnotationAssertion(rdfs:label :isLevelOf "is level of"@en)
+
+# Object Property: :isParentStationOf (is parent station of)
+
+AnnotationAssertion(rdfs:comment :isParentStationOf "Relates a parent location to a child stop location within the hierarchy of passenger facilities. This property is the inverse of hasParentStation."@en)
+AnnotationAssertion(rdfs:label :isParentStationOf "is parent station of"@en)
 ObjectPropertyDomain(:isParentStationOf :StopLocation)
 ObjectPropertyRange(:isParentStationOf :StopLocation)
 
@@ -308,10 +319,10 @@ ObjectPropertyRange(:requiresCoordinationWithAgency :Agency)
 #   Data Properties
 ############################
 
-# Data Property: :agency_email (agency email address)
+# Data Property: :agency_email (agency email)
 
-AnnotationAssertion(rdfs:comment :agency_email "Email address actively monitored by the agency’s customer service department. This email address should be a direct contact point where transit riders can reach a customer service representative at the agency."@en)
-AnnotationAssertion(rdfs:label :agency_email "agency email address"@en)
+AnnotationAssertion(rdfs:comment :agency_email "Email address actively monitored by the agency's customer service department. This email address should be a direct contact point where transit riders can reach a customer service representative at the agency."@en)
+AnnotationAssertion(rdfs:label :agency_email "agency email"@en)
 FunctionalDataProperty(:agency_email)
 DataPropertyDomain(:agency_email :Agency)
 DataPropertyRange(:agency_email xsd:string)
@@ -326,7 +337,7 @@ DataPropertyRange(:agency_fare_url xsd:string)
 
 # Data Property: :agency_id (agency ID)
 
-AnnotationAssertion(rdfs:comment :agency_id "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en)
+AnnotationAssertion(rdfs:comment :agency_id "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This ontology uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en)
 AnnotationAssertion(rdfs:label :agency_id "agency ID"@en)
 FunctionalDataProperty(:agency_id)
 DataPropertyDomain(:agency_id :Agency)
@@ -348,10 +359,10 @@ FunctionalDataProperty(:agency_name)
 DataPropertyDomain(:agency_name :Agency)
 DataPropertyRange(:agency_name xsd:string)
 
-# Data Property: :agency_phone (agency phone number)
+# Data Property: :agency_phone (agency phone)
 
 AnnotationAssertion(rdfs:comment :agency_phone "A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency's service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet's \"503-238-RIDE\") is permitted, but the field must not contain any other descriptive text."@en)
-AnnotationAssertion(rdfs:label :agency_phone "agency phone number"@en)
+AnnotationAssertion(rdfs:label :agency_phone "agency phone"@en)
 FunctionalDataProperty(:agency_phone)
 DataPropertyDomain(:agency_phone :Agency)
 DataPropertyRange(:agency_phone xsd:string)
@@ -396,10 +407,10 @@ FunctionalDataProperty(:cars_allowed)
 DataPropertyDomain(:cars_allowed :Trip)
 DataPropertyRange(:cars_allowed xsd:integer)
 
-# Data Property: :cemv_support (CEMV support)
+# Data Property: :cemv_support (cEMV support)
 
-AnnotationAssertion(rdfs:comment :cemv_support "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\\n Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#"@en)
-AnnotationAssertion(rdfs:label :cemv_support "CEMV support"@en)
+AnnotationAssertion(rdfs:comment :cemv_support "Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media. Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media."@en)
+AnnotationAssertion(rdfs:label :cemv_support "cEMV support"@en)
 FunctionalDataProperty(:cemv_support)
 DataPropertyRange(:cemv_support xsd:integer)
 
@@ -461,8 +472,10 @@ FunctionalDataProperty(:friday)
 DataPropertyDomain(:friday :CalendarService)
 DataPropertyRange(:friday xsd:integer)
 
-# Data Property: :location_type (:location_type)
+# Data Property: :location_type (location type)
 
+AnnotationAssertion(rdfs:comment :location_type "Identifies the type of stop location. Permitted values are 0 for a stop or platform, 1 for a station, 2 for an entrance or exit, 3 for a generic node, and 4 for a boarding area."@en)
+AnnotationAssertion(rdfs:label :location_type "location type"@en)
 FunctionalDataProperty(:location_type)
 DataPropertyDomain(:location_type :StopLocation)
 DataPropertyRange(:location_type xsd:integer)
@@ -485,8 +498,10 @@ FunctionalDataProperty(:pickup_type)
 DataPropertyDomain(:pickup_type :StopTime)
 DataPropertyRange(:pickup_type xsd:integer)
 
-# Data Property: :platform_code (:platform_code)
+# Data Property: :platform_code (platform code)
 
+AnnotationAssertion(rdfs:comment :platform_code "A platform identifier used to distinguish a particular platform or boarding location within a station."@en)
+AnnotationAssertion(rdfs:label :platform_code "platform code"@en)
 FunctionalDataProperty(:platform_code)
 DataPropertyDomain(:platform_code :StopLocation)
 DataPropertyRange(:platform_code xsd:string)
@@ -587,20 +602,26 @@ FunctionalDataProperty(:start_pickup_drop_off_window)
 DataPropertyDomain(:start_pickup_drop_off_window :StopTime)
 DataPropertyRange(:start_pickup_drop_off_window xsd:string)
 
-# Data Property: :stop_access (:stop_access)
+# Data Property: :stop_access (stop access)
 
+AnnotationAssertion(rdfs:comment :stop_access "Indicates how a platform may be accessed. A value of 0 indicates access from within a station, while a value of 1 indicates direct access from the street."@en)
+AnnotationAssertion(rdfs:label :stop_access "stop access"@en)
 FunctionalDataProperty(:stop_access)
 DataPropertyDomain(:stop_access :StopLocation)
 DataPropertyRange(:stop_access xsd:integer)
 
-# Data Property: :stop_code (:stop_code)
+# Data Property: :stop_code (stop code)
 
+AnnotationAssertion(rdfs:comment :stop_code "A short text or number that identifies a stop location to passengers. This code may be used in passenger-facing information systems."@en)
+AnnotationAssertion(rdfs:label :stop_code "stop code"@en)
 FunctionalDataProperty(:stop_code)
 DataPropertyDomain(:stop_code :StopLocation)
 DataPropertyRange(:stop_code xsd:string)
 
-# Data Property: :stop_desc (:stop_desc)
+# Data Property: :stop_desc (stop description)
 
+AnnotationAssertion(rdfs:comment :stop_desc "A description of the stop location that provides additional information not conveyed by its name."@en)
+AnnotationAssertion(rdfs:label :stop_desc "stop description"@en)
 FunctionalDataProperty(:stop_desc)
 DataPropertyDomain(:stop_desc :StopLocation)
 DataPropertyRange(:stop_desc xsd:string)
@@ -611,26 +632,34 @@ FunctionalDataProperty(:stop_headsign)
 DataPropertyDomain(:stop_headsign :StopTime)
 DataPropertyRange(:stop_headsign xsd:string)
 
-# Data Property: :stop_id (:stop_id)
+# Data Property: :stop_id (stop ID)
 
+AnnotationAssertion(rdfs:comment :stop_id "Identifies a stop, station, entrance, exit, generic node, or boarding area within a GTFS dataset. Each stop location is uniquely identified by its stop ID."@en)
+AnnotationAssertion(rdfs:label :stop_id "stop ID"@en)
 FunctionalDataProperty(:stop_id)
 DataPropertyDomain(:stop_id :StopLocation)
 DataPropertyRange(:stop_id xsd:string)
 
-# Data Property: :stop_lat (:stop_lat)
+# Data Property: :stop_lat (stop latitude)
 
+AnnotationAssertion(rdfs:comment :stop_lat "WGS84 latitude of the stop location in decimal degrees."@en)
+AnnotationAssertion(rdfs:label :stop_lat "stop latitude"@en)
 FunctionalDataProperty(:stop_lat)
 DataPropertyDomain(:stop_lat :StopLocation)
 DataPropertyRange(:stop_lat xsd:decimal)
 
-# Data Property: :stop_lon (:stop_lon)
+# Data Property: :stop_lon (stop longitude)
 
+AnnotationAssertion(rdfs:comment :stop_lon "WGS84 longitude of the stop location in decimal degrees."@en)
+AnnotationAssertion(rdfs:label :stop_lon "stop longitude"@en)
 FunctionalDataProperty(:stop_lon)
 DataPropertyDomain(:stop_lon :StopLocation)
 DataPropertyRange(:stop_lon xsd:decimal)
 
-# Data Property: :stop_name (:stop_name)
+# Data Property: :stop_name (stop name)
 
+AnnotationAssertion(rdfs:comment :stop_name "Name of the stop location as displayed to passengers."@en)
+AnnotationAssertion(rdfs:label :stop_name "stop name"@en)
 FunctionalDataProperty(:stop_name)
 DataPropertyDomain(:stop_name :StopLocation)
 DataPropertyRange(:stop_name xsd:string)
@@ -641,14 +670,18 @@ FunctionalDataProperty(:stop_sequence)
 DataPropertyDomain(:stop_sequence :StopTime)
 DataPropertyRange(:stop_sequence xsd:nonNegativeInteger)
 
-# Data Property: :stop_timezone (:stop_timezone)
+# Data Property: :stop_timezone (stop timezone)
 
+AnnotationAssertion(rdfs:comment :stop_timezone "Timezone of the stop location, expressed using a timezone identifier from the IANA time zone database."@en)
+AnnotationAssertion(rdfs:label :stop_timezone "stop timezone"@en)
 FunctionalDataProperty(:stop_timezone)
 DataPropertyDomain(:stop_timezone :StopLocation)
 DataPropertyRange(:stop_timezone xsd:string)
 
-# Data Property: :stop_url (:stop_url)
+# Data Property: :stop_url (stop URL)
 
+AnnotationAssertion(rdfs:comment :stop_url "URL of a web page providing information about the stop location."@en)
+AnnotationAssertion(rdfs:label :stop_url "stop URL"@en)
 FunctionalDataProperty(:stop_url)
 DataPropertyDomain(:stop_url :StopLocation)
 DataPropertyRange(:stop_url xsd:string)
@@ -689,8 +722,10 @@ FunctionalDataProperty(:trip_short_name)
 DataPropertyDomain(:trip_short_name :Trip)
 DataPropertyRange(:trip_short_name xsd:string)
 
-# Data Property: :tts_stop_name (:tts_stop_name)
+# Data Property: :tts_stop_name (text-to-speech stop name)
 
+AnnotationAssertion(rdfs:comment :tts_stop_name "A readable version of the stop name intended for text-to-speech systems. This value may include pronunciation guidance or expanded abbreviations to improve spoken announcements."@en)
+AnnotationAssertion(rdfs:label :tts_stop_name "text-to-speech stop name"@en)
 FunctionalDataProperty(:tts_stop_name)
 DataPropertyDomain(:tts_stop_name :StopLocation)
 DataPropertyRange(:tts_stop_name xsd:string)
@@ -713,14 +748,18 @@ FunctionalDataProperty(:wheelchair_accessible)
 DataPropertyDomain(:wheelchair_accessible :Trip)
 DataPropertyRange(:wheelchair_accessible xsd:integer)
 
-# Data Property: :wheelchair_boarding (:wheelchair_boarding)
+# Data Property: :wheelchair_boarding (wheelchair boarding)
 
+AnnotationAssertion(rdfs:comment :wheelchair_boarding "Indicates the wheelchair accessibility of a stop location. A value of 0 indicates that no accessibility information is specified, 1 indicates accessibility, and 2 indicates inaccessibility."@en)
+AnnotationAssertion(rdfs:label :wheelchair_boarding "wheelchair boarding"@en)
 FunctionalDataProperty(:wheelchair_boarding)
 DataPropertyDomain(:wheelchair_boarding :StopLocation)
 DataPropertyRange(:wheelchair_boarding xsd:integer)
 
-# Data Property: :zone_id (:zone_id)
+# Data Property: :zone_id (zone ID)
 
+AnnotationAssertion(rdfs:comment :zone_id "Identifies the fare zone associated with a stop location. Fare zones may be used to determine the cost of travel."@en)
+AnnotationAssertion(rdfs:label :zone_id "zone ID"@en)
 FunctionalDataProperty(:zone_id)
 DataPropertyDomain(:zone_id :StopLocation)
 DataPropertyRange(:zone_id xsd:string)
@@ -761,15 +800,17 @@ SubClassOf(:AgencyCoordinationRequiredForDropOff :RecordWithDropOffInformation)
 
 SubClassOf(:AgencyCoordinationRequiredForPickup :RecordWithPickupInformation)
 
-# Class: :AgencyWithCEMVSupport (agency with CEMV support)
+# Class: :AgencyWithCEMVSupport (Agency With cEMV Support)
 
-AnnotationAssertion(rdfs:label :AgencyWithCEMVSupport "agency with CEMV support"@en)
+AnnotationAssertion(rdfs:comment :AgencyWithCEMVSupport "A transit agency whose services support the use of contactless EMV cards or mobile devices as fare media."@en)
+AnnotationAssertion(rdfs:label :AgencyWithCEMVSupport "Agency With cEMV Support"@en)
 SubClassOf(:AgencyWithCEMVSupport :Agency)
 SubClassOf(:AgencyWithCEMVSupport :RecordWithCEMVSupport)
 
-# Class: :AgencyWithoutCEMVSupport (agency without CEMV support)
+# Class: :AgencyWithoutCEMVSupport (Agency Without cEMV Support)
 
-AnnotationAssertion(rdfs:label :AgencyWithoutCEMVSupport "agency without CEMV support"@en)
+AnnotationAssertion(rdfs:comment :AgencyWithoutCEMVSupport "A transit agency whose services do not support the use of contactless EMV cards or mobile devices as fare media."@en)
+AnnotationAssertion(rdfs:label :AgencyWithoutCEMVSupport "Agency Without cEMV Support"@en)
 SubClassOf(:AgencyWithoutCEMVSupport :Agency)
 SubClassOf(:AgencyWithoutCEMVSupport :RecordWithoutCEMVSupport)
 
@@ -787,14 +828,16 @@ DisjointClasses(:BicycleAccessibleTrip :BicycleInaccessibleTrip)
 
 SubClassOf(:BicycleInaccessibleTrip :Trip)
 
-# Class: :BoardingArea (:BoardingArea)
+# Class: :BoardingArea (Boarding Area)
 
+AnnotationAssertion(rdfs:comment :BoardingArea "A child stop location identified by a location type of 4. It represents a specific area within a platform where passengers may board or alight, and must have a platform as its parent."@en)
+AnnotationAssertion(rdfs:label :BoardingArea "Boarding Area"@en)
 SubClassOf(:BoardingArea :StopLocation)
 
-# Class: :BookingRule (BookingRule)
+# Class: :BookingRule (Booking Rule)
 
 AnnotationAssertion(rdfs:comment :BookingRule "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."@en)
-AnnotationAssertion(rdfs:label :BookingRule "BookingRule"@en)
+AnnotationAssertion(rdfs:label :BookingRule "Booking Rule"@en)
 
 # Class: :BusRoute (:BusRoute)
 
@@ -826,8 +869,10 @@ DisjointClasses(:CarAccessibleTrip :CarInaccessibleTrip)
 
 SubClassOf(:CarInaccessibleTrip :Trip)
 
-# Class: :ChildStopLocation (:ChildStopLocation)
+# Class: :ChildStopLocation (Child Stop Location)
 
+AnnotationAssertion(rdfs:comment :ChildStopLocation "A stop location that has exactly one parent location, identified through the hasParentStation property."@en)
+AnnotationAssertion(rdfs:label :ChildStopLocation "Child Stop Location"@en)
 SubClassOf(:ChildStopLocation :StopLocation)
 DisjointClasses(:ChildStopLocation :ParentlessStopLocation)
 
@@ -863,8 +908,10 @@ SubClassOf(:DriverCoordinationRequiredForDropOff :RecordWithDropOffInformation)
 
 SubClassOf(:DriverCoordinationRequiredForPickup :RecordWithPickupInformation)
 
-# Class: :EntranceOrExit (:EntranceOrExit)
+# Class: :EntranceOrExit (Entrance or Exit)
 
+AnnotationAssertion(rdfs:comment :EntranceOrExit "A child stop location identified by a location type of 2. It represents a point through which passengers enter or leave a station and must have a station as its parent."@en)
+AnnotationAssertion(rdfs:label :EntranceOrExit "Entrance or Exit"@en)
 
 # Class: :ExactStopTime (:ExactStopTime)
 
@@ -882,8 +929,10 @@ SubClassOf(:FridayService :CalendarService)
 
 SubClassOf(:FunicularRoute :Route)
 
-# Class: :GenericNode (:GenericNode)
+# Class: :GenericNode (Generic Node)
 
+AnnotationAssertion(rdfs:comment :GenericNode "A child stop location identified by a location type of 3. It represents a point within a station used to describe passenger movement through the facility."@en)
+AnnotationAssertion(rdfs:label :GenericNode "Generic Node"@en)
 SubClassOf(:GenericNode :StopLocation)
 
 # Class: :Level (Level)
@@ -896,10 +945,10 @@ AnnotationAssertion(rdfs:label :Level "Level"@en)
 AnnotationAssertion(rdfs:comment :Location "A geographical place, area, or point of interest relevant to transport operations or passenger movements."@en)
 AnnotationAssertion(rdfs:label :Location "Location"@en)
 
-# Class: :LocationGroup (LocationGroup)
+# Class: :LocationGroup (Location Group)
 
 AnnotationAssertion(rdfs:comment :LocationGroup "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."@en)
-AnnotationAssertion(rdfs:label :LocationGroup "LocationGroup"@en)
+AnnotationAssertion(rdfs:label :LocationGroup "Location Group"@en)
 
 # Class: :MondayService (:MondayService)
 
@@ -917,25 +966,43 @@ SubClassOf(:NoDropOffStopTime :StopTime)
 
 SubClassOf(:NoPickupStopTime :StopTime)
 
-# Class: :ParentStopLocation (:ParentStopLocation)
+# Class: :ParentStopLocation (Parent Stop Location)
 
+AnnotationAssertion(rdfs:comment :ParentStopLocation "A stop location that acts as the parent of another stop location within the hierarchy of passenger facilities."@en)
+AnnotationAssertion(rdfs:label :ParentStopLocation "Parent Stop Location"@en)
 SubClassOf(:ParentStopLocation :StopLocation)
 
-# Class: :ParentlessStopLocation (:ParentlessStopLocation)
+# Class: :ParentlessStopLocation (Parentless Stop Location)
 
+AnnotationAssertion(rdfs:comment :ParentlessStopLocation "A stop location that has no parent location, as defined by the absence of a hasParentStation relationship."@en)
+AnnotationAssertion(rdfs:label :ParentlessStopLocation "Parentless Stop Location"@en)
 SubClassOf(:ParentlessStopLocation :StopLocation)
 
-# Class: :Platform (:Platform)
+# Class: :Platform (Platform)
 
+AnnotationAssertion(rdfs:comment :Platform "A stop or platform that has exactly one parent location, which must be a station. It represents a passenger boarding or alighting location within a station."@en)
+AnnotationAssertion(rdfs:label :Platform "Platform"@en)
 SubClassOf(:Platform :StopOrPlatform)
 
 # Class: :RailRoute (:RailRoute)
 
 SubClassOf(:RailRoute :Route)
 
-# Class: :RecordWithCEMVSupport (:RecordWithCEMVSupport)
+# Class: :RecordWithAccessibilityInformation (Record With Accessibility Information)
 
+AnnotationAssertion(rdfs:comment :RecordWithAccessibilityInformation "A record containing explicit information about wheelchair accessibility."@en)
+AnnotationAssertion(rdfs:label :RecordWithAccessibilityInformation "Record With Accessibility Information"@en)
+
+# Class: :RecordWithCEMVSupport (Record With cEMV Support)
+
+AnnotationAssertion(rdfs:comment :RecordWithCEMVSupport "A record indicating that contactless EMV cards or mobile devices are supported as fare media for accessing the associated transit services."@en)
+AnnotationAssertion(rdfs:label :RecordWithCEMVSupport "Record With cEMV Support"@en)
 DisjointClasses(:RecordWithCEMVSupport :RecordWithoutCEMVSupport)
+
+# Class: :RecordWithoutCEMVSupport (Record Without cEMV Support)
+
+AnnotationAssertion(rdfs:comment :RecordWithoutCEMVSupport "A record indicating that contactless EMV cards or mobile devices are not supported as fare media for accessing the associated transit services."@en)
+AnnotationAssertion(rdfs:label :RecordWithoutCEMVSupport "Record Without cEMV Support"@en)
 
 # Class: :RegularDropOffStopTime (:RegularDropOffStopTime)
 
@@ -979,16 +1046,22 @@ AnnotationAssertion(rdfs:label :Service "Service"@en)
 AnnotationAssertion(rdfs:comment :Shape "A geometric representation of the physical path travelled by a transport service."@en)
 AnnotationAssertion(rdfs:label :Shape "Shape"@en)
 
-# Class: :Station (:Station)
+# Class: :Station (Station)
 
+AnnotationAssertion(rdfs:comment :Station "A parentless stop location identified by a location type of 1. It represents a passenger facility containing one or more stops, platforms, entrances, exits, or other associated locations."@en)
+AnnotationAssertion(rdfs:label :Station "Station"@en)
 
-# Class: :StationAccessPlatform (:StationAccessPlatform)
+# Class: :StationAccessPlatform (Station Access Platform)
 
+AnnotationAssertion(rdfs:comment :StationAccessPlatform "A platform with a stop access value of 0, indicating that access to the platform is provided from within a station."@en)
+AnnotationAssertion(rdfs:label :StationAccessPlatform "Station Access Platform"@en)
 SubClassOf(:StationAccessPlatform :Platform)
 DisjointClasses(:StationAccessPlatform :StreetAccessiblePlatform)
 
-# Class: :Stop (:Stop)
+# Class: :Stop (Stop)
 
+AnnotationAssertion(rdfs:comment :Stop "A stop or platform that has no parent location. It represents an independent passenger boarding or alighting location."@en)
+AnnotationAssertion(rdfs:label :Stop "Stop"@en)
 SubClassOf(:Stop :StopOrPlatform)
 
 # Class: :StopLocation (Stop Location)
@@ -996,13 +1069,20 @@ SubClassOf(:Stop :StopOrPlatform)
 AnnotationAssertion(rdfs:comment :StopLocation "A passenger access point where travellers may board, alight, or transfer between transport services."@en)
 AnnotationAssertion(rdfs:label :StopLocation "Stop Location"@en)
 
+# Class: :StopOrPlatform (Stop or Platform)
+
+AnnotationAssertion(rdfs:comment :StopOrPlatform "A stop location representing either a stop or a platform. It is identified by a location type of 0 or by the absence of a location type value, and must have a name, latitude, and longitude."@en)
+AnnotationAssertion(rdfs:label :StopOrPlatform "Stop or Platform"@en)
+
 # Class: :StopTime (Stop Time)
 
 AnnotationAssertion(rdfs:comment :StopTime "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."@en)
 AnnotationAssertion(rdfs:label :StopTime "Stop Time"@en)
 
-# Class: :StreetAccessiblePlatform (:StreetAccessiblePlatform)
+# Class: :StreetAccessiblePlatform (Street Accessible Platform)
 
+AnnotationAssertion(rdfs:comment :StreetAccessiblePlatform "A platform with a stop access value of 1, indicating that the platform can be accessed directly from the street."@en)
+AnnotationAssertion(rdfs:label :StreetAccessiblePlatform "Street Accessible Platform"@en)
 SubClassOf(:StreetAccessiblePlatform :Platform)
 
 # Class: :SubwayRoute (:SubwayRoute)
@@ -1047,23 +1127,31 @@ SubClassOf(:TuesdayService :CalendarService)
 
 SubClassOf(:WednesdayService :CalendarService)
 
-# Class: :WheelchairAccessibleEntranceOrExit (:WheelchairAccessibleEntranceOrExit)
+# Class: :WheelchairAccessibleEntranceOrExit (Wheelchair Accessible Entrance or Exit)
 
+AnnotationAssertion(rdfs:comment :WheelchairAccessibleEntranceOrExit "An entrance or exit with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairAccessibleEntranceOrExit "Wheelchair Accessible Entrance or Exit"@en)
 SubClassOf(:WheelchairAccessibleEntranceOrExit :WheelchairAccessibleStopLocation)
 DisjointClasses(:WheelchairAccessibleEntranceOrExit :WheelchairInaccessibleEntranceOrExit)
 
-# Class: :WheelchairAccessibleParentlessStop (:WheelchairAccessibleParentlessStop)
+# Class: :WheelchairAccessibleParentlessStop (Wheelchair Accessible Parentless Stop)
 
+AnnotationAssertion(rdfs:comment :WheelchairAccessibleParentlessStop "A parentless stop location with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairAccessibleParentlessStop "Wheelchair Accessible Parentless Stop"@en)
 SubClassOf(:WheelchairAccessibleParentlessStop :WheelchairAccessibleStopLocation)
 DisjointClasses(:WheelchairAccessibleParentlessStop :WheelchairInaccessibleParentlessStop)
 
-# Class: :WheelchairAccessiblePlatform (:WheelchairAccessiblePlatform)
+# Class: :WheelchairAccessiblePlatform (Wheelchair Accessible Platform)
 
+AnnotationAssertion(rdfs:comment :WheelchairAccessiblePlatform "A platform with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairAccessiblePlatform "Wheelchair Accessible Platform"@en)
 SubClassOf(:WheelchairAccessiblePlatform :WheelchairAccessibleStopLocation)
 DisjointClasses(:WheelchairAccessiblePlatform :WheelchairInaccessiblePlatform)
 
-# Class: :WheelchairAccessibleStopLocation (:WheelchairAccessibleStopLocation)
+# Class: :WheelchairAccessibleStopLocation (Wheelchair Accessible Stop Location)
 
+AnnotationAssertion(rdfs:comment :WheelchairAccessibleStopLocation "A stop location classified as wheelchair accessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairAccessibleStopLocation "Wheelchair Accessible Stop Location"@en)
 SubClassOf(:WheelchairAccessibleStopLocation :StopLocation)
 DisjointClasses(:WheelchairAccessibleStopLocation :WheelchairInaccessibleStopLocation)
 
@@ -1072,20 +1160,28 @@ DisjointClasses(:WheelchairAccessibleStopLocation :WheelchairInaccessibleStopLoc
 SubClassOf(:WheelchairAccessibleTrip :RecordWithAccessibilityInformation)
 DisjointClasses(:WheelchairAccessibleTrip :WheelchairInaccessibleTrip)
 
-# Class: :WheelchairInaccessibleEntranceOrExit (:WheelchairInaccessibleEntranceOrExit)
+# Class: :WheelchairInaccessibleEntranceOrExit (Wheelchair Inaccessible Entrance or Exit)
 
+AnnotationAssertion(rdfs:comment :WheelchairInaccessibleEntranceOrExit "An entrance or exit with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairInaccessibleEntranceOrExit "Wheelchair Inaccessible Entrance or Exit"@en)
 SubClassOf(:WheelchairInaccessibleEntranceOrExit :WheelchairInaccessibleStopLocation)
 
-# Class: :WheelchairInaccessibleParentlessStop (:WheelchairInaccessibleParentlessStop)
+# Class: :WheelchairInaccessibleParentlessStop (Wheelchair Inaccessible Parentless Stop)
 
+AnnotationAssertion(rdfs:comment :WheelchairInaccessibleParentlessStop "A parentless stop location with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairInaccessibleParentlessStop "Wheelchair Inaccessible Parentless Stop"@en)
 SubClassOf(:WheelchairInaccessibleParentlessStop :WheelchairInaccessibleStopLocation)
 
-# Class: :WheelchairInaccessiblePlatform (:WheelchairInaccessiblePlatform)
+# Class: :WheelchairInaccessiblePlatform (Wheelchair Inaccessible Platform)
 
+AnnotationAssertion(rdfs:comment :WheelchairInaccessiblePlatform "A platform with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairInaccessiblePlatform "Wheelchair Inaccessible Platform"@en)
 SubClassOf(:WheelchairInaccessiblePlatform :WheelchairInaccessibleStopLocation)
 
-# Class: :WheelchairInaccessibleStopLocation (:WheelchairInaccessibleStopLocation)
+# Class: :WheelchairInaccessibleStopLocation (Wheelchair Inaccessible Stop Location)
 
+AnnotationAssertion(rdfs:comment :WheelchairInaccessibleStopLocation "A stop location classified as wheelchair inaccessible."@en)
+AnnotationAssertion(rdfs:label :WheelchairInaccessibleStopLocation "Wheelchair Inaccessible Stop Location"@en)
 SubClassOf(:WheelchairInaccessibleStopLocation :StopLocation)
 
 # Class: :WheelchairInaccessibleTrip (:WheelchairInaccessibleTrip)

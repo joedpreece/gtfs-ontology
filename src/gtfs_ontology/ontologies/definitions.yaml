@@ -1,77 +1,1348 @@
 # Datatypes
-color: A color encoded as a six-digit hexadecimal number. Refer to https://htmlcolorcodes.com to generate a valid value (the leading "#" must not be included).
+# Datatypes
 
-currency_code: An ISO 4217 alphabetical currency code. For the list of current currencies, refer to https://en.wikipedia.org/wiki/ISO_4217#Active_codes.
+color:
+  label: "color"
+  comment: >-
+    A color encoded as a six-digit hexadecimal number. Refer to
+    https://htmlcolorcodes.com to generate a valid value (the leading
+    "#" must not be included).
 
-currency_amount: A decimal value indicating a currency amount. The number of decimal places is specified by ISO 4217 for the accompanying currency code. All financial calculations should be processed as decimal, currency, or another equivalent type suitable for financial calculations. Processing currency amounts as float is discouraged due to gains or losses during calculations.
+currency_code:
+  label: "currency code"
+  comment: >-
+    An ISO 4217 alphabetical currency code. For the list of current
+    currencies, refer to https://en.wikipedia.org/wiki/ISO_4217#Active_codes.
 
-date: Service day in the YYYYMMDD format. Since time within a service day may be above 24:00:00, a service day may contain information for subsequent day(s).
+currency_amount:
+  label: "currency amount"
+  comment: >-
+    A decimal value indicating a currency amount. The number of decimal
+    places is specified by ISO 4217 for the accompanying currency code.
+    All financial calculations should be processed as decimal, currency,
+    or another equivalent type suitable for financial calculations.
+    Processing currency amounts as float is discouraged due to gains
+    or losses during calculations.
 
-email: An email address.
+dateType:
+  label: "date"
+  comment: >-
+    Service day in the YYYYMMDD format. Since time within a service day
+    may be above 24:00:00, a service day may contain information for
+    subsequent day(s).
 
-enum: An option from a set of predefined constants defined in the field description.
+email:
+  label: "email"
+  comment: "An email address."
 
-id: An internal identifier, not intended to be shown to riders, consisting of a sequence of UTF-8 characters. Using only printable ASCII characters is recommended. IDs may be unique within a file or may reference IDs defined in other files.
+enum:
+  label: "Enumeration"
+  comment: "An option from a set of predefined constants defined in the field description."
 
-language_code: An IETF BCP 47 language code. See https://www.rfc-editor.org/info/rfc5646/ and http://www.w3.org/International/articles/language-tags/.
+id:
+  label: "identifier"
+  comment: >-
+    An internal identifier, not intended to be shown to riders, consisting
+    of a sequence of UTF-8 characters. Using only printable ASCII characters
+    is recommended. IDs may be unique within a file or may reference IDs
+    defined in other files.
 
-latitude: WGS84 latitude in decimal degrees. The value must be greater than or equal to -90.0 and less than or equal to 90.0.
+language_code:
+  label: "language code"
+  comment: >-
+    An IETF BCP 47 language code. See https://www.rfc-editor.org/info/rfc5646/
+    and http://www.w3.org/International/articles/language-tags/.
 
-longitude: WGS84 longitude in decimal degrees. The value must be greater than or equal to -180.0 and less than or equal to 180.0.
+latitude:
+  label: "latitude"
+  comment: >-
+    WGS84 latitude in decimal degrees. The value must be greater than
+    or equal to -90.0 and less than or equal to 90.0.
 
-float: A floating-point number.
+longitude:
+  label: "longitude"
+  comment: >-
+    WGS84 longitude in decimal degrees. The value must be greater than
+    or equal to -180.0 and less than or equal to 180.0.
 
-integer: An integer.
+float:
+  label: "float"
+  comment: "A floating-point number."
 
-phone_number: A phone number.
+integer:
+  label: "integer"
+  comment: "An integer."
 
-time: Time in the HH:MM:SS format (H:MM:SS is also accepted). The time is measured from "noon minus 12h" of the service day. For times occurring after midnight on the service day, values greater than 24:00:00 should be used.
+non_negative_float:
+  label: "non-negative float"
+  comment: >-
+    A floating-point number greater than or equal to zero.
 
-local_time: Time in the HH:MM:SS format (H:MM:SS is also accepted). Represents a wall-clock time shown in the local time of the specified location.
+phone_number:
+  label: "phone number"
+  comment: "A phone number."
 
-text: A string of UTF-8 characters intended to be displayed and therefore human readable.
+time:
+  label: "time"
+  comment: >-
+    Time in the HH:MM:SS format (H:MM:SS is also accepted). The time is
+    measured from "noon minus 12h" of the service day. For times occurring
+    after midnight on the service day, values greater than 24:00:00
+    should be used.
 
-timezone: A TZ timezone from the IANA time zone database. Timezone names never contain spaces but may contain underscores. Refer to https://www.iana.org/time-zones and http://en.wikipedia.org/wiki/List_of_tz_zones for valid values.
+local_time:
+  label: "local time"
+  comment: >-
+    Time in the HH:MM:SS format (H:MM:SS is also accepted). Represents
+    a wall-clock time shown in the local time of the specified location.
 
-url: A fully qualified URL including http:// or https://. Any special characters in the URL must be correctly escaped. See http://www.w3.org/Addressing/URL/4_URI_Recommentations.html for guidance on creating fully qualified URL values.
+text:
+  label: "text"
+  comment: >-
+    A string of UTF-8 characters intended to be displayed and therefore
+    human readable.
+
+timezone:
+  label: "timezone"
+  comment: >-
+    A TZ timezone from the IANA time zone database. Timezone names never
+    contain spaces but may contain underscores. Refer to
+    https://www.iana.org/time-zones and
+    http://en.wikipedia.org/wiki/List_of_tz_zones for valid values.
+
+url:
+  label: "URL"
+  comment: >-
+    A fully qualified URL including http:// or https://. Any special
+    characters in the URL must be correctly escaped. See
+    http://www.w3.org/Addressing/URL/4_URI_Recommentations.html for
+    guidance on creating fully qualified URL values.
 
 # Main Classes/Files
 
-Agency: An organisation responsible for planning, operating, or managing one or more public transport services.
+Agency:
+  label: "Agency"
+  comment: >-
+    An organisation responsible for planning, operating, or managing
+    one or more public transport services.
 
-Stop: A passenger access point where travellers may board, alight, or transfer between transport services.
+StopLocation:
+  label: "Stop Location"
+  comment: >-
+    A passenger access point where travellers may board, alight,
+    or transfer between transport services.
 
-Route: A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity.
+Route:
+  label: "Route"
+  comment: >-
+    A logical service pattern representing a set of journeys offered
+    between locations under a common passenger-facing identity.
 
-Trip: A specific vehicle journey that operates according to a defined route and service schedule.
+Trip:
+  label: "Trip"
+  comment: >-
+    A specific vehicle journey that operates according to a defined
+    route and service schedule.
 
-StopTime: A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop.
+StopTime:
+  label: "Stop Time"
+  comment: >-
+    A scheduled or observed event representing a trip's arrival at,
+    departure from, or passage through a stop.
 
-Service: A specification of the dates and times on which transport operations are available to passengers.
+Service:
+  label: "Service"
+  comment: >-
+    A specification of the dates and times on which transport
+    operations are available to passengers.
 
-CalendarService: A regularly recurring service defined by a pattern of operation across days of the week within a specified date range.
+CalendarService:
+  label: "Calendar Service"
+  comment: >-
+    A regularly recurring service defined by a pattern of operation
+    across days of the week within a specified date range.
 
-CalendarDateService: A service definition or exception that applies to one or more specific dates.
+CalendarDateService:
+  label: "Calendar Date Service"
+  comment: >-
+    A service definition or exception that applies to one or more
+    specific dates.
 
-Level: A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure.
+Level:
+  label: "Level"
+  comment: >-
+    A vertically distinct floor, platform level, or elevation within
+    a passenger facility or transport infrastructure.
 
-Shape: A geometric representation of the physical path travelled by a transport service.
+Shape:
+  label: "Shape"
+  comment: >-
+    A geometric representation of the physical path travelled
+    by a transport service.
 
-LocationGroup: A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes.
+LocationGroup:
+  label: "Location Group"
+  comment: >-
+    A collection of locations treated as a single operational or
+    passenger-facing entity for service provision, booking,
+    or accessibility purposes.
 
-Location: A geographical place, area, or point of interest relevant to transport operations or passenger movements.
+Location:
+  label: "Location"
+  comment: >-
+    A geographical place, area, or point of interest relevant
+    to transport operations or passenger movements.
 
-BookingRule: A set of constraints and requirements governing how transport services may be reserved, requested, or booked.
+BookingRule:
+  label: "Booking Rule"
+  comment: >-
+    A set of constraints and requirements governing how transport
+    services may be reserved, requested, or booked.
 
 # Agencies
 
-agency_id: Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This [ontology] uses the term "agency" in place of "brand". A dataset may contain data from multiple agencies.
-agency_name: Full name of the transit agency.
-agency_url: URL of the transit agency.
-agency_timezone: Timezone where the transit agency is located. If multiple agencies are specified in the dataset, each must have the same agency_timezone.
-agency_lang: Primary language used by this transit agency. Should be provided to help GTFS consumers choose capitalization rules and other language-specific settings for the dataset.
-agency_phone: A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency's service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet's "503-238-RIDE") is permitted, but the field must not contain any other descriptive text.
-agency_fare_url: URL of a web page where a rider can purchase tickets or other fare instruments for that agency, or a web page containing information about that agency's fares.
-agency_email: Email address actively monitored by the agency’s customer service department. This email address should be a direct contact point where transit riders can reach a customer service representative at the agency.
-cemv_support: Indicates if riders can access a transit service (i.e., trip) associated with this agency by using a contactless EMV (Europay, Mastercard, and Visa) card or mobile device as fare media at a fare validator (such as in pay-as-you-go or open-loop systems). This field does not indicate that cEMV can be used to purchase other fare products or to add value to another fare media.\n
-  Support for cEMVs should only be indicated if all services under this agency are accessible with the use of cEMV cards or mobile devices as fare media.#
+agency_id:
+  label: "agency ID"
+  comment: >-
+    Identifies a transit brand which is often synonymous with a transit
+    agency. Note that in some cases, such as when a single agency operates
+    multiple separate services, agencies and brands are distinct. This
+    ontology uses the term "agency" in place of "brand". A dataset may
+    contain data from multiple agencies.
+
+agency_name:
+  label: "agency name"
+  comment: >-
+    Full name of the transit agency.
+
+agency_url:
+  label: "agency URL"
+  comment: >-
+    URL of the transit agency.
+
+agency_timezone:
+  label: "agency timezone"
+  comment: >-
+    Timezone where the transit agency is located. If multiple agencies
+    are specified in the dataset, each must have the same agency_timezone.
+
+agency_lang:
+  label: "agency language"
+  comment: >-
+    Primary language used by this transit agency. Should be provided
+    to help GTFS consumers choose capitalization rules and other
+    language-specific settings for the dataset.
+
+agency_phone:
+  label: "agency phone"
+  comment: >-
+    A voice telephone number for the specified agency. This field is
+    a string value that presents the telephone number as typical for
+    the agency's service area. It may contain punctuation marks to
+    group the digits of the number. Dialable text (for example,
+    TriMet's "503-238-RIDE") is permitted, but the field must not
+    contain any other descriptive text.
+
+agency_fare_url:
+  label: "agency fare URL"
+  comment: >-
+    URL of a web page where a rider can purchase tickets or other fare
+    instruments for that agency, or a web page containing information
+    about that agency's fares.
+
+agency_email:
+  label: "agency email"
+  comment: >-
+    Email address actively monitored by the agency's customer service
+    department. This email address should be a direct contact point
+    where transit riders can reach a customer service representative
+    at the agency.
+
+cemv_support:
+  label: "cEMV support"
+  comment: >-
+    Indicates if riders can access a transit service (i.e., trip)
+    associated with this agency by using a contactless EMV (Europay,
+    Mastercard, and Visa) card or mobile device as fare media at a fare
+    validator (such as in pay-as-you-go or open-loop systems). This
+    field does not indicate that cEMV can be used to purchase other
+    fare products or to add value to another fare media. Support for
+    cEMVs should only be indicated if all services under this agency
+    are accessible with the use of cEMV cards or mobile devices as
+    fare media.
+
+RecordWithCEMVSupport:
+  label: "Record With cEMV Support"
+  comment: >-
+    A record indicating that contactless EMV cards or mobile devices
+    are supported as fare media for accessing the associated transit
+    services.
+
+RecordWithoutCEMVSupport:
+  label: "Record Without cEMV Support"
+  comment: >-
+    A record indicating that contactless EMV cards or mobile devices
+    are not supported as fare media for accessing the associated
+    transit services.
+
+AgencyWithCEMVSupport:
+  label: "Agency With cEMV Support"
+  comment: >-
+    A transit agency whose services support the use of contactless
+    EMV cards or mobile devices as fare media.
+
+AgencyWithoutCEMVSupport:
+  label: "Agency Without cEMV Support"
+  comment: >-
+    A transit agency whose services do not support the use of
+    contactless EMV cards or mobile devices as fare media.
+
+# Stops
+
+stop_id:
+  label: "stop ID"
+  comment: >-
+    Identifies a stop, station, entrance, exit, generic node, or boarding
+    area within a GTFS dataset. Each stop location is uniquely identified
+    by its stop ID.
+
+stop_code:
+  label: "stop code"
+  comment: >-
+    A short text or number that identifies a stop location to passengers.
+    This code may be used in passenger-facing information systems.
+
+stop_name:
+  label: "stop name"
+  comment: >-
+    Name of the stop location as displayed to passengers.
+
+tts_stop_name:
+  label: "text-to-speech stop name"
+  comment: >-
+    A readable version of the stop name intended for text-to-speech
+    systems. This value may include pronunciation guidance or expanded
+    abbreviations to improve spoken announcements.
+
+stop_desc:
+  label: "stop description"
+  comment: >-
+    A description of the stop location that provides additional
+    information not conveyed by its name.
+
+stop_lat:
+  label: "stop latitude"
+  comment: >-
+    WGS84 latitude of the stop location in decimal degrees.
+
+stop_lon:
+  label: "stop longitude"
+  comment: >-
+    WGS84 longitude of the stop location in decimal degrees.
+
+zone_id:
+  label: "zone ID"
+  comment: >-
+    Identifies the fare zone associated with a stop location.
+    Fare zones may be used to determine the cost of travel.
+
+stop_url:
+  label: "stop URL"
+  comment: >-
+    URL of a web page providing information about the stop location.
+
+location_type:
+  label: "location type"
+  comment: >-
+    Identifies the type of stop location. Permitted values are
+    0 for a stop or platform, 1 for a station, 2 for an entrance
+    or exit, 3 for a generic node, and 4 for a boarding area.
+
+hasParentStation:
+  label: "has parent station"
+  comment: >-
+    Relates a stop location to its parent location within the
+    hierarchy of passenger facilities. The parent may be a station
+    or platform, depending on the type of stop location.
+
+isParentStationOf:
+  label: "is parent station of"
+  comment: >-
+    Relates a parent location to a child stop location within the
+    hierarchy of passenger facilities. This property is the inverse
+    of hasParentStation.
+
+stop_timezone:
+  label: "stop timezone"
+  comment: >-
+    Timezone of the stop location, expressed using a timezone
+    identifier from the IANA time zone database.
+
+wheelchair_boarding:
+  label: "wheelchair boarding"
+  comment: >-
+    Indicates the wheelchair accessibility of a stop location.
+    A value of 0 indicates that no accessibility information is
+    specified, 1 indicates accessibility, and 2 indicates
+    inaccessibility.
+
+hasLevel:
+  label: "has level"
+  comment: >-
+    Relates a stop location to the level of a passenger facility
+    on which it is situated.
+
+isLevelOf:
+  label: "is level of"
+  comment: >-
+    Relates a level of a passenger facility to a stop location
+    situated on that level. This property is the inverse of hasLevel.
+
+platform_code:
+  label: "platform code"
+  comment: >-
+    A platform identifier used to distinguish a particular platform
+    or boarding location within a station.
+
+stop_access:
+  label: "stop access"
+  comment: >-
+    Indicates how a platform may be accessed. A value of 0 indicates
+    access from within a station, while a value of 1 indicates
+    direct access from the street.
+
+
+# Stop location classifications
+
+ParentlessStopLocation:
+  label: "Parentless Stop Location"
+  comment: >-
+    A stop location that has no parent location, as defined by
+    the absence of a hasParentStation relationship.
+
+ChildStopLocation:
+  label: "Child Stop Location"
+  comment: >-
+    A stop location that has exactly one parent location,
+    identified through the hasParentStation property.
+
+ParentStopLocation:
+  label: "Parent Stop Location"
+  comment: >-
+    A stop location that acts as the parent of another stop location
+    within the hierarchy of passenger facilities.
+
+StopOrPlatform:
+  label: "Stop or Platform"
+  comment: >-
+    A stop location representing either a stop or a platform.
+    It is identified by a location type of 0 or by the absence
+    of a location type value, and must have a name, latitude,
+    and longitude.
+
+Stop:
+  label: "Stop"
+  comment: >-
+    A stop or platform that has no parent location. It represents
+    an independent passenger boarding or alighting location.
+
+Platform:
+  label: "Platform"
+  comment: >-
+    A stop or platform that has exactly one parent location,
+    which must be a station. It represents a passenger boarding
+    or alighting location within a station.
+
+Station:
+  label: "Station"
+  comment: >-
+    A parentless stop location identified by a location type of 1.
+    It represents a passenger facility containing one or more
+    stops, platforms, entrances, exits, or other associated locations.
+
+EntranceOrExit:
+  label: "Entrance or Exit"
+  comment: >-
+    A child stop location identified by a location type of 2.
+    It represents a point through which passengers enter or leave
+    a station and must have a station as its parent.
+
+GenericNode:
+  label: "Generic Node"
+  comment: >-
+    A child stop location identified by a location type of 3.
+    It represents a point within a station used to describe
+    passenger movement through the facility.
+
+BoardingArea:
+  label: "Boarding Area"
+  comment: >-
+    A child stop location identified by a location type of 4.
+    It represents a specific area within a platform where
+    passengers may board or alight, and must have a platform
+    as its parent.
+
+
+# Wheelchair accessibility classifications
+
+RecordWithAccessibilityInformation:
+  label: "Record With Accessibility Information"
+  comment: >-
+    A record containing explicit information about wheelchair
+    accessibility.
+
+WheelchairAccessibleStopLocation:
+  label: "Wheelchair Accessible Stop Location"
+  comment: >-
+    A stop location classified as wheelchair accessible.
+
+WheelchairInaccessibleStopLocation:
+  label: "Wheelchair Inaccessible Stop Location"
+  comment: >-
+    A stop location classified as wheelchair inaccessible.
+
+WheelchairAccessibleParentlessStop:
+  label: "Wheelchair Accessible Parentless Stop"
+  comment: >-
+    A parentless stop location with a wheelchair boarding value
+    of 1, indicating that it is wheelchair accessible.
+
+WheelchairInaccessibleParentlessStop:
+  label: "Wheelchair Inaccessible Parentless Stop"
+  comment: >-
+    A parentless stop location with a wheelchair boarding value
+    of 2, indicating that it is not wheelchair accessible.
+
+WheelchairAccessiblePlatform:
+  label: "Wheelchair Accessible Platform"
+  comment: >-
+    A platform with a wheelchair boarding value of 1,
+    indicating that it is wheelchair accessible.
+
+WheelchairInaccessiblePlatform:
+  label: "Wheelchair Inaccessible Platform"
+  comment: >-
+    A platform with a wheelchair boarding value of 2,
+    indicating that it is not wheelchair accessible.
+
+WheelchairAccessibleEntranceOrExit:
+  label: "Wheelchair Accessible Entrance or Exit"
+  comment: >-
+    An entrance or exit with a wheelchair boarding value
+    of 1, indicating that it is wheelchair accessible.
+
+WheelchairInaccessibleEntranceOrExit:
+  label: "Wheelchair Inaccessible Entrance or Exit"
+  comment: >-
+    An entrance or exit with a wheelchair boarding value
+    of 2, indicating that it is not wheelchair accessible.
+
+
+# Platform access classifications
+
+StationAccessPlatform:
+  label: "Station Access Platform"
+  comment: >-
+    A platform with a stop access value of 0, indicating
+    that access to the platform is provided from within
+    a station.
+
+StreetAccessiblePlatform:
+  label: "Street Accessible Platform"
+  comment: >-
+    A platform with a stop access value of 1, indicating
+    that the platform can be accessed directly from the street.
+
+# Routes
+
+route_id:
+  label: "route ID"
+  comment: >-
+    Identifies a route within a GTFS dataset. Each route is uniquely
+    identified by its route ID.
+
+operatedBy:
+  label: "operated by"
+  comment: >-
+    Relates a route to the transit agency responsible for operating
+    the service.
+
+operatesRoute:
+  label: "operates route"
+  comment: >-
+    Relates a transit agency to a route that it operates.
+    This property is the inverse of operatedBy.
+
+route_short_name:
+  label: "route short name"
+  comment: >-
+    A short name identifying a route to passengers, such as a route
+    number or abbreviated service name.
+
+route_long_name:
+  label: "route long name"
+  comment: >-
+    The full name of a route, typically describing its destination,
+    principal stops, or service corridor.
+
+route_desc:
+  label: "route description"
+  comment: >-
+    A description of the route providing additional information
+    not conveyed by its short or long name.
+
+route_type:
+  label: "route type"
+  comment: >-
+    Identifies the type of transport used on a route. Permitted values
+    are 0 for tram, 1 for subway, 2 for rail, 3 for bus, 4 for ferry,
+    5 for cable tram, 6 for aerial lift, 7 for funicular,
+    11 for trolleybus, and 12 for monorail.
+
+route_url:
+  label: "route URL"
+  comment: >-
+    URL of a web page providing information about the route.
+
+route_color:
+  label: "route color"
+  comment: >-
+    A six-digit hexadecimal color used to represent the route
+    in passenger-facing information and maps.
+
+route_text_color:
+  label: "route text color"
+  comment: >-
+    A six-digit hexadecimal color used for text displayed against
+    the route color in passenger-facing information and maps.
+
+route_sort_order:
+  label: "route sort order"
+  comment: >-
+    A non-negative integer specifying the order in which routes
+    should be presented to passengers. Routes with lower values
+    should appear before routes with higher values.
+
+continuous_pickup:
+  label: "continuous pickup"
+  comment: >-
+    Indicates whether passengers may board a vehicle at any point
+    along a route or between consecutive scheduled stops. A value
+    of 0 indicates continuous pickup is available, 1 indicates
+    it is unavailable, 2 indicates that coordination with the
+    transit agency is required, and 3 indicates that coordination
+    with the driver is required.
+
+continuous_drop_off:
+  label: "continuous drop-off"
+  comment: >-
+    Indicates whether passengers may alight from a vehicle at any
+    point along a route or between consecutive scheduled stops.
+    A value of 0 indicates continuous drop-off is available,
+    1 indicates it is unavailable, 2 indicates that coordination
+    with the transit agency is required, and 3 indicates that
+    coordination with the driver is required.
+
+network_id:
+  label: "network ID"
+  comment: >-
+    Identifies the network to which a route belongs. A network
+    represents a grouping of routes associated with a common
+    passenger-facing identity or fare arrangement.
+
+
+# Route classifications
+
+TramRoute:
+  label: "Tram Route"
+  comment: >-
+    A route identified by a route type of 0, representing a tram,
+    streetcar, or light rail service operating primarily on tracks
+    within an urban environment.
+
+SubwayRoute:
+  label: "Subway Route"
+  comment: >-
+    A route identified by a route type of 1, representing a subway,
+    metro, or other urban rapid transit service.
+
+RailRoute:
+  label: "Rail Route"
+  comment: >-
+    A route identified by a route type of 2, representing a railway
+    service, including intercity or long-distance passenger rail.
+
+BusRoute:
+  label: "Bus Route"
+  comment: >-
+    A route identified by a route type of 3, representing a
+    road-based bus service.
+
+FerryRoute:
+  label: "Ferry Route"
+  comment: >-
+    A route identified by a route type of 4, representing a
+    passenger ferry service operating on water.
+
+CableTramRoute:
+  label: "Cable Tram Route"
+  comment: >-
+    A route identified by a route type of 5, representing a
+    street-level rail service propelled by a cable mechanism.
+
+AerialLiftRoute:
+  label: "Aerial Lift Route"
+  comment: >-
+    A route identified by a route type of 6, representing an
+    aerial cable transport service, such as a gondola or cable car.
+
+FunicularRoute:
+  label: "Funicular Route"
+  comment: >-
+    A route identified by a route type of 7, representing a
+    cable-operated railway designed to transport passengers
+    along a steep incline.
+
+TrolleybusRoute:
+  label: "Trolleybus Route"
+  comment: >-
+    A route identified by a route type of 11, representing an
+    electrically powered bus service that draws power from
+    overhead wires.
+
+MonorailRoute:
+  label: "Monorail Route"
+  comment: >-
+    A route identified by a route type of 12, representing a
+    passenger transport service operating on a single rail
+    or guideway.
+
+
+# Continuous pickup classifications
+
+RecordWithPickupInformation:
+  label: "Record With Pickup Information"
+  comment: >-
+    A record containing information about the availability
+    or conditions of continuous passenger pickup.
+
+ContinuousPickupAvailable:
+  label: "Continuous Pickup Available"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger pickup is available, identified by a continuous
+    pickup value of 0.
+
+ContinuousPickupUnavailable:
+  label: "Continuous Pickup Unavailable"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger pickup is unavailable, identified by a continuous
+    pickup value of 1 or the absence of a continuous pickup value.
+
+AgencyCoordinationRequiredForPickup:
+  label: "Agency Coordination Required for Pickup"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger pickup requires prior coordination with the
+    transit agency, identified by a continuous pickup value of 2.
+
+DriverCoordinationRequiredForPickup:
+  label: "Driver Coordination Required for Pickup"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger pickup requires coordination with the vehicle
+    driver, identified by a continuous pickup value of 3.
+
+
+# Continuous drop-off classifications
+
+RecordWithDropOffInformation:
+  label: "Record With Drop-Off Information"
+  comment: >-
+    A record containing information about the availability
+    or conditions of continuous passenger drop-off.
+
+ContinuousDropOffAvailable:
+  label: "Continuous Drop-Off Available"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger drop-off is available, identified by a continuous
+    drop-off value of 0.
+
+ContinuousDropOffUnavailable:
+  label: "Continuous Drop-Off Unavailable"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger drop-off is unavailable, identified by a continuous
+    drop-off value of 1 or the absence of a continuous drop-off value.
+
+AgencyCoordinationRequiredForDropOff:
+  label: "Agency Coordination Required for Drop-Off"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger drop-off requires prior coordination with the
+    transit agency, identified by a continuous drop-off value of 2.
+
+DriverCoordinationRequiredForDropOff:
+  label: "Driver Coordination Required for Drop-Off"
+  comment: >-
+    A route or stop time record indicating that continuous
+    passenger drop-off requires coordination with the vehicle
+    driver, identified by a continuous drop-off value of 3.
+
+requiresCoordinationWithAgency:
+  label: "requires coordination with agency"
+  comment: >-
+    Relates a route or stop time record to the transit agency
+    with which coordination is required to arrange continuous
+    passenger pickup or drop-off.
+
+
+# Contactless EMV support classifications
+
+RouteWithCEMVSupport:
+  label: "Route With cEMV Support"
+  comment: >-
+    A route that supports the use of contactless EMV cards or
+    mobile devices as fare media, identified by a cEMV support
+    value of 1.
+
+RouteWithoutCEMVSupport:
+  label: "Route Without cEMV Support"
+  comment: >-
+    A route that does not support the use of contactless EMV
+    cards or mobile devices as fare media, identified by
+    a cEMV support value of 2.
+
+# Trips
+
+hasRoute:
+  label: "has route"
+  comment: >-
+    Relates a trip to the route on which it operates.
+
+isRouteOf:
+  label: "is route of"
+  comment: >-
+    Relates a route to a trip operating on that route.
+    This property is the inverse of hasRoute.
+
+hasService:
+  label: "has service"
+  comment: >-
+    Relates a trip to the service defining the dates on which
+    the trip operates.
+
+isServiceOf:
+  label: "is service of"
+  comment: >-
+    Relates a service to a trip operating according to that service.
+    This property is the inverse of hasService.
+
+trip_id:
+  label: "trip ID"
+  comment: >-
+    Identifies a trip within a GTFS dataset. Each trip is uniquely
+    identified by its trip ID.
+
+trip_headsign:
+  label: "trip headsign"
+  comment: >-
+    Text displayed on a vehicle or in passenger information systems
+    identifying the trip's destination or direction of travel.
+
+trip_short_name:
+  label: "trip short name"
+  comment: >-
+    A short name identifying a trip to passengers, such as a train
+    number or other service designation.
+
+direction_id:
+  label: "direction ID"
+  comment: >-
+    Indicates the direction of travel for a trip. Permitted values
+    are 0 and 1, representing two opposite or otherwise distinct
+    directions of travel along a route.
+
+block_id:
+  label: "block ID"
+  comment: >-
+    Identifies a block consisting of one or more trips operated
+    sequentially by the same vehicle. Trips sharing a block ID
+    may be operated without requiring passengers to transfer.
+
+hasShape:
+  label: "has shape"
+  comment: >-
+    Relates a trip to the geometric shape representing the
+    physical path travelled by the vehicle.
+
+isShapeOf:
+  label: "is shape of"
+  comment: >-
+    Relates a geometric shape to a trip that follows the
+    represented path. This property is the inverse of hasShape.
+
+wheelchair_accessible:
+  label: "wheelchair accessible"
+  comment: >-
+    Indicates whether a trip accommodates passengers using
+    wheelchairs. A value of 0 indicates that no accessibility
+    information is specified, 1 indicates that the trip is
+    wheelchair accessible, and 2 indicates that it is not
+    wheelchair accessible.
+
+bikes_allowed:
+  label: "bikes allowed"
+  comment: >-
+    Indicates whether bicycles may be carried on a trip.
+    A value of 0 indicates that no information is specified,
+    1 indicates that bicycles are allowed, and 2 indicates
+    that bicycles are not allowed.
+
+cars_allowed:
+  label: "cars allowed"
+  comment: >-
+    Indicates whether cars may be transported on a trip.
+    A value of 0 indicates that no information is specified,
+    1 indicates that cars are allowed, and 2 indicates
+    that cars are not allowed.
+
+safe_duration_factor:
+  label: "safe duration factor"
+  comment: >-
+    A multiplicative factor used to adjust the estimated
+    duration of a trip to account for additional time
+    required under specified operating conditions.
+
+safe_duration_offset:
+  label: "safe duration offset"
+  comment: >-
+    An additive time adjustment applied to the estimated
+    duration of a trip to account for additional time
+    required under specified operating conditions.
+
+
+# Trip direction classifications
+
+TripInDirectionA:
+  label: "Trip in Direction A"
+  comment: >-
+    A trip identified by a direction ID of 0, representing
+    one of the two directions of travel associated with a route.
+
+TripInDirectionB:
+  label: "Trip in Direction B"
+  comment: >-
+    A trip identified by a direction ID of 1, representing
+    the alternative direction of travel associated with a route.
+
+
+# Wheelchair accessibility classifications
+
+WheelchairAccessibleTrip:
+  label: "Wheelchair Accessible Trip"
+  comment: >-
+    A trip with a wheelchair accessibility value of 1,
+    indicating that passengers using wheelchairs can
+    be accommodated.
+
+WheelchairInaccessibleTrip:
+  label: "Wheelchair Inaccessible Trip"
+  comment: >-
+    A trip with a wheelchair accessibility value of 2,
+    indicating that passengers using wheelchairs cannot
+    be accommodated.
+
+
+# Bicycle accessibility classifications
+
+BicycleAccessibleTrip:
+  label: "Bicycle Accessible Trip"
+  comment: >-
+    A trip with a bikes allowed value of 1, indicating
+    that bicycles may be carried on the service.
+
+BicycleInaccessibleTrip:
+  label: "Bicycle Inaccessible Trip"
+  comment: >-
+    A trip with a bikes allowed value of 2, indicating
+    that bicycles may not be carried on the service.
+
+
+# Car accessibility classifications
+
+CarAccessibleTrip:
+  label: "Car Accessible Trip"
+  comment: >-
+    A trip with a cars allowed value of 1, indicating
+    that cars may be transported on the service.
+
+CarInaccessibleTrip:
+  label: "Car Inaccessible Trip"
+  comment: >-
+    A trip with a cars allowed value of 2, indicating
+    that cars may not be transported on the service.
+
+# Stop Times
+
+hasTrip:
+  label: "has trip"
+  comment: >-
+    Relates a stop time record to the trip on which the associated
+    arrival, departure, or passenger service event occurs.
+
+isTripOf:
+  label: "is trip of"
+  comment: >-
+    Relates a trip to a stop time record associated with that trip.
+    This property is the inverse of hasTrip.
+
+arrival_time:
+  label: "arrival time"
+  comment: >-
+    Scheduled arrival time of a vehicle at a stop location,
+    expressed relative to the service day. Values may exceed
+    24:00:00 for arrivals occurring after midnight.
+
+departure_time:
+  label: "departure time"
+  comment: >-
+    Scheduled departure time of a vehicle from a stop location,
+    expressed relative to the service day. Values may exceed
+    24:00:00 for departures occurring after midnight.
+
+hasStopLocation:
+  label: "has stop location"
+  comment: >-
+    Relates a stop time record to the stop location at which
+    the associated passenger service event occurs.
+
+isStopLocationOf:
+  label: "is stop location of"
+  comment: >-
+    Relates a stop location to a stop time record associated
+    with that location. This property is the inverse of
+    hasStopLocation.
+
+hasLocationGroup:
+  label: "has location group"
+  comment: >-
+    Relates a stop time record to a group of locations at which
+    passenger pickup or drop-off may occur.
+
+isLocationGroupOf:
+  label: "is location group of"
+  comment: >-
+    Relates a location group to a stop time record associated
+    with that group. This property is the inverse of
+    hasLocationGroup.
+
+hasLocation:
+  label: "has location"
+  comment: >-
+    Relates a stop time record to a geographical location
+    at which passenger pickup or drop-off may occur.
+
+isLocationOf:
+  label: "is location of"
+  comment: >-
+    Relates a geographical location to a stop time record
+    associated with that location. This property is the
+    inverse of hasLocation.
+
+stop_sequence:
+  label: "stop sequence"
+  comment: >-
+    A non-negative integer specifying the order of a stop time
+    record within a trip. Values must increase along the trip
+    but need not be consecutive.
+
+stop_headsign:
+  label: "stop headsign"
+  comment: >-
+    Text displayed on a vehicle or in passenger information
+    systems identifying the destination or direction of travel
+    from the associated stop.
+
+start_pickup_drop_off_window:
+  label: "start pickup drop-off window"
+  comment: >-
+    The beginning of a time interval during which passenger
+    pickup or drop-off may occur at the associated location
+    or location group.
+
+end_pickup_drop_off_window:
+  label: "end pickup drop-off window"
+  comment: >-
+    The end of a time interval during which passenger pickup
+    or drop-off may occur at the associated location or
+    location group.
+
+pickup_type:
+  label: "pickup type"
+  comment: >-
+    Indicates the conditions under which passengers may board
+    a vehicle at the associated stop. A value of 0 indicates
+    regular pickup, 1 indicates no pickup, 2 indicates pickup
+    requiring coordination with the transit agency, and
+    3 indicates pickup requiring coordination with the driver.
+
+drop_off_type:
+  label: "drop-off type"
+  comment: >-
+    Indicates the conditions under which passengers may alight
+    from a vehicle at the associated stop. A value of 0 indicates
+    regular drop-off, 1 indicates no drop-off, 2 indicates drop-off
+    requiring coordination with the transit agency, and
+    3 indicates drop-off requiring coordination with the driver.
+
+shape_dist_traveled:
+  label: "shape distance traveled"
+  comment: >-
+    The distance travelled along the associated trip shape
+    from its starting point to the stop location. The units
+    must be consistent with those used in the corresponding
+    shape definition.
+
+timepoint:
+  label: "timepoint"
+  comment: >-
+    Indicates whether the arrival and departure times at a stop
+    are exact or approximate. A value of 0 indicates approximate
+    times, while a value of 1 indicates exact times.
+
+pickup_booking_rule_id:
+  label: "pickup booking rule ID"
+  comment: >-
+    Relates a stop time record to the booking rule specifying
+    the requirements and conditions for arranging passenger
+    pickup at the associated location.
+
+drop_off_booking_rule_id:
+  label: "drop-off booking rule ID"
+  comment: >-
+    Relates a stop time record to the booking rule specifying
+    the requirements and conditions for arranging passenger
+    drop-off at the associated location.
+
+
+# Stop time classifications
+
+ExactStopTime:
+  label: "Exact Stop Time"
+  comment: >-
+    A stop time record with a timepoint value of 1,
+    indicating that its arrival and departure times
+    are considered exact.
+
+ApproximateStopTime:
+  label: "Approximate Stop Time"
+  comment: >-
+    A stop time record with a timepoint value of 0,
+    indicating that its arrival and departure times
+    are approximate.
+
+
+# Pickup classifications
+
+RegularPickupStopTime:
+  label: "Regular Pickup Stop Time"
+  comment: >-
+    A stop time record with a pickup type value of 0,
+    indicating that regular passenger pickup is available.
+
+NoPickupStopTime:
+  label: "No Pickup Stop Time"
+  comment: >-
+    A stop time record with a pickup type value of 1,
+    indicating that passenger pickup is not available.
+
+AgencyCoordinatedPickupStopTime:
+  label: "Agency Coordinated Pickup Stop Time"
+  comment: >-
+    A stop time record with a pickup type value of 2,
+    indicating that passenger pickup requires prior
+    coordination with the transit agency.
+
+DriverCoordinatedPickupStopTime:
+  label: "Driver Coordinated Pickup Stop Time"
+  comment: >-
+    A stop time record with a pickup type value of 3,
+    indicating that passenger pickup requires coordination
+    with the vehicle driver.
+
+
+# Drop-off classifications
+
+RegularDropOffStopTime:
+  label: "Regular Drop-Off Stop Time"
+  comment: >-
+    A stop time record with a drop-off type value of 0,
+    indicating that regular passenger drop-off is available.
+
+NoDropOffStopTime:
+  label: "No Drop-Off Stop Time"
+  comment: >-
+    A stop time record with a drop-off type value of 1,
+    indicating that passenger drop-off is not available.
+
+AgencyCoordinatedDropOffStopTime:
+  label: "Agency Coordinated Drop-Off Stop Time"
+  comment: >-
+    A stop time record with a drop-off type value of 2,
+    indicating that passenger drop-off requires prior
+    coordination with the transit agency.
+
+DriverCoordinatedDropOffStopTime:
+  label: "Driver Coordinated Drop-Off Stop Time"
+  comment: >-
+    A stop time record with a drop-off type value of 3,
+    indicating that passenger drop-off requires coordination
+    with the vehicle driver.
+
+# Services
+
+service_id:
+  label: "service ID"
+  comment: >-
+    Identifies a set of dates on which one or more trips operate.
+    The identifier associates trips with their corresponding
+    service calendars or date-specific service definitions.
+
+monday:
+  label: "monday"
+  comment: >-
+    Indicates whether a calendar service operates on Mondays
+    within its specified date range. A value of 1 indicates
+    that the service operates, while 0 indicates that it does not.
+
+tuesday:
+  label: "tuesday"
+  comment: >-
+    Indicates whether a calendar service operates on Tuesdays
+    within its specified date range. A value of 1 indicates
+    that the service operates, while 0 indicates that it does not.
+
+wednesday:
+  label: "wednesday"
+  comment: >-
+    Indicates whether a calendar service operates on Wednesdays
+    within its specified date range. A value of 1 indicates
+    that the service operates, while 0 indicates that it does not.
+
+thursday:
+  label: "thursday"
+  comment: >-
+    Indicates whether a calendar service operates on Thursdays
+    within its specified date range. A value of 1 indicates
+    that the service operates, while 0 indicates that it does not.
+
+friday:
+  label: "friday"
+  comment: >-
+    Indicates whether a calendar service operates on Fridays
+    within its specified date range. A value of 1 indicates
+    that the service operates, while 0 indicates that it does not.
+
+saturday:
+  label: "saturday"
+  comment: >-
+    Indicates whether a calendar service operates on Saturdays
+    within its specified date range. A value of 1 indicates
+    that the service operates, while 0 indicates that it does not.
+
+sunday:
+  label: "sunday"
+  comment: >-
+    Indicates whether a calendar service operates on Sundays
+    within its specified date range. A value of 1 indicates
+    that the service operates, while 0 indicates that it does not.
+
+start_date:
+  label: "start date"
+  comment: >-
+    The first date of the period during which a calendar
+    service's weekly operating schedule applies.
+
+end_date:
+  label: "end date"
+  comment: >-
+    The final date of the period during which a calendar
+    service's weekly operating schedule applies.
+
+date:
+  label: "date"
+  comment: >-
+    A specific date on which a service exception applies,
+    expressed in the YYYYMMDD format.
+
+exception_type:
+  label: "exception type"
+  comment: >-
+    Indicates whether a service is added or removed on a
+    specified date. A value of 1 indicates that the service
+    is added, while a value of 2 indicates that it is removed.
+
+
+# Weekly service classifications
+
+MondayService:
+  label: "Monday Service"
+  comment: >-
+    A calendar service that operates on Mondays within its
+    specified date range, identified by a monday value of 1.
+
+TuesdayService:
+  label: "Tuesday Service"
+  comment: >-
+    A calendar service that operates on Tuesdays within its
+    specified date range, identified by a tuesday value of 1.
+
+WednesdayService:
+  label: "Wednesday Service"
+  comment: >-
+    A calendar service that operates on Wednesdays within its
+    specified date range, identified by a wednesday value of 1.
+
+ThursdayService:
+  label: "Thursday Service"
+  comment: >-
+    A calendar service that operates on Thursdays within its
+    specified date range, identified by a thursday value of 1.
+
+FridayService:
+  label: "Friday Service"
+  comment: >-
+    A calendar service that operates on Fridays within its
+    specified date range, identified by a friday value of 1.
+
+SaturdayService:
+  label: "Saturday Service"
+  comment: >-
+    A calendar service that operates on Saturdays within its
+    specified date range, identified by a saturday value of 1.
+
+SundayService:
+  label: "Sunday Service"
+  comment: >-
+    A calendar service that operates on Sundays within its
+    specified date range, identified by a sunday value of 1.
+
+
+# Service exception classifications
+
+AddedService:
+  label: "Added Service"
+  comment: >-
+    A calendar date service with an exception type value of 1,
+    indicating that the service operates on the specified date
+    as an addition to its regular schedule.
+
+RemovedService:
+  label: "Removed Service"
+  comment: >-
+    A calendar date service with an exception type value of 2,
+    indicating that the service does not operate on the specified
+    date as an exception to its regular schedule.

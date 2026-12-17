@@ -49,7 +49,7 @@ with gtfs:
         gtfs["language_code"]: str,
         gtfs["latitude"]: float,
         gtfs["longitude"]: float,
-        gtfs["nonNegativeFloat"]: float,
+        gtfs["non_negative_float"]: float,
         gtfs["phone_number"]: str,
         gtfs["time"]: str,
         gtfs["local_time"]: str,
