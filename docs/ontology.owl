@@ -6,18 +6,30 @@
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:vann="http://purl.org/vocab/vann/"
-     xmlns:terms="http://purl.org/dc/terms/">
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://transit.ac.uk/ontologies/gtfs">
         <owl:versionIRI rdf:resource="https://transit.ac.uk/ontologies/gtfs/0.4.0"/>
-        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-17</terms:created>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0003-1243-938X"/>
+        <terms:contributor rdf:resource="https://orcid.org/0000-0003-1960-6515"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-15</terms:created>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-1854-3578"/>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0"/>
+        <terms:publisher rdf:resource="https://www.gla.ac.uk/"/>
         <terms:source rdf:resource="https://gtfs.org/documentation/overview/"/>
         <terms:title>A GTFS Application Ontology</terms:title>
         <vann:preferredNamespacePrefix>gtfs</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:resource="https://transit.ac.uk/ontologies/gtfs"/>
         <rdfs:label xml:lang="en">gtfs</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://github.com/OpenTransport/linked-gtfs/blob/fc12d51feed4a29cb83384b360de5df8c5c5a7db/gtfs.ttl"/>
+        <rdfs:seeAlso rdf:resource="https://github.com/oeg-upm/gtfs-bench/blob/7fcdaa7456ef506d9eb2d7354550d35eb0209932/ontology/gtfs.ttl"/>
+        <owl:priorVersion rdf:resource="https://transit.ac.uk/ontologies/gtfs/0.3.0"/>
         <owl:versionInfo>0.4.0</owl:versionInfo>
+        <schema:codeRepository rdf:resource="https://github.com/joedpreece/gtfs-ontology"/>
+        <schema:funder rdf:resource="https://www.ukri.org/councils/epsrc/"/>
+        <schema:funding rdf:resource="https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1"/>
     </owl:Ontology>
     
 
@@ -34,6 +46,13 @@
     
 
 
+    <!-- http://purl.org/dc/terms/contributor -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
     <!-- http://purl.org/dc/terms/created -->
 
 
@@ -41,10 +60,24 @@
     
 
 
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
     <!-- http://purl.org/dc/terms/license -->
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/publisher -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
     
 
 
@@ -73,6 +106,69 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#broadMatch -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#broadMatch"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#closeMatch -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#relatedMatch -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#relatedMatch"/>
+    
+
+
+    <!-- https://schema.org/affiliation -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/affiliation"/>
+    
+
+
+    <!-- https://schema.org/codeRepository -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/codeRepository"/>
+    
+
+
+    <!-- https://schema.org/email -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/email"/>
+    
+
+
+    <!-- https://schema.org/funder -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/funder"/>
+    
+
+
+    <!-- https://schema.org/funding -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/funding"/>
+    
+
+
+    <!-- https://schema.org/name -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/name"/>
     
 
 
@@ -5056,6 +5152,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#Level"/>
         <rdfs:comment xml:lang="en">Relates a stop location to the level of a passenger facility on which it is situated.</rdfs:comment>
         <rdfs:label xml:lang="en">has level</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/level"/>
     </owl:ObjectProperty>
     
 
@@ -5096,6 +5193,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopLocation"/>
         <rdfs:comment xml:lang="en">Relates a stop location to its parent location within the hierarchy of passenger facilities. The parent may be a station or platform, depending on the type of stop location.</rdfs:comment>
         <rdfs:label xml:lang="en">has parent station</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/parentStation"/>
     </owl:ObjectProperty>
     
 
@@ -5109,6 +5207,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">Relates a trip to the route on which it operates.</rdfs:comment>
         <rdfs:label xml:lang="en">has route</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/route"/>
     </owl:ObjectProperty>
     
 
@@ -5123,6 +5222,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#Service"/>
         <rdfs:comment xml:lang="en">Relates a trip to the service defining the dates on which the trip operates.</rdfs:comment>
         <rdfs:label xml:lang="en">has service</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/service"/>
     </owl:ObjectProperty>
     
 
@@ -5137,6 +5237,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#Shape"/>
         <rdfs:comment xml:lang="en">Relates a trip to the geometric shape representing the physical path travelled by the vehicle.</rdfs:comment>
         <rdfs:label xml:lang="en">has shape</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/shape"/>
     </owl:ObjectProperty>
     
 
@@ -5151,6 +5252,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopLocation"/>
         <rdfs:comment xml:lang="en">Relates a stop time record to the stop location at which the associated passenger service event occurs.</rdfs:comment>
         <rdfs:label xml:lang="en">has stop location</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/stop"/>
     </owl:ObjectProperty>
     
 
@@ -5165,6 +5267,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#Trip"/>
         <rdfs:comment xml:lang="en">Relates a stop time record to the trip on which the associated arrival, departure, or passenger service event occurs.</rdfs:comment>
         <rdfs:label xml:lang="en">has trip</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/trip"/>
     </owl:ObjectProperty>
     
 
@@ -5276,6 +5379,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#Agency"/>
         <rdfs:comment xml:lang="en">Relates a route to the transit agency responsible for operating the service.</rdfs:comment>
         <rdfs:label xml:lang="en">operated by</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/agency"/>
     </owl:ObjectProperty>
     
 
@@ -5356,6 +5460,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#url"/>
         <rdfs:comment xml:lang="en">URL of a web page where a rider can purchase tickets or other fare instruments for that agency, or a web page containing information about that agency&apos;s fares.</rdfs:comment>
         <rdfs:label xml:lang="en">agency fare URL</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/fareUrl"/>
     </owl:DatatypeProperty>
     
 
@@ -5369,6 +5474,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#id"/>
         <rdfs:comment xml:lang="en">Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This ontology uses the term &quot;agency&quot; in place of &quot;brand&quot;. A dataset may contain data from multiple agencies.</rdfs:comment>
         <rdfs:label xml:lang="en">agency ID</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/id"/>
     </owl:DatatypeProperty>
     
 
@@ -5382,6 +5488,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#language_code"/>
         <rdfs:comment xml:lang="en">Primary language used by this transit agency. Should be provided to help GTFS consumers choose capitalization rules and other language-specific settings for the dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">agency language</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/language"/>
     </owl:DatatypeProperty>
     
 
@@ -5395,6 +5502,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">Full name of the transit agency.</rdfs:comment>
         <rdfs:label xml:lang="en">agency name</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/name"/>
     </owl:DatatypeProperty>
     
 
@@ -5408,6 +5516,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#phone_number"/>
         <rdfs:comment xml:lang="en">A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency&apos;s service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet&apos;s &quot;503-238-RIDE&quot;) is permitted, but the field must not contain any other descriptive text.</rdfs:comment>
         <rdfs:label xml:lang="en">agency phone</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/phoneNumber"/>
     </owl:DatatypeProperty>
     
 
@@ -5421,6 +5530,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#timezone"/>
         <rdfs:comment xml:lang="en">Timezone where the transit agency is located. If multiple agencies are specified in the dataset, each must have the same agency_timezone.</rdfs:comment>
         <rdfs:label xml:lang="en">agency timezone</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/timezone"/>
     </owl:DatatypeProperty>
     
 
@@ -5434,6 +5544,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#url"/>
         <rdfs:comment xml:lang="en">URL of the transit agency.</rdfs:comment>
         <rdfs:label xml:lang="en">agency URL</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/url"/>
     </owl:DatatypeProperty>
     
 
@@ -5447,6 +5558,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#time"/>
         <rdfs:comment xml:lang="en">Scheduled arrival time of a vehicle at a stop location, expressed relative to the service day. Values may exceed 24:00:00 for arrivals occurring after midnight.</rdfs:comment>
         <rdfs:label xml:lang="en">arrival time</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/arrivalTime"/>
     </owl:DatatypeProperty>
     
 
@@ -5482,6 +5594,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates whether bicycles may be carried on a trip. A value of 0 indicates that no information is specified, 1 indicates that bicycles are allowed, and 2 indicates that bicycles are not allowed.</rdfs:comment>
         <rdfs:label xml:lang="en">bikes allowed</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/bikesAllowed"/>
     </owl:DatatypeProperty>
     
 
@@ -5620,6 +5733,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates whether passengers may alight from a vehicle at any point along a route or between consecutive scheduled stops. A value of 0 indicates continuous drop-off is available, 1 indicates it is unavailable, 2 indicates that coordination with the transit agency is required, and 3 indicates that coordination with the driver is required.</rdfs:comment>
         <rdfs:label xml:lang="en">continuous drop-off</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/continuousDropOff"/>
     </owl:DatatypeProperty>
     
 
@@ -5668,6 +5782,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates whether passengers may board a vehicle at any point along a route or between consecutive scheduled stops. A value of 0 indicates continuous pickup is available, 1 indicates it is unavailable, 2 indicates that coordination with the transit agency is required, and 3 indicates that coordination with the driver is required.</rdfs:comment>
         <rdfs:label xml:lang="en">continuous pickup</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/continuousPickup"/>
     </owl:DatatypeProperty>
     
 
@@ -5681,6 +5796,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#dateType"/>
         <rdfs:comment xml:lang="en">A specific date on which a service exception applies, expressed in the YYYYMMDD format.</rdfs:comment>
         <rdfs:label xml:lang="en">date</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/date"/>
     </owl:DatatypeProperty>
     
 
@@ -5694,6 +5810,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#time"/>
         <rdfs:comment xml:lang="en">Scheduled departure time of a vehicle from a stop location, expressed relative to the service day. Values may exceed 24:00:00 for departures occurring after midnight.</rdfs:comment>
         <rdfs:label xml:lang="en">departure time</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/departureTime"/>
     </owl:DatatypeProperty>
     
 
@@ -5723,6 +5840,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates the direction of travel for a trip. Permitted values are 0 and 1, representing two opposite or otherwise distinct directions of travel along a route.</rdfs:comment>
         <rdfs:label xml:lang="en">direction ID</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/direction"/>
     </owl:DatatypeProperty>
     
 
@@ -5764,6 +5882,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates the conditions under which passengers may alight from a vehicle at the associated stop. A value of 0 indicates regular drop-off, 1 indicates no drop-off, 2 indicates drop-off requiring coordination with the transit agency, and 3 indicates drop-off requiring coordination with the driver.</rdfs:comment>
         <rdfs:label xml:lang="en">drop-off type</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/dropOffType"/>
     </owl:DatatypeProperty>
     
 
@@ -5777,6 +5896,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#dateType"/>
         <rdfs:comment xml:lang="en">The final date of the period during which a calendar service&apos;s weekly operating schedule applies.</rdfs:comment>
         <rdfs:label xml:lang="en">end date</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/endDate"/>
     </owl:DatatypeProperty>
     
 
@@ -5819,6 +5939,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates whether a service is added or removed on a specified date. A value of 1 indicates that the service is added, while a value of 2 indicates that it is removed.</rdfs:comment>
         <rdfs:label xml:lang="en">exception type</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/exceptionType"/>
     </owl:DatatypeProperty>
     
 
@@ -5895,6 +6016,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Identifies the type of stop location. Permitted values are 0 for a stop or platform, 1 for a station, 2 for an entrance or exit, 3 for a generic node, and 4 for a boarding area.</rdfs:comment>
         <rdfs:label xml:lang="en">location type</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/locationType"/>
     </owl:DatatypeProperty>
     
 
@@ -5978,6 +6100,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates the conditions under which passengers may board a vehicle at the associated stop. A value of 0 indicates regular pickup, 1 indicates no pickup, 2 indicates pickup requiring coordination with the transit agency, and 3 indicates pickup requiring coordination with the driver.</rdfs:comment>
         <rdfs:label xml:lang="en">pickup type</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/pickupType"/>
     </owl:DatatypeProperty>
     
 
@@ -5991,6 +6114,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">A platform identifier used to distinguish a particular platform or boarding location within a station.</rdfs:comment>
         <rdfs:label xml:lang="en">platform code</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/platformCode"/>
     </owl:DatatypeProperty>
     
 
@@ -6004,6 +6128,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#color"/>
         <rdfs:comment xml:lang="en">A six-digit hexadecimal color used to represent the route in passenger-facing information and maps.</rdfs:comment>
         <rdfs:label xml:lang="en">route color</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/color"/>
     </owl:DatatypeProperty>
     
 
@@ -6017,6 +6142,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">A description of the route providing additional information not conveyed by its short or long name.</rdfs:comment>
         <rdfs:label xml:lang="en">route description</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/desc"/>
     </owl:DatatypeProperty>
     
 
@@ -6030,6 +6156,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#id"/>
         <rdfs:comment xml:lang="en">Identifies a route within a GTFS dataset. Each route is uniquely identified by its route ID.</rdfs:comment>
         <rdfs:label xml:lang="en">route ID</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/id"/>
     </owl:DatatypeProperty>
     
 
@@ -6043,6 +6170,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">The full name of a route, typically describing its destination, principal stops, or service corridor.</rdfs:comment>
         <rdfs:label xml:lang="en">route long name</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/longName"/>
     </owl:DatatypeProperty>
     
 
@@ -6056,6 +6184,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">A short name identifying a route to passengers, such as a route number or abbreviated service name.</rdfs:comment>
         <rdfs:label xml:lang="en">route short name</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/shortName"/>
     </owl:DatatypeProperty>
     
 
@@ -6069,6 +6198,7 @@
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
         <rdfs:comment xml:lang="en">A non-negative integer specifying the order in which routes should be presented to passengers. Routes with lower values should appear before routes with higher values.</rdfs:comment>
         <rdfs:label xml:lang="en">route sort order</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/sortOrder"/>
     </owl:DatatypeProperty>
     
 
@@ -6082,6 +6212,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#color"/>
         <rdfs:comment xml:lang="en">A six-digit hexadecimal color used for text displayed against the route color in passenger-facing information and maps.</rdfs:comment>
         <rdfs:label xml:lang="en">route text color</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/textColor"/>
     </owl:DatatypeProperty>
     
 
@@ -6159,6 +6290,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Identifies the type of transport used on a route. Permitted values are 0 for tram, 1 for subway, 2 for rail, 3 for bus, 4 for ferry, 5 for cable tram, 6 for aerial lift, 7 for funicular, 11 for trolleybus, and 12 for monorail.</rdfs:comment>
         <rdfs:label xml:lang="en">route type</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/routeType"/>
     </owl:DatatypeProperty>
     
 
@@ -6172,6 +6304,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#url"/>
         <rdfs:comment xml:lang="en">URL of a web page providing information about the route.</rdfs:comment>
         <rdfs:label xml:lang="en">route URL</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/url"/>
     </owl:DatatypeProperty>
     
 
@@ -6253,6 +6386,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#non_negative_float"/>
         <rdfs:comment xml:lang="en">The distance travelled along the associated trip shape from its starting point to the stop location. The units must be consistent with those used in the corresponding shape definition.</rdfs:comment>
         <rdfs:label xml:lang="en">shape distance traveled</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/distanceTraveled"/>
     </owl:DatatypeProperty>
     
 
@@ -6266,6 +6400,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#dateType"/>
         <rdfs:comment xml:lang="en">The first date of the period during which a calendar service&apos;s weekly operating schedule applies.</rdfs:comment>
         <rdfs:label xml:lang="en">start date</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/startDate"/>
     </owl:DatatypeProperty>
     
 
@@ -6321,6 +6456,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">A short text or number that identifies a stop location to passengers. This code may be used in passenger-facing information systems.</rdfs:comment>
         <rdfs:label xml:lang="en">stop code</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/code"/>
     </owl:DatatypeProperty>
     
 
@@ -6334,6 +6470,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">A description of the stop location that provides additional information not conveyed by its name.</rdfs:comment>
         <rdfs:label xml:lang="en">stop description</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/desc"/>
     </owl:DatatypeProperty>
     
 
@@ -6347,6 +6484,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">Text displayed on a vehicle or in passenger information systems identifying the destination or direction of travel from the associated stop.</rdfs:comment>
         <rdfs:label xml:lang="en">stop headsign</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/headsign"/>
     </owl:DatatypeProperty>
     
 
@@ -6360,6 +6498,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#id"/>
         <rdfs:comment xml:lang="en">Identifies a stop, station, entrance, exit, generic node, or boarding area within a GTFS dataset. Each stop location is uniquely identified by its stop ID.</rdfs:comment>
         <rdfs:label xml:lang="en">stop ID</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/id"/>
     </owl:DatatypeProperty>
     
 
@@ -6373,6 +6512,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#latitude"/>
         <rdfs:comment xml:lang="en">WGS84 latitude of the stop location in decimal degrees.</rdfs:comment>
         <rdfs:label xml:lang="en">stop latitude</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/latitude"/>
     </owl:DatatypeProperty>
     
 
@@ -6386,6 +6526,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#longitude"/>
         <rdfs:comment xml:lang="en">WGS84 longitude of the stop location in decimal degrees.</rdfs:comment>
         <rdfs:label xml:lang="en">stop longitude</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/longitude"/>
     </owl:DatatypeProperty>
     
 
@@ -6399,6 +6540,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">Name of the stop location as displayed to passengers.</rdfs:comment>
         <rdfs:label xml:lang="en">stop name</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/name"/>
     </owl:DatatypeProperty>
     
 
@@ -6412,6 +6554,7 @@
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
         <rdfs:comment xml:lang="en">A non-negative integer specifying the order of a stop time record within a trip. Values must increase along the trip but need not be consecutive.</rdfs:comment>
         <rdfs:label xml:lang="en">stop sequence</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/stopSequence"/>
     </owl:DatatypeProperty>
     
 
@@ -6425,6 +6568,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#timezone"/>
         <rdfs:comment xml:lang="en">Timezone of the stop location, expressed using a timezone identifier from the IANA time zone database.</rdfs:comment>
         <rdfs:label xml:lang="en">stop timezone</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/timezone"/>
     </owl:DatatypeProperty>
     
 
@@ -6438,6 +6582,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#url"/>
         <rdfs:comment xml:lang="en">URL of a web page providing information about the stop location.</rdfs:comment>
         <rdfs:label xml:lang="en">stop URL</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/url"/>
     </owl:DatatypeProperty>
     
 
@@ -6525,6 +6670,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates whether the arrival and departure times at a stop are exact or approximate. A value of 0 indicates approximate times, while a value of 1 indicates exact times.</rdfs:comment>
         <rdfs:label xml:lang="en">timepoint</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/timepoint"/>
     </owl:DatatypeProperty>
     
 
@@ -6538,6 +6684,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">Text displayed on a vehicle or in passenger information systems identifying the trip&apos;s destination or direction of travel.</rdfs:comment>
         <rdfs:label xml:lang="en">trip headsign</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/headsign"/>
     </owl:DatatypeProperty>
     
 
@@ -6551,6 +6698,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#id"/>
         <rdfs:comment xml:lang="en">Identifies a trip within a GTFS dataset. Each trip is uniquely identified by its trip ID.</rdfs:comment>
         <rdfs:label xml:lang="en">trip ID</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/id"/>
     </owl:DatatypeProperty>
     
 
@@ -6564,6 +6712,7 @@
         <rdfs:range rdf:resource="https://transit.ac.uk/ontologies/gtfs#text"/>
         <rdfs:comment xml:lang="en">A short name identifying a trip to passengers, such as a train number or other service designation.</rdfs:comment>
         <rdfs:label xml:lang="en">trip short name</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/shortName"/>
     </owl:DatatypeProperty>
     
 
@@ -6670,6 +6819,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates whether a trip accommodates passengers using wheelchairs. A value of 0 indicates that no accessibility information is specified, 1 indicates that the trip is wheelchair accessible, and 2 indicates that it is not wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">wheelchair accessible</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/wheelchairAccessible"/>
     </owl:DatatypeProperty>
     
 
@@ -6705,6 +6855,7 @@
         </rdfs:range>
         <rdfs:comment xml:lang="en">Indicates the wheelchair accessibility of a stop location. A value of 0 indicates that no accessibility information is specified, 1 indicates accessibility, and 2 indicates inaccessibility.</rdfs:comment>
         <rdfs:label xml:lang="en">wheelchair boarding</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/wheelchairAccessible"/>
     </owl:DatatypeProperty>
     
 
@@ -6753,6 +6904,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#RemovedService"/>
         <rdfs:comment xml:lang="en">A calendar date service with an exception type value of 1, indicating that the service operates on the specified date as an addition to its regular schedule.</rdfs:comment>
         <rdfs:label xml:lang="en">Added Service</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/exceptionType"/>
     </owl:Class>
     
 
@@ -6775,6 +6927,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 6, representing an aerial cable transport service, such as a gondola or cable car.</rdfs:comment>
         <rdfs:label xml:lang="en">Aerial Lift Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/CableCar"/>
     </owl:Class>
     
 
@@ -6843,6 +6996,7 @@
         </owl:hasKey>
         <rdfs:comment xml:lang="en">An organisation responsible for planning, operating, or managing one or more public transport services.</rdfs:comment>
         <rdfs:label xml:lang="en">Agency</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Agency"/>
     </owl:Class>
     
 
@@ -6865,6 +7019,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a drop-off type value of 2, indicating that passenger drop-off requires prior coordination with the transit agency.</rdfs:comment>
         <rdfs:label xml:lang="en">Agency Coordinated Drop-Off Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustPhone"/>
     </owl:Class>
     
 
@@ -6887,6 +7042,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a pickup type value of 2, indicating that passenger pickup requires prior coordination with the transit agency.</rdfs:comment>
         <rdfs:label xml:lang="en">Agency Coordinated Pickup Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustPhone"/>
     </owl:Class>
     
 
@@ -6920,6 +7076,7 @@
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger drop-off requires prior coordination with the transit agency, identified by a continuous drop-off value of 2.</rdfs:comment>
         <rdfs:label xml:lang="en">Agency Coordination Required for Drop-Off</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustPhoneForContinuous"/>
     </owl:Class>
     
 
@@ -6953,6 +7110,7 @@
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger pickup requires prior coordination with the transit agency, identified by a continuous pickup value of 2.</rdfs:comment>
         <rdfs:label xml:lang="en">Agency Coordination Required for Pickup</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustPhoneForContinuous"/>
     </owl:Class>
     
 
@@ -7022,6 +7180,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#ExactStopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a timepoint value of 0, indicating that its arrival and departure times are approximate.</rdfs:comment>
         <rdfs:label xml:lang="en">Approximate Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/timepoint"/>
     </owl:Class>
     
 
@@ -7045,6 +7204,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip"/>
         <rdfs:comment xml:lang="en">A trip with a bikes allowed value of 1, indicating that bicycles may be carried on the service.</rdfs:comment>
         <rdfs:label xml:lang="en">Bicycle Accessible Trip</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/bikesAllowed"/>
     </owl:Class>
     
 
@@ -7067,6 +7227,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Trip"/>
         <rdfs:comment xml:lang="en">A trip with a bikes allowed value of 2, indicating that bicycles may not be carried on the service.</rdfs:comment>
         <rdfs:label xml:lang="en">Bicycle Inaccessible Trip</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/bikesAllowed"/>
     </owl:Class>
     
 
@@ -7093,6 +7254,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopLocation"/>
         <rdfs:comment xml:lang="en">A child stop location identified by a location type of 4. It represents a specific area within a platform where passengers may board or alight, and must have a platform as its parent.</rdfs:comment>
         <rdfs:label xml:lang="en">Boarding Area</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/BoardingArea"/>
     </owl:Class>
     
 
@@ -7104,6 +7266,7 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <rdfs:comment xml:lang="en">A set of constraints and requirements governing how transport services may be reserved, requested, or booked.</rdfs:comment>
         <rdfs:label xml:lang="en">Booking Rule</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/ServiceRule"/>
     </owl:Class>
     
 
@@ -7126,6 +7289,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 3, representing a road-based bus service.</rdfs:comment>
         <rdfs:label xml:lang="en">Bus Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Bus"/>
     </owl:Class>
     
 
@@ -7148,6 +7312,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 5, representing a street-level rail service propelled by a cable mechanism.</rdfs:comment>
         <rdfs:label xml:lang="en">Cable Tram Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/CableTram"/>
     </owl:Class>
     
 
@@ -7191,6 +7356,7 @@
         </owl:hasKey>
         <rdfs:comment xml:lang="en">A service definition or exception that applies to one or more specific dates.</rdfs:comment>
         <rdfs:label xml:lang="en">Calendar Date Service</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/CalendarDateRule"/>
     </owl:Class>
     
 
@@ -7274,6 +7440,7 @@
         </owl:hasKey>
         <rdfs:comment xml:lang="en">A regularly recurring service defined by a pattern of operation across days of the week within a specified date range.</rdfs:comment>
         <rdfs:label xml:lang="en">Calendar Service</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/CalendarRule"/>
     </owl:Class>
     
 
@@ -7342,6 +7509,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation"/>
         <rdfs:comment xml:lang="en">A stop location that has exactly one parent location, identified through the hasParentStation property.</rdfs:comment>
         <rdfs:label xml:lang="en">Child Stop Location</rdfs:label>
+        <skos:broadMatch rdf:resource="http://vocab.org/transit/terms/Location"/>
     </owl:Class>
     
 
@@ -7369,6 +7537,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#RecordWithDropOffInformation"/>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger drop-off is available, identified by a continuous drop-off value of 0.</rdfs:comment>
         <rdfs:label xml:lang="en">Continuous Drop-Off Available</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/ContinuousAvailable"/>
     </owl:Class>
     
 
@@ -7404,6 +7573,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#RecordWithDropOffInformation"/>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger drop-off is unavailable, identified by a continuous drop-off value of 1 or the absence of a continuous drop-off value.</rdfs:comment>
         <rdfs:label xml:lang="en">Continuous Drop-Off Unavailable</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/ContinuousNotAvailable"/>
     </owl:Class>
     
 
@@ -7431,6 +7601,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"/>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger pickup is available, identified by a continuous pickup value of 0.</rdfs:comment>
         <rdfs:label xml:lang="en">Continuous Pickup Available</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/ContinuousAvailable"/>
     </owl:Class>
     
 
@@ -7466,6 +7637,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"/>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger pickup is unavailable, identified by a continuous pickup value of 1 or the absence of a continuous pickup value.</rdfs:comment>
         <rdfs:label xml:lang="en">Continuous Pickup Unavailable</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/ContinuousNotAvailable"/>
     </owl:Class>
     
 
@@ -7488,6 +7660,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a drop-off type value of 3, indicating that passenger drop-off requires coordination with the vehicle driver.</rdfs:comment>
         <rdfs:label xml:lang="en">Driver Coordinated Drop-Off Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustCoordinateWithDriver"/>
     </owl:Class>
     
 
@@ -7510,6 +7683,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a pickup type value of 3, indicating that passenger pickup requires coordination with the vehicle driver.</rdfs:comment>
         <rdfs:label xml:lang="en">Driver Coordinated Pickup Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustCoordinateWithDriver"/>
     </owl:Class>
     
 
@@ -7537,6 +7711,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#RecordWithDropOffInformation"/>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger drop-off requires coordination with the vehicle driver, identified by a continuous drop-off value of 3.</rdfs:comment>
         <rdfs:label xml:lang="en">Driver Coordination Required for Drop-Off</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous"/>
     </owl:Class>
     
 
@@ -7564,6 +7739,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation"/>
         <rdfs:comment xml:lang="en">A route or stop time record indicating that continuous passenger pickup requires coordination with the vehicle driver, identified by a continuous pickup value of 3.</rdfs:comment>
         <rdfs:label xml:lang="en">Driver Coordination Required for Pickup</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous"/>
     </owl:Class>
     
 
@@ -7607,6 +7783,7 @@
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A child stop location identified by a location type of 2. It represents a point through which passengers enter or leave a station and must have a station as its parent.</rdfs:comment>
         <rdfs:label xml:lang="en">Entrance or Exit</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/StationEntrance"/>
     </owl:Class>
     
 
@@ -7629,6 +7806,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a timepoint value of 1, indicating that its arrival and departure times are considered exact.</rdfs:comment>
         <rdfs:label xml:lang="en">Exact Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/timepoint"/>
     </owl:Class>
     
 
@@ -7651,6 +7829,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 4, representing a passenger ferry service operating on water.</rdfs:comment>
         <rdfs:label xml:lang="en">Ferry Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Ferry"/>
     </owl:Class>
     
 
@@ -7695,6 +7874,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 7, representing a cable-operated railway designed to transport passengers along a steep incline.</rdfs:comment>
         <rdfs:label xml:lang="en">Funicular Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Funicular"/>
     </owl:Class>
     
 
@@ -7721,6 +7901,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopLocation"/>
         <rdfs:comment xml:lang="en">A child stop location identified by a location type of 3. It represents a point within a station used to describe passenger movement through the facility.</rdfs:comment>
         <rdfs:label xml:lang="en">Generic Node</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/GenericNode"/>
     </owl:Class>
     
 
@@ -7732,6 +7913,7 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <rdfs:comment xml:lang="en">A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure.</rdfs:comment>
         <rdfs:label xml:lang="en">Level</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Level"/>
     </owl:Class>
     
 
@@ -7743,6 +7925,7 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <rdfs:comment xml:lang="en">A geographical place, area, or point of interest relevant to transport operations or passenger movements.</rdfs:comment>
         <rdfs:label xml:lang="en">Location</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Location"/>
     </owl:Class>
     
 
@@ -7754,6 +7937,7 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <rdfs:comment xml:lang="en">A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes.</rdfs:comment>
         <rdfs:label xml:lang="en">Location Group</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Location"/>
     </owl:Class>
     
 
@@ -7798,6 +7982,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 12, representing a passenger transport service operating on a single rail or guideway.</rdfs:comment>
         <rdfs:label xml:lang="en">Monorail Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Monorail"/>
     </owl:Class>
     
 
@@ -7820,6 +8005,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a drop-off type value of 1, indicating that passenger drop-off is not available.</rdfs:comment>
         <rdfs:label xml:lang="en">No Drop-Off Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/NotAvailable"/>
     </owl:Class>
     
 
@@ -7842,6 +8028,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a pickup type value of 1, indicating that passenger pickup is not available.</rdfs:comment>
         <rdfs:label xml:lang="en">No Pickup Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/NotAvailable"/>
     </owl:Class>
     
 
@@ -7853,6 +8040,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopLocation"/>
         <rdfs:comment xml:lang="en">A stop location that acts as the parent of another stop location within the hierarchy of passenger facilities.</rdfs:comment>
         <rdfs:label xml:lang="en">Parent Stop Location</rdfs:label>
+        <skos:broadMatch rdf:resource="http://vocab.org/transit/terms/Location"/>
     </owl:Class>
     
 
@@ -7875,6 +8063,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopLocation"/>
         <rdfs:comment xml:lang="en">A stop location that has no parent location, as defined by the absence of a hasParentStation relationship.</rdfs:comment>
         <rdfs:label xml:lang="en">Parentless Stop Location</rdfs:label>
+        <skos:broadMatch rdf:resource="http://vocab.org/transit/terms/Location"/>
     </owl:Class>
     
 
@@ -7898,6 +8087,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"/>
         <rdfs:comment xml:lang="en">A stop or platform that has exactly one parent location, which must be a station. It represents a passenger boarding or alighting location within a station.</rdfs:comment>
         <rdfs:label xml:lang="en">Platform</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Platform"/>
     </owl:Class>
     
 
@@ -7920,6 +8110,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 2, representing a railway service, including intercity or long-distance passenger rail.</rdfs:comment>
         <rdfs:label xml:lang="en">Rail Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Rail"/>
     </owl:Class>
     
 
@@ -7998,6 +8189,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a drop-off type value of 0, indicating that regular passenger drop-off is available.</rdfs:comment>
         <rdfs:label xml:lang="en">Regular Drop-Off Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Regular"/>
     </owl:Class>
     
 
@@ -8020,6 +8212,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopTime"/>
         <rdfs:comment xml:lang="en">A stop time record with a pickup type value of 0, indicating that regular passenger pickup is available.</rdfs:comment>
         <rdfs:label xml:lang="en">Regular Pickup Stop Time</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Regular"/>
     </owl:Class>
     
 
@@ -8042,6 +8235,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#CalendarDateService"/>
         <rdfs:comment xml:lang="en">A calendar date service with an exception type value of 2, indicating that the service does not operate on the specified date as an exception to its regular schedule.</rdfs:comment>
         <rdfs:label xml:lang="en">Removed Service</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/exceptionType"/>
     </owl:Class>
     
 
@@ -8140,6 +8334,7 @@
         </owl:hasKey>
         <rdfs:comment xml:lang="en">A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity.</rdfs:comment>
         <rdfs:label xml:lang="en">Route</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Route"/>
     </owl:Class>
     
 
@@ -8226,6 +8421,7 @@
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A specification of the dates and times on which transport operations are available to passengers.</rdfs:comment>
         <rdfs:label xml:lang="en">Service</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Service"/>
     </owl:Class>
     
 
@@ -8237,6 +8433,7 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <rdfs:comment xml:lang="en">A geometric representation of the physical path travelled by a transport service.</rdfs:comment>
         <rdfs:label xml:lang="en">Shape</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Shape"/>
     </owl:Class>
     
 
@@ -8276,6 +8473,7 @@
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A parentless stop location identified by a location type of 1. It represents a passenger facility containing one or more stops, platforms, entrances, exits, or other associated locations.</rdfs:comment>
         <rdfs:label xml:lang="en">Station</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Station"/>
     </owl:Class>
     
 
@@ -8318,6 +8516,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopOrPlatform"/>
         <rdfs:comment xml:lang="en">A stop or platform that has no parent location. It represents an independent passenger boarding or alighting location.</rdfs:comment>
         <rdfs:label xml:lang="en">Stop</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Stop"/>
     </owl:Class>
     
 
@@ -8428,6 +8627,8 @@
         </owl:hasKey>
         <rdfs:comment xml:lang="en">A passenger access point where travellers may board, alight, or transfer between transport services.</rdfs:comment>
         <rdfs:label xml:lang="en">Stop Location</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Location"/>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Stop"/>
     </owl:Class>
     
 
@@ -8475,6 +8676,7 @@
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">A stop location representing either a stop or a platform. It is identified by a location type of 0 or by the absence of a location type value, and must have a name, latitude, and longitude.</rdfs:comment>
         <rdfs:label xml:lang="en">Stop or Platform</rdfs:label>
+        <skos:broadMatch rdf:resource="http://vocab.org/transit/terms/Location"/>
     </owl:Class>
     
 
@@ -8598,6 +8800,7 @@
         </owl:hasKey>
         <rdfs:comment xml:lang="en">A scheduled or observed event representing a trip&apos;s arrival at, departure from, or passage through a stop.</rdfs:comment>
         <rdfs:label xml:lang="en">Stop Time</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/StopTime"/>
     </owl:Class>
     
 
@@ -8642,6 +8845,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 1, representing a subway, metro, or other urban rapid transit service.</rdfs:comment>
         <rdfs:label xml:lang="en">Subway Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Subway"/>
     </owl:Class>
     
 
@@ -8708,6 +8912,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 0, representing a tram, streetcar, or light rail service operating primarily on tracks within an urban environment.</rdfs:comment>
         <rdfs:label xml:lang="en">Tram Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/LightRail"/>
     </owl:Class>
     
 
@@ -8788,6 +8993,7 @@
         </owl:hasKey>
         <rdfs:comment xml:lang="en">A specific vehicle journey that operates according to a defined route and service schedule.</rdfs:comment>
         <rdfs:label xml:lang="en">Trip</rdfs:label>
+        <skos:closeMatch rdf:resource="http://vocab.org/transit/terms/Trip"/>
     </owl:Class>
     
 
@@ -8811,6 +9017,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#TripInDirectionB"/>
         <rdfs:comment xml:lang="en">A trip identified by a direction ID of 0, representing one of the two directions of travel associated with a route.</rdfs:comment>
         <rdfs:label xml:lang="en">Trip in Direction A</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/direction"/>
     </owl:Class>
     
 
@@ -8833,6 +9040,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Trip"/>
         <rdfs:comment xml:lang="en">A trip identified by a direction ID of 1, representing the alternative direction of travel associated with a route.</rdfs:comment>
         <rdfs:label xml:lang="en">Trip in Direction B</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/direction"/>
     </owl:Class>
     
 
@@ -8855,6 +9063,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#Route"/>
         <rdfs:comment xml:lang="en">A route identified by a route type of 11, representing an electrically powered bus service that draws power from overhead wires.</rdfs:comment>
         <rdfs:label xml:lang="en">Trolleybus Route</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/Trolleybus"/>
     </owl:Class>
     
 
@@ -8922,6 +9131,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit"/>
         <rdfs:comment xml:lang="en">An entrance or exit with a wheelchair boarding value of 1, indicating that it is wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Accessible Entrance or Exit</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/WheelchairAccessible"/>
     </owl:Class>
     
 
@@ -8945,6 +9155,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop"/>
         <rdfs:comment xml:lang="en">A parentless stop location with a wheelchair boarding value of 1, indicating that it is wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Accessible Parentless Stop</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/WheelchairAccessible"/>
     </owl:Class>
     
 
@@ -8968,6 +9179,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform"/>
         <rdfs:comment xml:lang="en">A platform with a wheelchair boarding value of 1, indicating that it is wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Accessible Platform</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/WheelchairAccessible"/>
     </owl:Class>
     
 
@@ -8980,6 +9192,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation"/>
         <rdfs:comment xml:lang="en">A stop location classified as wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Accessible Stop Location</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/WheelchairAccessible"/>
     </owl:Class>
     
 
@@ -9003,6 +9216,7 @@
         <owl:disjointWith rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip"/>
         <rdfs:comment xml:lang="en">A trip with a wheelchair accessibility value of 1, indicating that passengers using wheelchairs can be accommodated.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Accessible Trip</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/WheelchairAccessible"/>
     </owl:Class>
     
 
@@ -9025,6 +9239,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation"/>
         <rdfs:comment xml:lang="en">An entrance or exit with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Inaccessible Entrance or Exit</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/NotWheelchairAccessible"/>
     </owl:Class>
     
 
@@ -9047,6 +9262,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation"/>
         <rdfs:comment xml:lang="en">A parentless stop location with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Inaccessible Parentless Stop</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/NotWheelchairAccessible"/>
     </owl:Class>
     
 
@@ -9069,6 +9285,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation"/>
         <rdfs:comment xml:lang="en">A platform with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Inaccessible Platform</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/NotWheelchairAccessible"/>
     </owl:Class>
     
 
@@ -9080,6 +9297,7 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#StopLocation"/>
         <rdfs:comment xml:lang="en">A stop location classified as wheelchair inaccessible.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Inaccessible Stop Location</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/NotWheelchairAccessible"/>
     </owl:Class>
     
 
@@ -9102,7 +9320,46 @@
         <rdfs:subClassOf rdf:resource="https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation"/>
         <rdfs:comment xml:lang="en">A trip with a wheelchair accessibility value of 2, indicating that passengers using wheelchairs cannot be accommodated.</rdfs:comment>
         <rdfs:label xml:lang="en">Wheelchair Inaccessible Trip</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://vocab.org/transit/terms/NotWheelchairAccessible"/>
     </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description rdf:about="https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1">
+        <schema:name xml:lang="en">TransiT – Digital Twinning Research Hub for Decarbonising Transport</schema:name>
+        <schema:name xml:lang="en">gtfs-bench</schema:name>
+        <schema:name xml:lang="en">linked-gtfs</schema:name>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://orcid.org/0000-0002-1854-3578">
+        <schema:affiliation xml:lang="en">University of Glasgow</schema:affiliation>
+        <schema:email>joseph.preece@glasgow.ac.uk</schema:email>
+        <schema:name xml:lang="en">Joseph D. Preece</schema:name>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://orcid.org/0000-0003-1243-938X">
+        <schema:affiliation xml:lang="en">University of Glasgow</schema:affiliation>
+        <schema:email>paul.harvey@glasgow.ac.uk</schema:email>
+        <schema:name xml:lang="en">Paul Harvey</schema:name>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://orcid.org/0000-0003-1960-6515">
+        <schema:affiliation xml:lang="en">University of Glasgow</schema:affiliation>
+        <schema:email>haoruo.zhao@glasgow.ac.uk</schema:email>
+        <schema:name xml:lang="en">Haoruo Zhao</schema:name>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://www.gla.ac.uk/">
+        <schema:name xml:lang="en">University of Glasgow</schema:name>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://www.ukri.org/councils/epsrc/">
+        <schema:name xml:lang="en">Engineering and Physical Sciences Research Council (EPSRC)</schema:name>
+    </rdf:Description>
     
 
 

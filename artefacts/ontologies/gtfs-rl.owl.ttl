@@ -3,12 +3,22 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+dcterms:abstract a owl:AnnotationProperty .
+
+dcterms:contributor a owl:AnnotationProperty .
+
 dcterms:created a owl:AnnotationProperty .
 
+dcterms:creator a owl:AnnotationProperty .
+
 dcterms:license a owl:AnnotationProperty .
+
+dcterms:publisher a owl:AnnotationProperty .
 
 dcterms:source a owl:AnnotationProperty .
 
@@ -18,11 +28,30 @@ vann:preferredNamespacePrefix a owl:AnnotationProperty .
 
 vann:preferredNamespaceUri a owl:AnnotationProperty .
 
+skos:broadMatch a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:relatedMatch a owl:AnnotationProperty .
+
+schema:affiliation a owl:AnnotationProperty .
+
+schema:codeRepository a owl:AnnotationProperty .
+
+schema:email a owl:AnnotationProperty .
+
+schema:funder a owl:AnnotationProperty .
+
+schema:funding a owl:AnnotationProperty .
+
+schema:name a owl:AnnotationProperty .
+
 :AddedService a owl:Class ;
     rdfs:label "Added Service"@en ;
     rdfs:comment "A calendar date service with an exception type value of 1, indicating that the service operates on the specified date as an addition to its regular schedule."@en ;
     rdfs:subClassOf :CalendarDateService ;
-    owl:disjointWith :RemovedService .
+    owl:disjointWith :RemovedService ;
+    skos:relatedMatch <http://vocab.org/transit/terms/exceptionType> .
 
 :AgencyWithCEMVSupport a owl:Class ;
     rdfs:label "Agency With cEMV Support"@en ;
@@ -40,7 +69,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "Bicycle Accessible Trip"@en ;
     rdfs:comment "A trip with a bikes allowed value of 1, indicating that bicycles may be carried on the service."@en ;
     rdfs:subClassOf :Trip ;
-    owl:disjointWith :BicycleInaccessibleTrip .
+    owl:disjointWith :BicycleInaccessibleTrip ;
+    skos:relatedMatch <http://vocab.org/transit/terms/bikesAllowed> .
 
 :CarAccessibleTrip a owl:Class ;
     rdfs:label "Car Accessible Trip"@en ;
@@ -52,7 +82,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "Exact Stop Time"@en ;
     rdfs:comment "A stop time record with a timepoint value of 1, indicating that its arrival and departure times are considered exact."@en ;
     rdfs:subClassOf :StopTime ;
-    owl:disjointWith :ApproximateStopTime .
+    owl:disjointWith :ApproximateStopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/timepoint> .
 
 :FridayService a owl:Class ;
     rdfs:label "Friday Service"@en ;
@@ -67,13 +98,15 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :ParentStopLocation a owl:Class ;
     rdfs:label "Parent Stop Location"@en ;
     rdfs:comment "A stop location that acts as the parent of another stop location within the hierarchy of passenger facilities."@en ;
-    rdfs:subClassOf :StopLocation .
+    rdfs:subClassOf :StopLocation ;
+    skos:broadMatch <http://vocab.org/transit/terms/Location> .
 
 :ParentlessStopLocation a owl:Class ;
     rdfs:label "Parentless Stop Location"@en ;
     rdfs:comment "A stop location that has no parent location, as defined by the absence of a hasParentStation relationship."@en ;
     rdfs:subClassOf :StopLocation ;
-    owl:disjointWith :ChildStopLocation .
+    owl:disjointWith :ChildStopLocation ;
+    skos:broadMatch <http://vocab.org/transit/terms/Location> .
 
 :RouteWithCEMVSupport a owl:Class ;
     rdfs:label "Route With cEMV Support"@en ;
@@ -107,7 +140,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "Trip in Direction A"@en ;
     rdfs:comment "A trip identified by a direction ID of 0, representing one of the two directions of travel associated with a route."@en ;
     rdfs:subClassOf :Trip ;
-    owl:disjointWith :TripInDirectionB .
+    owl:disjointWith :TripInDirectionB ;
+    skos:relatedMatch <http://vocab.org/transit/terms/direction> .
 
 :TuesdayService a owl:Class ;
     rdfs:label "Tuesday Service"@en ;
@@ -123,25 +157,29 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "Wheelchair Accessible Entrance or Exit"@en ;
     rdfs:comment "An entrance or exit with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en ;
     rdfs:subClassOf :WheelchairAccessibleStopLocation ;
-    owl:disjointWith :WheelchairInaccessibleEntranceOrExit .
+    owl:disjointWith :WheelchairInaccessibleEntranceOrExit ;
+    skos:relatedMatch <http://vocab.org/transit/terms/WheelchairAccessible> .
 
 :WheelchairAccessibleParentlessStop a owl:Class ;
     rdfs:label "Wheelchair Accessible Parentless Stop"@en ;
     rdfs:comment "A parentless stop location with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en ;
     rdfs:subClassOf :WheelchairAccessibleStopLocation ;
-    owl:disjointWith :WheelchairInaccessibleParentlessStop .
+    owl:disjointWith :WheelchairInaccessibleParentlessStop ;
+    skos:relatedMatch <http://vocab.org/transit/terms/WheelchairAccessible> .
 
 :WheelchairAccessiblePlatform a owl:Class ;
     rdfs:label "Wheelchair Accessible Platform"@en ;
     rdfs:comment "A platform with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en ;
     rdfs:subClassOf :WheelchairAccessibleStopLocation ;
-    owl:disjointWith :WheelchairInaccessiblePlatform .
+    owl:disjointWith :WheelchairInaccessiblePlatform ;
+    skos:relatedMatch <http://vocab.org/transit/terms/WheelchairAccessible> .
 
 :WheelchairAccessibleTrip a owl:Class ;
     rdfs:label "Wheelchair Accessible Trip"@en ;
     rdfs:comment "A trip with a wheelchair accessibility value of 1, indicating that passengers using wheelchairs can be accommodated."@en ;
     rdfs:subClassOf :RecordWithAccessibilityInformation ;
-    owl:disjointWith :WheelchairInaccessibleTrip .
+    owl:disjointWith :WheelchairInaccessibleTrip ;
+    skos:relatedMatch <http://vocab.org/transit/terms/WheelchairAccessible> .
 
 :agency_email a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -155,56 +193,64 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "agency fare URL"@en ;
     rdfs:comment "URL of a web page where a rider can purchase tickets or other fare instruments for that agency, or a web page containing information about that agency's fares."@en ;
     rdfs:domain :Agency ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/fareUrl> .
 
 :agency_lang a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "agency language"@en ;
     rdfs:comment "Primary language used by this transit agency. Should be provided to help GTFS consumers choose capitalization rules and other language-specific settings for the dataset."@en ;
     rdfs:domain :Agency ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/language> .
 
 :agency_name a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "agency name"@en ;
     rdfs:comment "Full name of the transit agency."@en ;
     rdfs:domain :Agency ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/name> .
 
 :agency_phone a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "agency phone"@en ;
     rdfs:comment "A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency's service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet's \"503-238-RIDE\") is permitted, but the field must not contain any other descriptive text."@en ;
     rdfs:domain :Agency ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/phoneNumber> .
 
 :agency_timezone a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "agency timezone"@en ;
     rdfs:comment "Timezone where the transit agency is located. If multiple agencies are specified in the dataset, each must have the same agency_timezone."@en ;
     rdfs:domain :Agency ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/timezone> .
 
 :agency_url a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "agency URL"@en ;
     rdfs:comment "URL of the transit agency."@en ;
     rdfs:domain :Agency ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/url> .
 
 :arrival_time a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "arrival time"@en ;
     rdfs:comment "Scheduled arrival time of a vehicle at a stop location, expressed relative to the service day. Values may exceed 24:00:00 for arrivals occurring after midnight."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/arrivalTime> .
 
 :bikes_allowed a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "bikes allowed"@en ;
     rdfs:comment "Indicates whether bicycles may be carried on a trip. A value of 0 indicates that no information is specified, 1 indicates that bicycles are allowed, and 2 indicates that bicycles are not allowed."@en ;
     rdfs:domain :Trip ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/bikesAllowed> .
 
 :block_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -230,27 +276,31 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
         owl:FunctionalProperty ;
     rdfs:label "continuous drop-off"@en ;
     rdfs:comment "Indicates whether passengers may alight from a vehicle at any point along a route or between consecutive scheduled stops. A value of 0 indicates continuous drop-off is available, 1 indicates it is unavailable, 2 indicates that coordination with the transit agency is required, and 3 indicates that coordination with the driver is required."@en ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/continuousDropOff> .
 
 :continuous_pickup a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "continuous pickup"@en ;
     rdfs:comment "Indicates whether passengers may board a vehicle at any point along a route or between consecutive scheduled stops. A value of 0 indicates continuous pickup is available, 1 indicates it is unavailable, 2 indicates that coordination with the transit agency is required, and 3 indicates that coordination with the driver is required."@en ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/continuousPickup> .
 
 :departure_time a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "departure time"@en ;
     rdfs:comment "Scheduled departure time of a vehicle from a stop location, expressed relative to the service day. Values may exceed 24:00:00 for departures occurring after midnight."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/departureTime> .
 
 :direction_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "direction ID"@en ;
     rdfs:comment "Indicates the direction of travel for a trip. Permitted values are 0 and 1, representing two opposite or otherwise distinct directions of travel along a route."@en ;
     rdfs:domain :Trip ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/direction> .
 
 :drop_off_booking_rule_id a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -264,14 +314,16 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "drop-off type"@en ;
     rdfs:comment "Indicates the conditions under which passengers may alight from a vehicle at the associated stop. A value of 0 indicates regular drop-off, 1 indicates no drop-off, 2 indicates drop-off requiring coordination with the transit agency, and 3 indicates drop-off requiring coordination with the driver."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/dropOffType> .
 
 :end_date a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "end date"@en ;
     rdfs:comment "The final date of the period during which a calendar service's weekly operating schedule applies."@en ;
     rdfs:domain :CalendarService ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/endDate> .
 
 :end_pickup_drop_off_window a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -285,7 +337,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "exception type"@en ;
     rdfs:comment "Indicates whether a service is added or removed on a specified date. A value of 1 indicates that the service is added, while a value of 2 indicates that it is removed."@en ;
     rdfs:domain :CalendarDateService ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/exceptionType> .
 
 :friday a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -299,7 +352,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "location type"@en ;
     rdfs:comment "Identifies the type of stop location. Permitted values are 0 for a stop or platform, 1 for a station, 2 for an entrance or exit, 3 for a generic node, and 4 for a boarding area."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/locationType> .
 
 :monday a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -327,14 +381,16 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "pickup type"@en ;
     rdfs:comment "Indicates the conditions under which passengers may board a vehicle at the associated stop. A value of 0 indicates regular pickup, 1 indicates no pickup, 2 indicates pickup requiring coordination with the transit agency, and 3 indicates pickup requiring coordination with the driver."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/pickupType> .
 
 :platform_code a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "platform code"@en ;
     rdfs:comment "A platform identifier used to distinguish a particular platform or boarding location within a station."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/platformCode> .
 
 :requiresCoordinationWithAgency a owl:ObjectProperty ;
     rdfs:label "requires coordination with agency"@en ;
@@ -346,56 +402,64 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "route color"@en ;
     rdfs:comment "A six-digit hexadecimal color used to represent the route in passenger-facing information and maps."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/color> .
 
 :route_desc a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "route description"@en ;
     rdfs:comment "A description of the route providing additional information not conveyed by its short or long name."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/desc> .
 
 :route_long_name a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "route long name"@en ;
     rdfs:comment "The full name of a route, typically describing its destination, principal stops, or service corridor."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/longName> .
 
 :route_short_name a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "route short name"@en ;
     rdfs:comment "A short name identifying a route to passengers, such as a route number or abbreviated service name."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/shortName> .
 
 :route_sort_order a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "route sort order"@en ;
     rdfs:comment "A non-negative integer specifying the order in which routes should be presented to passengers. Routes with lower values should appear before routes with higher values."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:nonNegativeInteger .
+    rdfs:range xsd:nonNegativeInteger ;
+    skos:closeMatch <http://vocab.org/transit/terms/sortOrder> .
 
 :route_text_color a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "route text color"@en ;
     rdfs:comment "A six-digit hexadecimal color used for text displayed against the route color in passenger-facing information and maps."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/textColor> .
 
 :route_type a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "route type"@en ;
     rdfs:comment "Identifies the type of transport used on a route. Permitted values are 0 for tram, 1 for subway, 2 for rail, 3 for bus, 4 for ferry, 5 for cable tram, 6 for aerial lift, 7 for funicular, 11 for trolleybus, and 12 for monorail."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/routeType> .
 
 :route_url a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "route URL"@en ;
     rdfs:comment "URL of a web page providing information about the route."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/url> .
 
 :safe_duration_factor a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -423,14 +487,16 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "shape distance traveled"@en ;
     rdfs:comment "The distance travelled along the associated trip shape from its starting point to the stop location. The units must be consistent with those used in the corresponding shape definition."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:double .
+    rdfs:range xsd:double ;
+    skos:closeMatch <http://vocab.org/transit/terms/distanceTraveled> .
 
 :start_date a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "start date"@en ;
     rdfs:comment "The first date of the period during which a calendar service's weekly operating schedule applies."@en ;
     rdfs:domain :CalendarService ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/startDate> .
 
 :start_pickup_drop_off_window a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -451,56 +517,64 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "stop code"@en ;
     rdfs:comment "A short text or number that identifies a stop location to passengers. This code may be used in passenger-facing information systems."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/code> .
 
 :stop_desc a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop description"@en ;
     rdfs:comment "A description of the stop location that provides additional information not conveyed by its name."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/desc> .
 
 :stop_headsign a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop headsign"@en ;
     rdfs:comment "Text displayed on a vehicle or in passenger information systems identifying the destination or direction of travel from the associated stop."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/headsign> .
 
 :stop_lat a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop latitude"@en ;
     rdfs:comment "WGS84 latitude of the stop location in decimal degrees."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:decimal ;
+    skos:closeMatch <http://vocab.org/transit/terms/latitude> .
 
 :stop_lon a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop longitude"@en ;
     rdfs:comment "WGS84 longitude of the stop location in decimal degrees."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:decimal ;
+    skos:closeMatch <http://vocab.org/transit/terms/longitude> .
 
 :stop_name a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop name"@en ;
     rdfs:comment "Name of the stop location as displayed to passengers."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/name> .
 
 :stop_timezone a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop timezone"@en ;
     rdfs:comment "Timezone of the stop location, expressed using a timezone identifier from the IANA time zone database."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/timezone> .
 
 :stop_url a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop URL"@en ;
     rdfs:comment "URL of a web page providing information about the stop location."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/url> .
 
 :sunday a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -521,21 +595,24 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "timepoint"@en ;
     rdfs:comment "Indicates whether the arrival and departure times at a stop are exact or approximate. A value of 0 indicates approximate times, while a value of 1 indicates exact times."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/timepoint> .
 
 :trip_headsign a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "trip headsign"@en ;
     rdfs:comment "Text displayed on a vehicle or in passenger information systems identifying the trip's destination or direction of travel."@en ;
     rdfs:domain :Trip ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/headsign> .
 
 :trip_short_name a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "trip short name"@en ;
     rdfs:comment "A short name identifying a trip to passengers, such as a train number or other service designation."@en ;
     rdfs:domain :Trip ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/shortName> .
 
 :tts_stop_name a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -563,14 +640,16 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "wheelchair accessible"@en ;
     rdfs:comment "Indicates whether a trip accommodates passengers using wheelchairs. A value of 0 indicates that no accessibility information is specified, 1 indicates that the trip is wheelchair accessible, and 2 indicates that it is not wheelchair accessible."@en ;
     rdfs:domain :Trip ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/wheelchairAccessible> .
 
 :wheelchair_boarding a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "wheelchair boarding"@en ;
     rdfs:comment "Indicates the wheelchair accessibility of a stop location. A value of 0 indicates that no accessibility information is specified, 1 indicates accessibility, and 2 indicates inaccessibility."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:integer ;
+    skos:relatedMatch <http://vocab.org/transit/terms/wheelchairAccessible> .
 
 :zone_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -579,66 +658,103 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:domain :StopLocation ;
     rdfs:range xsd:string .
 
+<https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1> schema:name "TransiT – Digital Twinning Research Hub for Decarbonising Transport"@en,
+        "gtfs-bench"@en,
+        "linked-gtfs"@en .
+
+<https://orcid.org/0000-0002-1854-3578> schema:affiliation "University of Glasgow"@en ;
+    schema:email "joseph.preece@glasgow.ac.uk" ;
+    schema:name "Joseph D. Preece"@en .
+
+<https://orcid.org/0000-0003-1243-938X> schema:affiliation "University of Glasgow"@en ;
+    schema:email "paul.harvey@glasgow.ac.uk" ;
+    schema:name "Paul Harvey"@en .
+
+<https://orcid.org/0000-0003-1960-6515> schema:affiliation "University of Glasgow"@en ;
+    schema:email "haoruo.zhao@glasgow.ac.uk" ;
+    schema:name "Haoruo Zhao"@en .
+
 <https://transit.ac.uk/ontologies/gtfs> a owl:Ontology ;
     rdfs:label "gtfs"@en ;
-    dcterms:created "2026-12-17"^^xsd:date ;
+    dcterms:abstract "The GTFS Application Ontology provides a formal, machine-readable representation of the General Transit Feed Specification (GTFS) using the Web Ontology Language (OWL). It models the principal entities, attributes, and relationships defined by GTFS, including transit agencies, routes, trips, stops, schedules, and service calendars. The ontology is available in both OWL 2 DL and OWL 2 RL profiles, supporting expressive semantic modelling and rule-based reasoning, respectively. It incorporates logical axioms and classification rules to facilitate the interpretation, validation, and enrichment of public transport data. Conceptual alignments with existing GTFS ontologies, including LinkedGTFS and GTFS-Bench, are provided through SKOS mapping properties to support interoperability while maintaining an independent ontology structure. Developed as part of the EPSRC-funded TransiT programme, the ontology provides a reusable semantic resource for representing, integrating, and querying public transport information." ;
+    dcterms:contributor <https://orcid.org/0000-0003-1243-938X>,
+        <https://orcid.org/0000-0003-1960-6515> ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    dcterms:creator <https://orcid.org/0000-0002-1854-3578> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0> ;
+    dcterms:publisher <https://www.gla.ac.uk/> ;
     dcterms:source <https://gtfs.org/documentation/overview/> ;
     dcterms:title "A GTFS Application Ontology" ;
     vann:preferredNamespacePrefix "gtfs" ;
     vann:preferredNamespaceUri <https://transit.ac.uk/ontologies/gtfs> ;
+    rdfs:seeAlso <https://github.com/OpenTransport/linked-gtfs/blob/fc12d51feed4a29cb83384b360de5df8c5c5a7db/gtfs.ttl>,
+        <https://github.com/oeg-upm/gtfs-bench/blob/7fcdaa7456ef506d9eb2d7354550d35eb0209932/ontology/gtfs.ttl> ;
+    owl:priorVersion <https://transit.ac.uk/ontologies/gtfs/0.3.0> ;
     owl:versionIRI <https://transit.ac.uk/ontologies/gtfs/0.4.0> ;
-    owl:versionInfo "0.4.0" .
+    owl:versionInfo "0.4.0" ;
+    schema:codeRepository <https://github.com/joedpreece/gtfs-ontology> ;
+    schema:funder <https://www.ukri.org/councils/epsrc/> ;
+    schema:funding <https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1> .
 
 :AerialLiftRoute a owl:Class ;
     rdfs:label "Aerial Lift Route"@en ;
     rdfs:comment "A route identified by a route type of 6, representing an aerial cable transport service, such as a gondola or cable car."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/CableCar> .
 
 :AgencyCoordinatedDropOffStopTime a owl:Class ;
     rdfs:label "Agency Coordinated Drop-Off Stop Time"@en ;
     rdfs:comment "A stop time record with a drop-off type value of 2, indicating that passenger drop-off requires prior coordination with the transit agency."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustPhone> .
 
 :AgencyCoordinatedPickupStopTime a owl:Class ;
     rdfs:label "Agency Coordinated Pickup Stop Time"@en ;
     rdfs:comment "A stop time record with a pickup type value of 2, indicating that passenger pickup requires prior coordination with the transit agency."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustPhone> .
 
 :AgencyCoordinationRequiredForDropOff a owl:Class ;
     rdfs:label "Agency Coordination Required for Drop-Off"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger drop-off requires prior coordination with the transit agency, identified by a continuous drop-off value of 2."@en ;
-    rdfs:subClassOf :RecordWithDropOffInformation .
+    rdfs:subClassOf :RecordWithDropOffInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustPhoneForContinuous> .
 
 :AgencyCoordinationRequiredForPickup a owl:Class ;
     rdfs:label "Agency Coordination Required for Pickup"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger pickup requires prior coordination with the transit agency, identified by a continuous pickup value of 2."@en ;
-    rdfs:subClassOf :RecordWithPickupInformation .
+    rdfs:subClassOf :RecordWithPickupInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustPhoneForContinuous> .
 
 :ApproximateStopTime a owl:Class ;
     rdfs:label "Approximate Stop Time"@en ;
     rdfs:comment "A stop time record with a timepoint value of 0, indicating that its arrival and departure times are approximate."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/timepoint> .
 
 :BicycleInaccessibleTrip a owl:Class ;
     rdfs:label "Bicycle Inaccessible Trip"@en ;
     rdfs:comment "A trip with a bikes allowed value of 2, indicating that bicycles may not be carried on the service."@en ;
-    rdfs:subClassOf :Trip .
+    rdfs:subClassOf :Trip ;
+    skos:relatedMatch <http://vocab.org/transit/terms/bikesAllowed> .
 
 :BoardingArea a owl:Class ;
     rdfs:label "Boarding Area"@en ;
     rdfs:comment "A child stop location identified by a location type of 4. It represents a specific area within a platform where passengers may board or alight, and must have a platform as its parent."@en ;
-    rdfs:subClassOf :StopLocation .
+    rdfs:subClassOf :StopLocation ;
+    skos:closeMatch <http://vocab.org/transit/terms/BoardingArea> .
 
 :BusRoute a owl:Class ;
     rdfs:label "Bus Route"@en ;
     rdfs:comment "A route identified by a route type of 3, representing a road-based bus service."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Bus> .
 
 :CableTramRoute a owl:Class ;
     rdfs:label "Cable Tram Route"@en ;
     rdfs:comment "A route identified by a route type of 5, representing a street-level rail service propelled by a cable mechanism."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/CableTram> .
 
 :CarInaccessibleTrip a owl:Class ;
     rdfs:label "Car Inaccessible Trip"@en ;
@@ -648,101 +764,121 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :ChildStopLocation a owl:Class ;
     rdfs:label "Child Stop Location"@en ;
     rdfs:comment "A stop location that has exactly one parent location, identified through the hasParentStation property."@en ;
-    rdfs:subClassOf :StopLocation .
+    rdfs:subClassOf :StopLocation ;
+    skos:broadMatch <http://vocab.org/transit/terms/Location> .
 
 :ContinuousDropOffAvailable a owl:Class ;
     rdfs:label "Continuous Drop-Off Available"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger drop-off is available, identified by a continuous drop-off value of 0."@en ;
-    rdfs:subClassOf :RecordWithDropOffInformation .
+    rdfs:subClassOf :RecordWithDropOffInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/ContinuousAvailable> .
 
 :ContinuousDropOffUnavailable a owl:Class ;
     rdfs:label "Continuous Drop-Off Unavailable"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger drop-off is unavailable, identified by a continuous drop-off value of 1 or the absence of a continuous drop-off value."@en ;
-    rdfs:subClassOf :RecordWithDropOffInformation .
+    rdfs:subClassOf :RecordWithDropOffInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/ContinuousNotAvailable> .
 
 :ContinuousPickupAvailable a owl:Class ;
     rdfs:label "Continuous Pickup Available"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger pickup is available, identified by a continuous pickup value of 0."@en ;
-    rdfs:subClassOf :RecordWithPickupInformation .
+    rdfs:subClassOf :RecordWithPickupInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/ContinuousAvailable> .
 
 :ContinuousPickupUnavailable a owl:Class ;
     rdfs:label "Continuous Pickup Unavailable"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger pickup is unavailable, identified by a continuous pickup value of 1 or the absence of a continuous pickup value."@en ;
-    rdfs:subClassOf :RecordWithPickupInformation .
+    rdfs:subClassOf :RecordWithPickupInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/ContinuousNotAvailable> .
 
 :DriverCoordinatedDropOffStopTime a owl:Class ;
     rdfs:label "Driver Coordinated Drop-Off Stop Time"@en ;
     rdfs:comment "A stop time record with a drop-off type value of 3, indicating that passenger drop-off requires coordination with the vehicle driver."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustCoordinateWithDriver> .
 
 :DriverCoordinatedPickupStopTime a owl:Class ;
     rdfs:label "Driver Coordinated Pickup Stop Time"@en ;
     rdfs:comment "A stop time record with a pickup type value of 3, indicating that passenger pickup requires coordination with the vehicle driver."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustCoordinateWithDriver> .
 
 :DriverCoordinationRequiredForDropOff a owl:Class ;
     rdfs:label "Driver Coordination Required for Drop-Off"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger drop-off requires coordination with the vehicle driver, identified by a continuous drop-off value of 3."@en ;
-    rdfs:subClassOf :RecordWithDropOffInformation .
+    rdfs:subClassOf :RecordWithDropOffInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous> .
 
 :DriverCoordinationRequiredForPickup a owl:Class ;
     rdfs:label "Driver Coordination Required for Pickup"@en ;
     rdfs:comment "A route or stop time record indicating that continuous passenger pickup requires coordination with the vehicle driver, identified by a continuous pickup value of 3."@en ;
-    rdfs:subClassOf :RecordWithPickupInformation .
+    rdfs:subClassOf :RecordWithPickupInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous> .
 
 :EntranceOrExit a owl:Class ;
     rdfs:label "Entrance or Exit"@en ;
-    rdfs:comment "A child stop location identified by a location type of 2. It represents a point through which passengers enter or leave a station and must have a station as its parent."@en .
+    rdfs:comment "A child stop location identified by a location type of 2. It represents a point through which passengers enter or leave a station and must have a station as its parent."@en ;
+    skos:closeMatch <http://vocab.org/transit/terms/StationEntrance> .
 
 :FerryRoute a owl:Class ;
     rdfs:label "Ferry Route"@en ;
     rdfs:comment "A route identified by a route type of 4, representing a passenger ferry service operating on water."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Ferry> .
 
 :FunicularRoute a owl:Class ;
     rdfs:label "Funicular Route"@en ;
     rdfs:comment "A route identified by a route type of 7, representing a cable-operated railway designed to transport passengers along a steep incline."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Funicular> .
 
 :GenericNode a owl:Class ;
     rdfs:label "Generic Node"@en ;
     rdfs:comment "A child stop location identified by a location type of 3. It represents a point within a station used to describe passenger movement through the facility."@en ;
-    rdfs:subClassOf :StopLocation .
+    rdfs:subClassOf :StopLocation ;
+    skos:closeMatch <http://vocab.org/transit/terms/GenericNode> .
 
 :MonorailRoute a owl:Class ;
     rdfs:label "Monorail Route"@en ;
     rdfs:comment "A route identified by a route type of 12, representing a passenger transport service operating on a single rail or guideway."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Monorail> .
 
 :NoDropOffStopTime a owl:Class ;
     rdfs:label "No Drop-Off Stop Time"@en ;
     rdfs:comment "A stop time record with a drop-off type value of 1, indicating that passenger drop-off is not available."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/NotAvailable> .
 
 :NoPickupStopTime a owl:Class ;
     rdfs:label "No Pickup Stop Time"@en ;
     rdfs:comment "A stop time record with a pickup type value of 1, indicating that passenger pickup is not available."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/NotAvailable> .
 
 :RailRoute a owl:Class ;
     rdfs:label "Rail Route"@en ;
     rdfs:comment "A route identified by a route type of 2, representing a railway service, including intercity or long-distance passenger rail."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Rail> .
 
 :RegularDropOffStopTime a owl:Class ;
     rdfs:label "Regular Drop-Off Stop Time"@en ;
     rdfs:comment "A stop time record with a drop-off type value of 0, indicating that regular passenger drop-off is available."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Regular> .
 
 :RegularPickupStopTime a owl:Class ;
     rdfs:label "Regular Pickup Stop Time"@en ;
     rdfs:comment "A stop time record with a pickup type value of 0, indicating that regular passenger pickup is available."@en ;
-    rdfs:subClassOf :StopTime .
+    rdfs:subClassOf :StopTime ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Regular> .
 
 :RemovedService a owl:Class ;
     rdfs:label "Removed Service"@en ;
     rdfs:comment "A calendar date service with an exception type value of 2, indicating that the service does not operate on the specified date as an exception to its regular schedule."@en ;
-    rdfs:subClassOf :CalendarDateService .
+    rdfs:subClassOf :CalendarDateService ;
+    skos:relatedMatch <http://vocab.org/transit/terms/exceptionType> .
 
 :RouteWithoutCEMVSupport a owl:Class ;
     rdfs:label "Route Without cEMV Support"@en ;
@@ -752,12 +888,14 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :Station a owl:Class ;
     rdfs:label "Station"@en ;
-    rdfs:comment "A parentless stop location identified by a location type of 1. It represents a passenger facility containing one or more stops, platforms, entrances, exits, or other associated locations."@en .
+    rdfs:comment "A parentless stop location identified by a location type of 1. It represents a passenger facility containing one or more stops, platforms, entrances, exits, or other associated locations."@en ;
+    skos:closeMatch <http://vocab.org/transit/terms/Station> .
 
 :Stop a owl:Class ;
     rdfs:label "Stop"@en ;
     rdfs:comment "A stop or platform that has no parent location. It represents an independent passenger boarding or alighting location."@en ;
-    rdfs:subClassOf :StopOrPlatform .
+    rdfs:subClassOf :StopOrPlatform ;
+    skos:closeMatch <http://vocab.org/transit/terms/Stop> .
 
 :StreetAccessiblePlatform a owl:Class ;
     rdfs:label "Street Accessible Platform"@en ;
@@ -767,56 +905,66 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :SubwayRoute a owl:Class ;
     rdfs:label "Subway Route"@en ;
     rdfs:comment "A route identified by a route type of 1, representing a subway, metro, or other urban rapid transit service."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Subway> .
 
 :TramRoute a owl:Class ;
     rdfs:label "Tram Route"@en ;
     rdfs:comment "A route identified by a route type of 0, representing a tram, streetcar, or light rail service operating primarily on tracks within an urban environment."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/LightRail> .
 
 :TripInDirectionB a owl:Class ;
     rdfs:label "Trip in Direction B"@en ;
     rdfs:comment "A trip identified by a direction ID of 1, representing the alternative direction of travel associated with a route."@en ;
-    rdfs:subClassOf :Trip .
+    rdfs:subClassOf :Trip ;
+    skos:relatedMatch <http://vocab.org/transit/terms/direction> .
 
 :TrolleybusRoute a owl:Class ;
     rdfs:label "Trolleybus Route"@en ;
     rdfs:comment "A route identified by a route type of 11, representing an electrically powered bus service that draws power from overhead wires."@en ;
-    rdfs:subClassOf :Route .
+    rdfs:subClassOf :Route ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Trolleybus> .
 
 :WheelchairInaccessibleEntranceOrExit a owl:Class ;
     rdfs:label "Wheelchair Inaccessible Entrance or Exit"@en ;
     rdfs:comment "An entrance or exit with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en ;
-    rdfs:subClassOf :WheelchairInaccessibleStopLocation .
+    rdfs:subClassOf :WheelchairInaccessibleStopLocation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 
 :WheelchairInaccessibleParentlessStop a owl:Class ;
     rdfs:label "Wheelchair Inaccessible Parentless Stop"@en ;
     rdfs:comment "A parentless stop location with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en ;
-    rdfs:subClassOf :WheelchairInaccessibleStopLocation .
+    rdfs:subClassOf :WheelchairInaccessibleStopLocation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 
 :WheelchairInaccessiblePlatform a owl:Class ;
     rdfs:label "Wheelchair Inaccessible Platform"@en ;
     rdfs:comment "A platform with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en ;
-    rdfs:subClassOf :WheelchairInaccessibleStopLocation .
+    rdfs:subClassOf :WheelchairInaccessibleStopLocation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 
 :WheelchairInaccessibleTrip a owl:Class ;
     rdfs:label "Wheelchair Inaccessible Trip"@en ;
     rdfs:comment "A trip with a wheelchair accessibility value of 2, indicating that passengers using wheelchairs cannot be accommodated."@en ;
-    rdfs:subClassOf :RecordWithAccessibilityInformation .
+    rdfs:subClassOf :RecordWithAccessibilityInformation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 
 :agency_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "agency ID"@en ;
     rdfs:comment "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This ontology uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en ;
     rdfs:domain :Agency ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/id> .
 
 :date a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "date"@en ;
     rdfs:comment "A specific date on which a service exception applies, expressed in the YYYYMMDD format."@en ;
     rdfs:domain :CalendarDateService ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/date> .
 
 :hasLevel a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -824,7 +972,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a stop location to the level of a passenger facility on which it is situated."@en ;
     rdfs:domain :StopLocation ;
     rdfs:range :Level ;
-    owl:inverseOf :isLevelOf .
+    owl:inverseOf :isLevelOf ;
+    skos:closeMatch <http://vocab.org/transit/terms/level> .
 
 :hasLocation a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -848,7 +997,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a stop location to its parent location within the hierarchy of passenger facilities. The parent may be a station or platform, depending on the type of stop location."@en ;
     rdfs:domain :StopLocation ;
     rdfs:range :StopLocation ;
-    owl:inverseOf :isParentStationOf .
+    owl:inverseOf :isParentStationOf ;
+    skos:closeMatch <http://vocab.org/transit/terms/parentStation> .
 
 :hasRoute a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -856,7 +1006,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a trip to the route on which it operates."@en ;
     rdfs:domain :Trip ;
     rdfs:range :Route ;
-    owl:inverseOf :isRouteOf .
+    owl:inverseOf :isRouteOf ;
+    skos:closeMatch <http://vocab.org/transit/terms/route> .
 
 :hasService a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -864,7 +1015,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a trip to the service defining the dates on which the trip operates."@en ;
     rdfs:domain :Trip ;
     rdfs:range :Service ;
-    owl:inverseOf :isServiceOf .
+    owl:inverseOf :isServiceOf ;
+    skos:closeMatch <http://vocab.org/transit/terms/service> .
 
 :hasShape a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -872,7 +1024,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a trip to the geometric shape representing the physical path travelled by the vehicle."@en ;
     rdfs:domain :Trip ;
     rdfs:range :Shape ;
-    owl:inverseOf :isShapeOf .
+    owl:inverseOf :isShapeOf ;
+    skos:closeMatch <http://vocab.org/transit/terms/shape> .
 
 :hasStopLocation a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -880,7 +1033,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a stop time record to the stop location at which the associated passenger service event occurs."@en ;
     rdfs:domain :StopTime ;
     rdfs:range :StopLocation ;
-    owl:inverseOf :isStopLocationOf .
+    owl:inverseOf :isStopLocationOf ;
+    skos:closeMatch <http://vocab.org/transit/terms/stop> .
 
 :isLevelOf a owl:ObjectProperty ;
     rdfs:label "is level of"@en ;
@@ -936,7 +1090,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a route to the transit agency responsible for operating the service."@en ;
     rdfs:domain :Route ;
     rdfs:range :Agency ;
-    owl:inverseOf :operatesRoute .
+    owl:inverseOf :operatesRoute ;
+    skos:closeMatch <http://vocab.org/transit/terms/agency> .
 
 :operatesRoute a owl:ObjectProperty ;
     rdfs:label "operates route"@en ;
@@ -948,40 +1103,51 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "route ID"@en ;
     rdfs:comment "Identifies a route within a GTFS dataset. Each route is uniquely identified by its route ID."@en ;
     rdfs:domain :Route ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/id> .
 
 :stop_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop ID"@en ;
     rdfs:comment "Identifies a stop, station, entrance, exit, generic node, or boarding area within a GTFS dataset. Each stop location is uniquely identified by its stop ID."@en ;
     rdfs:domain :StopLocation ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/id> .
 
 :stop_sequence a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "stop sequence"@en ;
     rdfs:comment "A non-negative integer specifying the order of a stop time record within a trip. Values must increase along the trip but need not be consecutive."@en ;
     rdfs:domain :StopTime ;
-    rdfs:range xsd:nonNegativeInteger .
+    rdfs:range xsd:nonNegativeInteger ;
+    skos:closeMatch <http://vocab.org/transit/terms/stopSequence> .
 
 :trip_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
     rdfs:label "trip ID"@en ;
     rdfs:comment "Identifies a trip within a GTFS dataset. Each trip is uniquely identified by its trip ID."@en ;
     rdfs:domain :Trip ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:string ;
+    skos:closeMatch <http://vocab.org/transit/terms/id> .
+
+<https://www.gla.ac.uk/> schema:name "University of Glasgow"@en .
+
+<https://www.ukri.org/councils/epsrc/> schema:name "Engineering and Physical Sciences Research Council (EPSRC)"@en .
 
 :Level a owl:Class ;
     rdfs:label "Level"@en ;
-    rdfs:comment "A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure."@en .
+    rdfs:comment "A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure."@en ;
+    skos:closeMatch <http://vocab.org/transit/terms/Level> .
 
 :Location a owl:Class ;
     rdfs:label "Location"@en ;
-    rdfs:comment "A geographical place, area, or point of interest relevant to transport operations or passenger movements."@en .
+    rdfs:comment "A geographical place, area, or point of interest relevant to transport operations or passenger movements."@en ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Location> .
 
 :LocationGroup a owl:Class ;
     rdfs:label "Location Group"@en ;
-    rdfs:comment "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."@en .
+    rdfs:comment "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."@en ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Location> .
 
 :RecordWithAccessibilityInformation a owl:Class ;
     rdfs:label "Record With Accessibility Information"@en ;
@@ -994,11 +1160,13 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :Shape a owl:Class ;
     rdfs:label "Shape"@en ;
-    rdfs:comment "A geometric representation of the physical path travelled by a transport service."@en .
+    rdfs:comment "A geometric representation of the physical path travelled by a transport service."@en ;
+    skos:closeMatch <http://vocab.org/transit/terms/Shape> .
 
 :StopOrPlatform a owl:Class ;
     rdfs:label "Stop or Platform"@en ;
-    rdfs:comment "A stop location representing either a stop or a platform. It is identified by a location type of 0 or by the absence of a location type value, and must have a name, latitude, and longitude."@en .
+    rdfs:comment "A stop location representing either a stop or a platform. It is identified by a location type of 0 or by the absence of a location type value, and must have a name, latitude, and longitude."@en ;
+    skos:broadMatch <http://vocab.org/transit/terms/Location> .
 
 :hasTrip a owl:FunctionalProperty,
         owl:ObjectProperty ;
@@ -1006,7 +1174,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:comment "Relates a stop time record to the trip on which the associated arrival, departure, or passenger service event occurs."@en ;
     rdfs:domain :StopTime ;
     rdfs:range :Trip ;
-    owl:inverseOf :isTripOf .
+    owl:inverseOf :isTripOf ;
+    skos:closeMatch <http://vocab.org/transit/terms/trip> .
 
 :service_id a owl:DatatypeProperty,
         owl:FunctionalProperty ;
@@ -1017,12 +1186,14 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 :BookingRule a owl:Class ;
     rdfs:label "Booking Rule"@en ;
-    rdfs:comment "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."@en .
+    rdfs:comment "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."@en ;
+    skos:relatedMatch <http://vocab.org/transit/terms/ServiceRule> .
 
 :Platform a owl:Class ;
     rdfs:label "Platform"@en ;
     rdfs:comment "A stop or platform that has exactly one parent location, which must be a station. It represents a passenger boarding or alighting location within a station."@en ;
-    rdfs:subClassOf :StopOrPlatform .
+    rdfs:subClassOf :StopOrPlatform ;
+    skos:closeMatch <http://vocab.org/transit/terms/Platform> .
 
 :RecordWithoutCEMVSupport a owl:Class ;
     rdfs:label "Record Without cEMV Support"@en ;
@@ -1032,7 +1203,8 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
     rdfs:label "Wheelchair Accessible Stop Location"@en ;
     rdfs:comment "A stop location classified as wheelchair accessible."@en ;
     rdfs:subClassOf :StopLocation ;
-    owl:disjointWith :WheelchairInaccessibleStopLocation .
+    owl:disjointWith :WheelchairInaccessibleStopLocation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/WheelchairAccessible> .
 
 :RecordWithDropOffInformation a owl:Class ;
     rdfs:label "Record With Drop-Off Information"@en ;
@@ -1045,68 +1217,78 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 :WheelchairInaccessibleStopLocation a owl:Class ;
     rdfs:label "Wheelchair Inaccessible Stop Location"@en ;
     rdfs:comment "A stop location classified as wheelchair inaccessible."@en ;
-    rdfs:subClassOf :StopLocation .
+    rdfs:subClassOf :StopLocation ;
+    skos:relatedMatch <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 
 :CalendarDateService a owl:Class ;
     rdfs:label "Calendar Date Service"@en ;
     rdfs:comment "A service definition or exception that applies to one or more specific dates."@en ;
     rdfs:subClassOf :Service ;
-    owl:hasKey ( :service_id :date ) .
+    owl:hasKey ( :service_id :date ) ;
+    skos:relatedMatch <http://vocab.org/transit/terms/CalendarDateRule> .
 
 :Service a owl:Class ;
     rdfs:label "Service"@en ;
-    rdfs:comment "A specification of the dates and times on which transport operations are available to passengers."@en .
+    rdfs:comment "A specification of the dates and times on which transport operations are available to passengers."@en ;
+    skos:closeMatch <http://vocab.org/transit/terms/Service> .
 
 :Agency a owl:Class ;
     rdfs:label "Agency"@en ;
     rdfs:comment "An organisation responsible for planning, operating, or managing one or more public transport services."@en ;
-    owl:hasKey ( :agency_id ) .
+    owl:hasKey ( :agency_id ) ;
+    skos:closeMatch <http://vocab.org/transit/terms/Agency> .
 
 :CalendarService a owl:Class ;
     rdfs:label "Calendar Service"@en ;
     rdfs:comment "A regularly recurring service defined by a pattern of operation across days of the week within a specified date range."@en ;
     rdfs:subClassOf :Service ;
     owl:disjointWith :CalendarDateService ;
-    owl:hasKey ( :service_id ) .
+    owl:hasKey ( :service_id ) ;
+    skos:relatedMatch <http://vocab.org/transit/terms/CalendarRule> .
 
 :Trip a owl:Class ;
     rdfs:label "Trip"@en ;
     rdfs:comment "A specific vehicle journey that operates according to a defined route and service schedule."@en ;
-    owl:hasKey ( :trip_id ) .
+    owl:hasKey ( :trip_id ) ;
+    skos:closeMatch <http://vocab.org/transit/terms/Trip> .
 
 :Route a owl:Class ;
     rdfs:label "Route"@en ;
     rdfs:comment "A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity."@en ;
-    owl:hasKey ( :route_id ) .
+    owl:hasKey ( :route_id ) ;
+    skos:closeMatch <http://vocab.org/transit/terms/Route> .
 
 :StopTime a owl:Class ;
     rdfs:label "Stop Time"@en ;
     rdfs:comment "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."@en ;
-    owl:hasKey ( :stop_sequence :hasTrip ) .
+    owl:hasKey ( :stop_sequence :hasTrip ) ;
+    skos:closeMatch <http://vocab.org/transit/terms/StopTime> .
 
 :StopLocation a owl:Class ;
     rdfs:label "Stop Location"@en ;
     rdfs:comment "A passenger access point where travellers may board, alight, or transfer between transport services."@en ;
-    owl:hasKey ( :stop_id ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinatedPickupStopTime :DriverCoordinatedPickupStopTime ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
-
-[] a owl:AllDisjointClasses ;
-    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinatedDropOffStopTime :DriverCoordinatedDropOffStopTime ) .
+    owl:hasKey ( :stop_id ) ;
+    skos:relatedMatch <http://vocab.org/transit/terms/Location>,
+        <http://vocab.org/transit/terms/Stop> .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :ContinuousPickupAvailable :ContinuousPickupUnavailable :AgencyCoordinationRequiredForPickup :DriverCoordinationRequiredForPickup ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
+    owl:members ( :TramRoute :SubwayRoute :RailRoute :BusRoute :FerryRoute :CableTramRoute :AerialLiftRoute :FunicularRoute :TrolleybusRoute :MonorailRoute ) .
 
 [] a owl:AllDisjointClasses ;
     owl:members ( :ContinuousDropOffAvailable :ContinuousDropOffUnavailable :AgencyCoordinationRequiredForDropOff :DriverCoordinationRequiredForDropOff ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :RegularPickupStopTime :NoPickupStopTime :AgencyCoordinatedPickupStopTime :DriverCoordinatedPickupStopTime ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Stop :Platform :Station :EntranceOrExit :GenericNode :BoardingArea ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Agency :StopLocation :Route :Trip :StopTime :Service :Level :Shape :LocationGroup :Location :BookingRule ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :RegularDropOffStopTime :NoDropOffStopTime :AgencyCoordinatedDropOffStopTime :DriverCoordinatedDropOffStopTime ) .
 

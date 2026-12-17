@@ -1,13 +1,23 @@
 <https://transit.ac.uk/ontologies/gtfs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <https://transit.ac.uk/ontologies/gtfs> <http://www.w3.org/2002/07/owl#versionIRI> <https://transit.ac.uk/ontologies/gtfs/0.4.0> .
-<https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/created> "2026-12-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0003-1243-938X> .
+<https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0003-1960-6515> .
+<https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/created> "2026-12-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-1854-3578> .
 <https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0> .
+<https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/publisher> <https://www.gla.ac.uk/> .
 <https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/source> <https://gtfs.org/documentation/overview/> .
 <https://transit.ac.uk/ontologies/gtfs> <http://purl.org/dc/terms/title> "A GTFS Application Ontology" .
 <https://transit.ac.uk/ontologies/gtfs> <http://purl.org/vocab/vann/preferredNamespacePrefix> "gtfs" .
 <https://transit.ac.uk/ontologies/gtfs> <http://purl.org/vocab/vann/preferredNamespaceUri> <https://transit.ac.uk/ontologies/gtfs> .
 <https://transit.ac.uk/ontologies/gtfs> <http://www.w3.org/2000/01/rdf-schema#label> "gtfs"@en .
+<https://transit.ac.uk/ontologies/gtfs> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://github.com/OpenTransport/linked-gtfs/blob/fc12d51feed4a29cb83384b360de5df8c5c5a7db/gtfs.ttl> .
+<https://transit.ac.uk/ontologies/gtfs> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://github.com/oeg-upm/gtfs-bench/blob/7fcdaa7456ef506d9eb2d7354550d35eb0209932/ontology/gtfs.ttl> .
+<https://transit.ac.uk/ontologies/gtfs> <http://www.w3.org/2002/07/owl#priorVersion> <https://transit.ac.uk/ontologies/gtfs/0.3.0> .
 <https://transit.ac.uk/ontologies/gtfs> <http://www.w3.org/2002/07/owl#versionInfo> "0.4.0" .
+<https://transit.ac.uk/ontologies/gtfs> <https://schema.org/codeRepository> <https://github.com/joedpreece/gtfs-ontology> .
+<https://transit.ac.uk/ontologies/gtfs> <https://schema.org/funder> <https://www.ukri.org/councils/epsrc/> .
+<https://transit.ac.uk/ontologies/gtfs> <https://schema.org/funding> <https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1> .
 # 
 # 
 # #################################################################
@@ -17,11 +27,20 @@
 # #################################################################
 # 
 # 
+# http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # http://purl.org/dc/terms/created
 <http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # http://purl.org/dc/terms/license
 <http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/source
 <http://purl.org/dc/terms/source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -34,6 +53,33 @@
 # 
 # http://purl.org/vocab/vann/preferredNamespaceUri
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#broadMatch
+<http://www.w3.org/2004/02/skos/core#broadMatch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#closeMatch
+<http://www.w3.org/2004/02/skos/core#closeMatch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#relatedMatch
+<http://www.w3.org/2004/02/skos/core#relatedMatch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/affiliation
+<https://schema.org/affiliation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/codeRepository
+<https://schema.org/codeRepository> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/email
+<https://schema.org/email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/funder
+<https://schema.org/funder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/funding
+<https://schema.org/funding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/name
+<https://schema.org/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # 
 # 
@@ -2570,6 +2616,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#hasLevel> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#Level> .
 <https://transit.ac.uk/ontologies/gtfs#hasLevel> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a stop location to the level of a passenger facility on which it is situated."@en .
 <https://transit.ac.uk/ontologies/gtfs#hasLevel> <http://www.w3.org/2000/01/rdf-schema#label> "has level"@en .
+<https://transit.ac.uk/ontologies/gtfs#hasLevel> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/level> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#hasLocation
 <https://transit.ac.uk/ontologies/gtfs#hasLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2595,6 +2642,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a stop location to its parent location within the hierarchy of passenger facilities. The parent may be a station or platform, depending on the type of stop location."@en .
 <https://transit.ac.uk/ontologies/gtfs#hasParentStation> <http://www.w3.org/2000/01/rdf-schema#label> "has parent station"@en .
+<https://transit.ac.uk/ontologies/gtfs#hasParentStation> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/parentStation> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#hasRoute
 <https://transit.ac.uk/ontologies/gtfs#hasRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2603,6 +2651,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#hasRoute> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#hasRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a trip to the route on which it operates."@en .
 <https://transit.ac.uk/ontologies/gtfs#hasRoute> <http://www.w3.org/2000/01/rdf-schema#label> "has route"@en .
+<https://transit.ac.uk/ontologies/gtfs#hasRoute> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/route> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#hasService
 <https://transit.ac.uk/ontologies/gtfs#hasService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2612,6 +2661,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#hasService> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#Service> .
 <https://transit.ac.uk/ontologies/gtfs#hasService> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a trip to the service defining the dates on which the trip operates."@en .
 <https://transit.ac.uk/ontologies/gtfs#hasService> <http://www.w3.org/2000/01/rdf-schema#label> "has service"@en .
+<https://transit.ac.uk/ontologies/gtfs#hasService> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/service> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#hasShape
 <https://transit.ac.uk/ontologies/gtfs#hasShape> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2621,6 +2671,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#hasShape> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#Shape> .
 <https://transit.ac.uk/ontologies/gtfs#hasShape> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a trip to the geometric shape representing the physical path travelled by the vehicle."@en .
 <https://transit.ac.uk/ontologies/gtfs#hasShape> <http://www.w3.org/2000/01/rdf-schema#label> "has shape"@en .
+<https://transit.ac.uk/ontologies/gtfs#hasShape> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/shape> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#hasStopLocation
 <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2630,6 +2681,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a stop time record to the stop location at which the associated passenger service event occurs."@en .
 <https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <http://www.w3.org/2000/01/rdf-schema#label> "has stop location"@en .
+<https://transit.ac.uk/ontologies/gtfs#hasStopLocation> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/stop> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#hasTrip
 <https://transit.ac.uk/ontologies/gtfs#hasTrip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2639,6 +2691,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#hasTrip> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#Trip> .
 <https://transit.ac.uk/ontologies/gtfs#hasTrip> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a stop time record to the trip on which the associated arrival, departure, or passenger service event occurs."@en .
 <https://transit.ac.uk/ontologies/gtfs#hasTrip> <http://www.w3.org/2000/01/rdf-schema#label> "has trip"@en .
+<https://transit.ac.uk/ontologies/gtfs#hasTrip> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/trip> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#isLevelOf
 <https://transit.ac.uk/ontologies/gtfs#isLevelOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2700,6 +2753,7 @@ _:genid211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#operatedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#Agency> .
 <https://transit.ac.uk/ontologies/gtfs#operatedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a route to the transit agency responsible for operating the service."@en .
 <https://transit.ac.uk/ontologies/gtfs#operatedBy> <http://www.w3.org/2000/01/rdf-schema#label> "operated by"@en .
+<https://transit.ac.uk/ontologies/gtfs#operatedBy> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/agency> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#operatesRoute
 <https://transit.ac.uk/ontologies/gtfs#operatesRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2753,6 +2807,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#agency_fare_url> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#url> .
 <https://transit.ac.uk/ontologies/gtfs#agency_fare_url> <http://www.w3.org/2000/01/rdf-schema#comment> "URL of a web page where a rider can purchase tickets or other fare instruments for that agency, or a web page containing information about that agency's fares."@en .
 <https://transit.ac.uk/ontologies/gtfs#agency_fare_url> <http://www.w3.org/2000/01/rdf-schema#label> "agency fare URL"@en .
+<https://transit.ac.uk/ontologies/gtfs#agency_fare_url> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/fareUrl> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#agency_id
 <https://transit.ac.uk/ontologies/gtfs#agency_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2761,6 +2816,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#agency_id> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#id> .
 <https://transit.ac.uk/ontologies/gtfs#agency_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies a transit brand which is often synonymous with a transit agency. Note that in some cases, such as when a single agency operates multiple separate services, agencies and brands are distinct. This ontology uses the term \"agency\" in place of \"brand\". A dataset may contain data from multiple agencies."@en .
 <https://transit.ac.uk/ontologies/gtfs#agency_id> <http://www.w3.org/2000/01/rdf-schema#label> "agency ID"@en .
+<https://transit.ac.uk/ontologies/gtfs#agency_id> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/id> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#agency_lang
 <https://transit.ac.uk/ontologies/gtfs#agency_lang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2769,6 +2825,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#agency_lang> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#language_code> .
 <https://transit.ac.uk/ontologies/gtfs#agency_lang> <http://www.w3.org/2000/01/rdf-schema#comment> "Primary language used by this transit agency. Should be provided to help GTFS consumers choose capitalization rules and other language-specific settings for the dataset."@en .
 <https://transit.ac.uk/ontologies/gtfs#agency_lang> <http://www.w3.org/2000/01/rdf-schema#label> "agency language"@en .
+<https://transit.ac.uk/ontologies/gtfs#agency_lang> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/language> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#agency_name
 <https://transit.ac.uk/ontologies/gtfs#agency_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2777,6 +2834,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#agency_name> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#agency_name> <http://www.w3.org/2000/01/rdf-schema#comment> "Full name of the transit agency."@en .
 <https://transit.ac.uk/ontologies/gtfs#agency_name> <http://www.w3.org/2000/01/rdf-schema#label> "agency name"@en .
+<https://transit.ac.uk/ontologies/gtfs#agency_name> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/name> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#agency_phone
 <https://transit.ac.uk/ontologies/gtfs#agency_phone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2785,6 +2843,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#agency_phone> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#phone_number> .
 <https://transit.ac.uk/ontologies/gtfs#agency_phone> <http://www.w3.org/2000/01/rdf-schema#comment> "A voice telephone number for the specified agency. This field is a string value that presents the telephone number as typical for the agency's service area. It may contain punctuation marks to group the digits of the number. Dialable text (for example, TriMet's \"503-238-RIDE\") is permitted, but the field must not contain any other descriptive text."@en .
 <https://transit.ac.uk/ontologies/gtfs#agency_phone> <http://www.w3.org/2000/01/rdf-schema#label> "agency phone"@en .
+<https://transit.ac.uk/ontologies/gtfs#agency_phone> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/phoneNumber> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#agency_timezone
 <https://transit.ac.uk/ontologies/gtfs#agency_timezone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2793,6 +2852,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#agency_timezone> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#timezone> .
 <https://transit.ac.uk/ontologies/gtfs#agency_timezone> <http://www.w3.org/2000/01/rdf-schema#comment> "Timezone where the transit agency is located. If multiple agencies are specified in the dataset, each must have the same agency_timezone."@en .
 <https://transit.ac.uk/ontologies/gtfs#agency_timezone> <http://www.w3.org/2000/01/rdf-schema#label> "agency timezone"@en .
+<https://transit.ac.uk/ontologies/gtfs#agency_timezone> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/timezone> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#agency_url
 <https://transit.ac.uk/ontologies/gtfs#agency_url> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2801,6 +2861,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#agency_url> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#url> .
 <https://transit.ac.uk/ontologies/gtfs#agency_url> <http://www.w3.org/2000/01/rdf-schema#comment> "URL of the transit agency."@en .
 <https://transit.ac.uk/ontologies/gtfs#agency_url> <http://www.w3.org/2000/01/rdf-schema#label> "agency URL"@en .
+<https://transit.ac.uk/ontologies/gtfs#agency_url> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/url> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#arrival_time
 <https://transit.ac.uk/ontologies/gtfs#arrival_time> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2809,6 +2870,7 @@ _:genid810 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#arrival_time> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#time> .
 <https://transit.ac.uk/ontologies/gtfs#arrival_time> <http://www.w3.org/2000/01/rdf-schema#comment> "Scheduled arrival time of a vehicle at a stop location, expressed relative to the service day. Values may exceed 24:00:00 for arrivals occurring after midnight."@en .
 <https://transit.ac.uk/ontologies/gtfs#arrival_time> <http://www.w3.org/2000/01/rdf-schema#label> "arrival time"@en .
+<https://transit.ac.uk/ontologies/gtfs#arrival_time> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/arrivalTime> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#bikes_allowed
 <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2828,6 +2890,7 @@ _:genid816 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid813 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether bicycles may be carried on a trip. A value of 0 indicates that no information is specified, 1 indicates that bicycles are allowed, and 2 indicates that bicycles are not allowed."@en .
 <https://transit.ac.uk/ontologies/gtfs#bikes_allowed> <http://www.w3.org/2000/01/rdf-schema#label> "bikes allowed"@en .
+<https://transit.ac.uk/ontologies/gtfs#bikes_allowed> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/bikesAllowed> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#block_id
 <https://transit.ac.uk/ontologies/gtfs#block_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2912,6 +2975,7 @@ _:genid835 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid831 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether passengers may alight from a vehicle at any point along a route or between consecutive scheduled stops. A value of 0 indicates continuous drop-off is available, 1 indicates it is unavailable, 2 indicates that coordination with the transit agency is required, and 3 indicates that coordination with the driver is required."@en .
 <https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> <http://www.w3.org/2000/01/rdf-schema#label> "continuous drop-off"@en .
+<https://transit.ac.uk/ontologies/gtfs#continuous_drop_off> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/continuousDropOff> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#continuous_pickup
 <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2942,6 +3006,7 @@ _:genid843 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid839 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether passengers may board a vehicle at any point along a route or between consecutive scheduled stops. A value of 0 indicates continuous pickup is available, 1 indicates it is unavailable, 2 indicates that coordination with the transit agency is required, and 3 indicates that coordination with the driver is required."@en .
 <https://transit.ac.uk/ontologies/gtfs#continuous_pickup> <http://www.w3.org/2000/01/rdf-schema#label> "continuous pickup"@en .
+<https://transit.ac.uk/ontologies/gtfs#continuous_pickup> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/continuousPickup> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#date
 <https://transit.ac.uk/ontologies/gtfs#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2950,6 +3015,7 @@ _:genid839 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#date> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#dateType> .
 <https://transit.ac.uk/ontologies/gtfs#date> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific date on which a service exception applies, expressed in the YYYYMMDD format."@en .
 <https://transit.ac.uk/ontologies/gtfs#date> <http://www.w3.org/2000/01/rdf-schema#label> "date"@en .
+<https://transit.ac.uk/ontologies/gtfs#date> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/date> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#departure_time
 <https://transit.ac.uk/ontologies/gtfs#departure_time> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2958,6 +3024,7 @@ _:genid839 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#departure_time> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#time> .
 <https://transit.ac.uk/ontologies/gtfs#departure_time> <http://www.w3.org/2000/01/rdf-schema#comment> "Scheduled departure time of a vehicle from a stop location, expressed relative to the service day. Values may exceed 24:00:00 for departures occurring after midnight."@en .
 <https://transit.ac.uk/ontologies/gtfs#departure_time> <http://www.w3.org/2000/01/rdf-schema#label> "departure time"@en .
+<https://transit.ac.uk/ontologies/gtfs#departure_time> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/departureTime> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#direction_id
 <https://transit.ac.uk/ontologies/gtfs#direction_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2974,6 +3041,7 @@ _:genid846 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid844 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#direction_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the direction of travel for a trip. Permitted values are 0 and 1, representing two opposite or otherwise distinct directions of travel along a route."@en .
 <https://transit.ac.uk/ontologies/gtfs#direction_id> <http://www.w3.org/2000/01/rdf-schema#label> "direction ID"@en .
+<https://transit.ac.uk/ontologies/gtfs#direction_id> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/direction> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#drop_off_type
 <https://transit.ac.uk/ontologies/gtfs#drop_off_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -2996,6 +3064,7 @@ _:genid851 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid847 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#drop_off_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the conditions under which passengers may alight from a vehicle at the associated stop. A value of 0 indicates regular drop-off, 1 indicates no drop-off, 2 indicates drop-off requiring coordination with the transit agency, and 3 indicates drop-off requiring coordination with the driver."@en .
 <https://transit.ac.uk/ontologies/gtfs#drop_off_type> <http://www.w3.org/2000/01/rdf-schema#label> "drop-off type"@en .
+<https://transit.ac.uk/ontologies/gtfs#drop_off_type> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/dropOffType> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#end_date
 <https://transit.ac.uk/ontologies/gtfs#end_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3004,6 +3073,7 @@ _:genid847 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#end_date> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#dateType> .
 <https://transit.ac.uk/ontologies/gtfs#end_date> <http://www.w3.org/2000/01/rdf-schema#comment> "The final date of the period during which a calendar service's weekly operating schedule applies."@en .
 <https://transit.ac.uk/ontologies/gtfs#end_date> <http://www.w3.org/2000/01/rdf-schema#label> "end date"@en .
+<https://transit.ac.uk/ontologies/gtfs#end_date> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/endDate> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#end_pickup_drop_off_window
 <https://transit.ac.uk/ontologies/gtfs#end_pickup_drop_off_window> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3028,6 +3098,7 @@ _:genid854 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid852 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#exception_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a service is added or removed on a specified date. A value of 1 indicates that the service is added, while a value of 2 indicates that it is removed."@en .
 <https://transit.ac.uk/ontologies/gtfs#exception_type> <http://www.w3.org/2000/01/rdf-schema#label> "exception type"@en .
+<https://transit.ac.uk/ontologies/gtfs#exception_type> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/exceptionType> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#friday
 <https://transit.ac.uk/ontologies/gtfs#friday> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3069,6 +3140,7 @@ _:genid863 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid858 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#location_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the type of stop location. Permitted values are 0 for a stop or platform, 1 for a station, 2 for an entrance or exit, 3 for a generic node, and 4 for a boarding area."@en .
 <https://transit.ac.uk/ontologies/gtfs#location_type> <http://www.w3.org/2000/01/rdf-schema#label> "location type"@en .
+<https://transit.ac.uk/ontologies/gtfs#location_type> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/locationType> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#monday
 <https://transit.ac.uk/ontologies/gtfs#monday> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3115,6 +3187,7 @@ _:genid871 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#pickup_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the conditions under which passengers may board a vehicle at the associated stop. A value of 0 indicates regular pickup, 1 indicates no pickup, 2 indicates pickup requiring coordination with the transit agency, and 3 indicates pickup requiring coordination with the driver."@en .
 <https://transit.ac.uk/ontologies/gtfs#pickup_type> <http://www.w3.org/2000/01/rdf-schema#label> "pickup type"@en .
+<https://transit.ac.uk/ontologies/gtfs#pickup_type> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/pickupType> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#platform_code
 <https://transit.ac.uk/ontologies/gtfs#platform_code> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3123,6 +3196,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#platform_code> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#platform_code> <http://www.w3.org/2000/01/rdf-schema#comment> "A platform identifier used to distinguish a particular platform or boarding location within a station."@en .
 <https://transit.ac.uk/ontologies/gtfs#platform_code> <http://www.w3.org/2000/01/rdf-schema#label> "platform code"@en .
+<https://transit.ac.uk/ontologies/gtfs#platform_code> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/platformCode> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_color
 <https://transit.ac.uk/ontologies/gtfs#route_color> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3131,6 +3205,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_color> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#color> .
 <https://transit.ac.uk/ontologies/gtfs#route_color> <http://www.w3.org/2000/01/rdf-schema#comment> "A six-digit hexadecimal color used to represent the route in passenger-facing information and maps."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_color> <http://www.w3.org/2000/01/rdf-schema#label> "route color"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_color> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/color> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_desc
 <https://transit.ac.uk/ontologies/gtfs#route_desc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3139,6 +3214,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_desc> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#route_desc> <http://www.w3.org/2000/01/rdf-schema#comment> "A description of the route providing additional information not conveyed by its short or long name."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_desc> <http://www.w3.org/2000/01/rdf-schema#label> "route description"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_desc> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/desc> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_id
 <https://transit.ac.uk/ontologies/gtfs#route_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3147,6 +3223,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_id> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#id> .
 <https://transit.ac.uk/ontologies/gtfs#route_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies a route within a GTFS dataset. Each route is uniquely identified by its route ID."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_id> <http://www.w3.org/2000/01/rdf-schema#label> "route ID"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_id> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/id> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_long_name
 <https://transit.ac.uk/ontologies/gtfs#route_long_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3155,6 +3232,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_long_name> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#route_long_name> <http://www.w3.org/2000/01/rdf-schema#comment> "The full name of a route, typically describing its destination, principal stops, or service corridor."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_long_name> <http://www.w3.org/2000/01/rdf-schema#label> "route long name"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_long_name> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/longName> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_short_name
 <https://transit.ac.uk/ontologies/gtfs#route_short_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3163,6 +3241,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_short_name> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#route_short_name> <http://www.w3.org/2000/01/rdf-schema#comment> "A short name identifying a route to passengers, such as a route number or abbreviated service name."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_short_name> <http://www.w3.org/2000/01/rdf-schema#label> "route short name"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_short_name> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/shortName> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_sort_order
 <https://transit.ac.uk/ontologies/gtfs#route_sort_order> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3171,6 +3250,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_sort_order> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
 <https://transit.ac.uk/ontologies/gtfs#route_sort_order> <http://www.w3.org/2000/01/rdf-schema#comment> "A non-negative integer specifying the order in which routes should be presented to passengers. Routes with lower values should appear before routes with higher values."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_sort_order> <http://www.w3.org/2000/01/rdf-schema#label> "route sort order"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_sort_order> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/sortOrder> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_text_color
 <https://transit.ac.uk/ontologies/gtfs#route_text_color> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3179,6 +3259,7 @@ _:genid867 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_text_color> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#color> .
 <https://transit.ac.uk/ontologies/gtfs#route_text_color> <http://www.w3.org/2000/01/rdf-schema#comment> "A six-digit hexadecimal color used for text displayed against the route color in passenger-facing information and maps."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_text_color> <http://www.w3.org/2000/01/rdf-schema#label> "route text color"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_text_color> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/textColor> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_type
 <https://transit.ac.uk/ontologies/gtfs#route_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3219,6 +3300,7 @@ _:genid882 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid872 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#route_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the type of transport used on a route. Permitted values are 0 for tram, 1 for subway, 2 for rail, 3 for bus, 4 for ferry, 5 for cable tram, 6 for aerial lift, 7 for funicular, 11 for trolleybus, and 12 for monorail."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_type> <http://www.w3.org/2000/01/rdf-schema#label> "route type"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_type> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/routeType> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#route_url
 <https://transit.ac.uk/ontologies/gtfs#route_url> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3227,6 +3309,7 @@ _:genid872 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#route_url> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#url> .
 <https://transit.ac.uk/ontologies/gtfs#route_url> <http://www.w3.org/2000/01/rdf-schema#comment> "URL of a web page providing information about the route."@en .
 <https://transit.ac.uk/ontologies/gtfs#route_url> <http://www.w3.org/2000/01/rdf-schema#label> "route URL"@en .
+<https://transit.ac.uk/ontologies/gtfs#route_url> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/url> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#safe_duration_factor
 <https://transit.ac.uk/ontologies/gtfs#safe_duration_factor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3275,6 +3358,7 @@ _:genid883 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#non_negative_float> .
 <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> <http://www.w3.org/2000/01/rdf-schema#comment> "The distance travelled along the associated trip shape from its starting point to the stop location. The units must be consistent with those used in the corresponding shape definition."@en .
 <https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> <http://www.w3.org/2000/01/rdf-schema#label> "shape distance traveled"@en .
+<https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/distanceTraveled> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#start_date
 <https://transit.ac.uk/ontologies/gtfs#start_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3283,6 +3367,7 @@ _:genid883 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#start_date> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#dateType> .
 <https://transit.ac.uk/ontologies/gtfs#start_date> <http://www.w3.org/2000/01/rdf-schema#comment> "The first date of the period during which a calendar service's weekly operating schedule applies."@en .
 <https://transit.ac.uk/ontologies/gtfs#start_date> <http://www.w3.org/2000/01/rdf-schema#label> "start date"@en .
+<https://transit.ac.uk/ontologies/gtfs#start_date> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/startDate> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#start_pickup_drop_off_window
 <https://transit.ac.uk/ontologies/gtfs#start_pickup_drop_off_window> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3315,6 +3400,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_code> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#stop_code> <http://www.w3.org/2000/01/rdf-schema#comment> "A short text or number that identifies a stop location to passengers. This code may be used in passenger-facing information systems."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_code> <http://www.w3.org/2000/01/rdf-schema#label> "stop code"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_code> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/code> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_desc
 <https://transit.ac.uk/ontologies/gtfs#stop_desc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3323,6 +3409,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_desc> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#stop_desc> <http://www.w3.org/2000/01/rdf-schema#comment> "A description of the stop location that provides additional information not conveyed by its name."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_desc> <http://www.w3.org/2000/01/rdf-schema#label> "stop description"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_desc> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/desc> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_headsign
 <https://transit.ac.uk/ontologies/gtfs#stop_headsign> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3331,6 +3418,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_headsign> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#stop_headsign> <http://www.w3.org/2000/01/rdf-schema#comment> "Text displayed on a vehicle or in passenger information systems identifying the destination or direction of travel from the associated stop."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_headsign> <http://www.w3.org/2000/01/rdf-schema#label> "stop headsign"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_headsign> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/headsign> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_id
 <https://transit.ac.uk/ontologies/gtfs#stop_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3339,6 +3427,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_id> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#id> .
 <https://transit.ac.uk/ontologies/gtfs#stop_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies a stop, station, entrance, exit, generic node, or boarding area within a GTFS dataset. Each stop location is uniquely identified by its stop ID."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_id> <http://www.w3.org/2000/01/rdf-schema#label> "stop ID"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_id> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/id> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_lat
 <https://transit.ac.uk/ontologies/gtfs#stop_lat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3347,6 +3436,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_lat> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#latitude> .
 <https://transit.ac.uk/ontologies/gtfs#stop_lat> <http://www.w3.org/2000/01/rdf-schema#comment> "WGS84 latitude of the stop location in decimal degrees."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_lat> <http://www.w3.org/2000/01/rdf-schema#label> "stop latitude"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_lat> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/latitude> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_lon
 <https://transit.ac.uk/ontologies/gtfs#stop_lon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3355,6 +3445,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_lon> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#longitude> .
 <https://transit.ac.uk/ontologies/gtfs#stop_lon> <http://www.w3.org/2000/01/rdf-schema#comment> "WGS84 longitude of the stop location in decimal degrees."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_lon> <http://www.w3.org/2000/01/rdf-schema#label> "stop longitude"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_lon> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/longitude> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_name
 <https://transit.ac.uk/ontologies/gtfs#stop_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3363,6 +3454,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_name> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#stop_name> <http://www.w3.org/2000/01/rdf-schema#comment> "Name of the stop location as displayed to passengers."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_name> <http://www.w3.org/2000/01/rdf-schema#label> "stop name"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_name> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/name> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_sequence
 <https://transit.ac.uk/ontologies/gtfs#stop_sequence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3371,6 +3463,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_sequence> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
 <https://transit.ac.uk/ontologies/gtfs#stop_sequence> <http://www.w3.org/2000/01/rdf-schema#comment> "A non-negative integer specifying the order of a stop time record within a trip. Values must increase along the trip but need not be consecutive."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_sequence> <http://www.w3.org/2000/01/rdf-schema#label> "stop sequence"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_sequence> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/stopSequence> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_timezone
 <https://transit.ac.uk/ontologies/gtfs#stop_timezone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3379,6 +3472,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_timezone> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#timezone> .
 <https://transit.ac.uk/ontologies/gtfs#stop_timezone> <http://www.w3.org/2000/01/rdf-schema#comment> "Timezone of the stop location, expressed using a timezone identifier from the IANA time zone database."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_timezone> <http://www.w3.org/2000/01/rdf-schema#label> "stop timezone"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_timezone> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/timezone> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#stop_url
 <https://transit.ac.uk/ontologies/gtfs#stop_url> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3387,6 +3481,7 @@ _:genid886 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#stop_url> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#url> .
 <https://transit.ac.uk/ontologies/gtfs#stop_url> <http://www.w3.org/2000/01/rdf-schema#comment> "URL of a web page providing information about the stop location."@en .
 <https://transit.ac.uk/ontologies/gtfs#stop_url> <http://www.w3.org/2000/01/rdf-schema#label> "stop URL"@en .
+<https://transit.ac.uk/ontologies/gtfs#stop_url> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/url> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#sunday
 <https://transit.ac.uk/ontologies/gtfs#sunday> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3435,6 +3530,7 @@ _:genid897 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid895 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#timepoint> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the arrival and departure times at a stop are exact or approximate. A value of 0 indicates approximate times, while a value of 1 indicates exact times."@en .
 <https://transit.ac.uk/ontologies/gtfs#timepoint> <http://www.w3.org/2000/01/rdf-schema#label> "timepoint"@en .
+<https://transit.ac.uk/ontologies/gtfs#timepoint> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/timepoint> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#trip_headsign
 <https://transit.ac.uk/ontologies/gtfs#trip_headsign> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3443,6 +3539,7 @@ _:genid895 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#trip_headsign> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#trip_headsign> <http://www.w3.org/2000/01/rdf-schema#comment> "Text displayed on a vehicle or in passenger information systems identifying the trip's destination or direction of travel."@en .
 <https://transit.ac.uk/ontologies/gtfs#trip_headsign> <http://www.w3.org/2000/01/rdf-schema#label> "trip headsign"@en .
+<https://transit.ac.uk/ontologies/gtfs#trip_headsign> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/headsign> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#trip_id
 <https://transit.ac.uk/ontologies/gtfs#trip_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3451,6 +3548,7 @@ _:genid895 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#trip_id> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#id> .
 <https://transit.ac.uk/ontologies/gtfs#trip_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies a trip within a GTFS dataset. Each trip is uniquely identified by its trip ID."@en .
 <https://transit.ac.uk/ontologies/gtfs#trip_id> <http://www.w3.org/2000/01/rdf-schema#label> "trip ID"@en .
+<https://transit.ac.uk/ontologies/gtfs#trip_id> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/id> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#trip_short_name
 <https://transit.ac.uk/ontologies/gtfs#trip_short_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3459,6 +3557,7 @@ _:genid895 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#trip_short_name> <http://www.w3.org/2000/01/rdf-schema#range> <https://transit.ac.uk/ontologies/gtfs#text> .
 <https://transit.ac.uk/ontologies/gtfs#trip_short_name> <http://www.w3.org/2000/01/rdf-schema#comment> "A short name identifying a trip to passengers, such as a train number or other service designation."@en .
 <https://transit.ac.uk/ontologies/gtfs#trip_short_name> <http://www.w3.org/2000/01/rdf-schema#label> "trip short name"@en .
+<https://transit.ac.uk/ontologies/gtfs#trip_short_name> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/shortName> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#tts_stop_name
 <https://transit.ac.uk/ontologies/gtfs#tts_stop_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3518,6 +3617,7 @@ _:genid907 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid904 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a trip accommodates passengers using wheelchairs. A value of 0 indicates that no accessibility information is specified, 1 indicates that the trip is wheelchair accessible, and 2 indicates that it is not wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> <http://www.w3.org/2000/01/rdf-schema#label> "wheelchair accessible"@en .
+<https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/wheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding
 <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3537,6 +3637,7 @@ _:genid911 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 _:genid908 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the wheelchair accessibility of a stop location. A value of 0 indicates that no accessibility information is specified, 1 indicates accessibility, and 2 indicates inaccessibility."@en .
 <https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> <http://www.w3.org/2000/01/rdf-schema#label> "wheelchair boarding"@en .
+<https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/wheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#zone_id
 <https://transit.ac.uk/ontologies/gtfs#zone_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -3573,6 +3674,7 @@ _:genid915 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#AddedService> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#RemovedService> .
 <https://transit.ac.uk/ontologies/gtfs#AddedService> <http://www.w3.org/2000/01/rdf-schema#comment> "A calendar date service with an exception type value of 1, indicating that the service operates on the specified date as an addition to its regular schedule."@en .
 <https://transit.ac.uk/ontologies/gtfs#AddedService> <http://www.w3.org/2000/01/rdf-schema#label> "Added Service"@en .
+<https://transit.ac.uk/ontologies/gtfs#AddedService> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/exceptionType> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute
 <https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3591,6 +3693,7 @@ _:genid919 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 6, representing an aerial cable transport service, such as a gondola or cable car."@en .
 <https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Aerial Lift Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/CableCar> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Agency
 <https://transit.ac.uk/ontologies/gtfs#Agency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3637,6 +3740,7 @@ _:genid929 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://transit.a
 _:genid929 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://transit.ac.uk/ontologies/gtfs#Agency> <http://www.w3.org/2000/01/rdf-schema#comment> "An organisation responsible for planning, operating, or managing one or more public transport services."@en .
 <https://transit.ac.uk/ontologies/gtfs#Agency> <http://www.w3.org/2000/01/rdf-schema#label> "Agency"@en .
+<https://transit.ac.uk/ontologies/gtfs#Agency> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Agency> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3655,6 +3759,7 @@ _:genid933 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a drop-off type value of 2, indicating that passenger drop-off requires prior coordination with the transit agency."@en .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Agency Coordinated Drop-Off Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustPhone> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3673,6 +3778,7 @@ _:genid937 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a pickup type value of 2, indicating that passenger pickup requires prior coordination with the transit agency."@en .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Agency Coordinated Pickup Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustPhone> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForDropOff
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForDropOff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3703,6 +3809,7 @@ _:genid945 <http://www.w3.org/2002/07/owl#onProperty> <https://transit.ac.uk/ont
 _:genid945 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForDropOff> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger drop-off requires prior coordination with the transit agency, identified by a continuous drop-off value of 2."@en .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForDropOff> <http://www.w3.org/2000/01/rdf-schema#label> "Agency Coordination Required for Drop-Off"@en .
+<https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForDropOff> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustPhoneForContinuous> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForPickup
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForPickup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3733,6 +3840,7 @@ _:genid953 <http://www.w3.org/2002/07/owl#onProperty> <https://transit.ac.uk/ont
 _:genid953 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForPickup> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger pickup requires prior coordination with the transit agency, identified by a continuous pickup value of 2."@en .
 <https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForPickup> <http://www.w3.org/2000/01/rdf-schema#label> "Agency Coordination Required for Pickup"@en .
+<https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForPickup> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustPhoneForContinuous> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#AgencyWithCEMVSupport
 <https://transit.ac.uk/ontologies/gtfs#AgencyWithCEMVSupport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3790,6 +3898,7 @@ _:genid965 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#ApproximateStopTime> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#ExactStopTime> .
 <https://transit.ac.uk/ontologies/gtfs#ApproximateStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a timepoint value of 0, indicating that its arrival and departure times are approximate."@en .
 <https://transit.ac.uk/ontologies/gtfs#ApproximateStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Approximate Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#ApproximateStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/timepoint> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip
 <https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3809,6 +3918,7 @@ _:genid969 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip> .
 <https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#comment> "A trip with a bikes allowed value of 1, indicating that bicycles may be carried on the service."@en .
 <https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#label> "Bicycle Accessible Trip"@en .
+<https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/bikesAllowed> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip
 <https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3827,6 +3937,7 @@ _:genid973 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Trip> .
 <https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#comment> "A trip with a bikes allowed value of 2, indicating that bicycles may not be carried on the service."@en .
 <https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#label> "Bicycle Inaccessible Trip"@en .
+<https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/bikesAllowed> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#BoardingArea
 <https://transit.ac.uk/ontologies/gtfs#BoardingArea> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3851,12 +3962,14 @@ _:genid979 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#BoardingArea> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#BoardingArea> <http://www.w3.org/2000/01/rdf-schema#comment> "A child stop location identified by a location type of 4. It represents a specific area within a platform where passengers may board or alight, and must have a platform as its parent."@en .
 <https://transit.ac.uk/ontologies/gtfs#BoardingArea> <http://www.w3.org/2000/01/rdf-schema#label> "Boarding Area"@en .
+<https://transit.ac.uk/ontologies/gtfs#BoardingArea> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/BoardingArea> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#BookingRule
 <https://transit.ac.uk/ontologies/gtfs#BookingRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://transit.ac.uk/ontologies/gtfs#BookingRule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
 <https://transit.ac.uk/ontologies/gtfs#BookingRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A set of constraints and requirements governing how transport services may be reserved, requested, or booked."@en .
 <https://transit.ac.uk/ontologies/gtfs#BookingRule> <http://www.w3.org/2000/01/rdf-schema#label> "Booking Rule"@en .
+<https://transit.ac.uk/ontologies/gtfs#BookingRule> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/ServiceRule> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#BusRoute
 <https://transit.ac.uk/ontologies/gtfs#BusRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3875,6 +3988,7 @@ _:genid983 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#BusRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#BusRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 3, representing a road-based bus service."@en .
 <https://transit.ac.uk/ontologies/gtfs#BusRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Bus Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#BusRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Bus> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#CableTramRoute
 <https://transit.ac.uk/ontologies/gtfs#CableTramRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3893,6 +4007,7 @@ _:genid987 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://transit.ac.uk/ontologies/gtfs#CableTramRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#CableTramRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 5, representing a street-level rail service propelled by a cable mechanism."@en .
 <https://transit.ac.uk/ontologies/gtfs#CableTramRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Cable Tram Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#CableTramRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/CableTram> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#CalendarDateService
 <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3933,6 +4048,7 @@ _:genid997 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://transit.a
 _:genid997 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> <http://www.w3.org/2000/01/rdf-schema#comment> "A service definition or exception that applies to one or more specific dates."@en .
 <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> <http://www.w3.org/2000/01/rdf-schema#label> "Calendar Date Service"@en .
+<https://transit.ac.uk/ontologies/gtfs#CalendarDateService> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/CalendarDateRule> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#CalendarService
 <https://transit.ac.uk/ontologies/gtfs#CalendarService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -3997,6 +4113,7 @@ _:genid1013 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://transit.
 _:genid1013 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://transit.ac.uk/ontologies/gtfs#CalendarService> <http://www.w3.org/2000/01/rdf-schema#comment> "A regularly recurring service defined by a pattern of operation across days of the week within a specified date range."@en .
 <https://transit.ac.uk/ontologies/gtfs#CalendarService> <http://www.w3.org/2000/01/rdf-schema#label> "Calendar Service"@en .
+<https://transit.ac.uk/ontologies/gtfs#CalendarService> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/CalendarRule> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#CarAccessibleTrip
 <https://transit.ac.uk/ontologies/gtfs#CarAccessibleTrip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4053,6 +4170,7 @@ _:genid1025 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#ChildStopLocation> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#ChildStopLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop location that has exactly one parent location, identified through the hasParentStation property."@en .
 <https://transit.ac.uk/ontologies/gtfs#ChildStopLocation> <http://www.w3.org/2000/01/rdf-schema#label> "Child Stop Location"@en .
+<https://transit.ac.uk/ontologies/gtfs#ChildStopLocation> <http://www.w3.org/2004/02/skos/core#broadMatch> <http://vocab.org/transit/terms/Location> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4079,6 +4197,7 @@ _:genid1029 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#RecordWithDropOffInformation> .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger drop-off is available, identified by a continuous drop-off value of 0."@en .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Drop-Off Available"@en .
+<https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/ContinuousAvailable> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4116,6 +4235,7 @@ _:genid1040 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#RecordWithDropOffInformation> .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger drop-off is unavailable, identified by a continuous drop-off value of 1 or the absence of a continuous drop-off value."@en .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Drop-Off Unavailable"@en .
+<https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/ContinuousNotAvailable> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4142,6 +4262,7 @@ _:genid1047 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation> .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger pickup is available, identified by a continuous pickup value of 0."@en .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Pickup Available"@en .
+<https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/ContinuousAvailable> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4179,6 +4300,7 @@ _:genid1058 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation> .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger pickup is unavailable, identified by a continuous pickup value of 1 or the absence of a continuous pickup value."@en .
 <https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Pickup Unavailable"@en .
+<https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/ContinuousNotAvailable> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4197,6 +4319,7 @@ _:genid1065 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a drop-off type value of 3, indicating that passenger drop-off requires coordination with the vehicle driver."@en .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Driver Coordinated Drop-Off Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustCoordinateWithDriver> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4215,6 +4338,7 @@ _:genid1069 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a pickup type value of 3, indicating that passenger pickup requires coordination with the vehicle driver."@en .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Driver Coordinated Pickup Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustCoordinateWithDriver> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4241,6 +4365,7 @@ _:genid1073 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#RecordWithDropOffInformation> .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger drop-off requires coordination with the vehicle driver, identified by a continuous drop-off value of 3."@en .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff> <http://www.w3.org/2000/01/rdf-schema#label> "Driver Coordination Required for Drop-Off"@en .
+<https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4267,6 +4392,7 @@ _:genid1080 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#RecordWithPickupInformation> .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup> <http://www.w3.org/2000/01/rdf-schema#comment> "A route or stop time record indicating that continuous passenger pickup requires coordination with the vehicle driver, identified by a continuous pickup value of 3."@en .
 <https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup> <http://www.w3.org/2000/01/rdf-schema#label> "Driver Coordination Required for Pickup"@en .
+<https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#EntranceOrExit
 <https://transit.ac.uk/ontologies/gtfs#EntranceOrExit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4302,6 +4428,7 @@ _:genid1092 <http://www.w3.org/2002/07/owl#onProperty> <https://transit.ac.uk/on
 _:genid1092 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://transit.ac.uk/ontologies/gtfs#EntranceOrExit> <http://www.w3.org/2000/01/rdf-schema#comment> "A child stop location identified by a location type of 2. It represents a point through which passengers enter or leave a station and must have a station as its parent."@en .
 <https://transit.ac.uk/ontologies/gtfs#EntranceOrExit> <http://www.w3.org/2000/01/rdf-schema#label> "Entrance or Exit"@en .
+<https://transit.ac.uk/ontologies/gtfs#EntranceOrExit> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/StationEntrance> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#ExactStopTime
 <https://transit.ac.uk/ontologies/gtfs#ExactStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4320,6 +4447,7 @@ _:genid1096 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#ExactStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#ExactStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a timepoint value of 1, indicating that its arrival and departure times are considered exact."@en .
 <https://transit.ac.uk/ontologies/gtfs#ExactStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Exact Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#ExactStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/timepoint> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#FerryRoute
 <https://transit.ac.uk/ontologies/gtfs#FerryRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4338,6 +4466,7 @@ _:genid1100 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#FerryRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#FerryRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 4, representing a passenger ferry service operating on water."@en .
 <https://transit.ac.uk/ontologies/gtfs#FerryRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Ferry Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#FerryRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Ferry> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#FridayService
 <https://transit.ac.uk/ontologies/gtfs#FridayService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4374,6 +4503,7 @@ _:genid1108 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#FunicularRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#FunicularRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 7, representing a cable-operated railway designed to transport passengers along a steep incline."@en .
 <https://transit.ac.uk/ontologies/gtfs#FunicularRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Funicular Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#FunicularRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Funicular> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#GenericNode
 <https://transit.ac.uk/ontologies/gtfs#GenericNode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4398,24 +4528,28 @@ _:genid1114 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#GenericNode> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#GenericNode> <http://www.w3.org/2000/01/rdf-schema#comment> "A child stop location identified by a location type of 3. It represents a point within a station used to describe passenger movement through the facility."@en .
 <https://transit.ac.uk/ontologies/gtfs#GenericNode> <http://www.w3.org/2000/01/rdf-schema#label> "Generic Node"@en .
+<https://transit.ac.uk/ontologies/gtfs#GenericNode> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/GenericNode> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Level
 <https://transit.ac.uk/ontologies/gtfs#Level> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://transit.ac.uk/ontologies/gtfs#Level> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
 <https://transit.ac.uk/ontologies/gtfs#Level> <http://www.w3.org/2000/01/rdf-schema#comment> "A vertically distinct floor, platform level, or elevation within a passenger facility or transport infrastructure."@en .
 <https://transit.ac.uk/ontologies/gtfs#Level> <http://www.w3.org/2000/01/rdf-schema#label> "Level"@en .
+<https://transit.ac.uk/ontologies/gtfs#Level> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Level> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Location
 <https://transit.ac.uk/ontologies/gtfs#Location> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://transit.ac.uk/ontologies/gtfs#Location> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
 <https://transit.ac.uk/ontologies/gtfs#Location> <http://www.w3.org/2000/01/rdf-schema#comment> "A geographical place, area, or point of interest relevant to transport operations or passenger movements."@en .
 <https://transit.ac.uk/ontologies/gtfs#Location> <http://www.w3.org/2000/01/rdf-schema#label> "Location"@en .
+<https://transit.ac.uk/ontologies/gtfs#Location> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Location> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#LocationGroup
 <https://transit.ac.uk/ontologies/gtfs#LocationGroup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://transit.ac.uk/ontologies/gtfs#LocationGroup> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
 <https://transit.ac.uk/ontologies/gtfs#LocationGroup> <http://www.w3.org/2000/01/rdf-schema#comment> "A collection of locations treated as a single operational or passenger-facing entity for service provision, booking, or accessibility purposes."@en .
 <https://transit.ac.uk/ontologies/gtfs#LocationGroup> <http://www.w3.org/2000/01/rdf-schema#label> "Location Group"@en .
+<https://transit.ac.uk/ontologies/gtfs#LocationGroup> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Location> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#MondayService
 <https://transit.ac.uk/ontologies/gtfs#MondayService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4452,6 +4586,7 @@ _:genid1122 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#MonorailRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#MonorailRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 12, representing a passenger transport service operating on a single rail or guideway."@en .
 <https://transit.ac.uk/ontologies/gtfs#MonorailRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Monorail Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#MonorailRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Monorail> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime
 <https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4470,6 +4605,7 @@ _:genid1126 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a drop-off type value of 1, indicating that passenger drop-off is not available."@en .
 <https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "No Drop-Off Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/NotAvailable> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime
 <https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4488,12 +4624,14 @@ _:genid1130 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a pickup type value of 1, indicating that passenger pickup is not available."@en .
 <https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "No Pickup Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/NotAvailable> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#ParentStopLocation
 <https://transit.ac.uk/ontologies/gtfs#ParentStopLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://transit.ac.uk/ontologies/gtfs#ParentStopLocation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#ParentStopLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop location that acts as the parent of another stop location within the hierarchy of passenger facilities."@en .
 <https://transit.ac.uk/ontologies/gtfs#ParentStopLocation> <http://www.w3.org/2000/01/rdf-schema#label> "Parent Stop Location"@en .
+<https://transit.ac.uk/ontologies/gtfs#ParentStopLocation> <http://www.w3.org/2004/02/skos/core#broadMatch> <http://vocab.org/transit/terms/Location> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation
 <https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4512,6 +4650,7 @@ _:genid1134 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop location that has no parent location, as defined by the absence of a hasParentStation relationship."@en .
 <https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation> <http://www.w3.org/2000/01/rdf-schema#label> "Parentless Stop Location"@en .
+<https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation> <http://www.w3.org/2004/02/skos/core#broadMatch> <http://vocab.org/transit/terms/Location> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Platform
 <https://transit.ac.uk/ontologies/gtfs#Platform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4533,6 +4672,7 @@ _:genid1139 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#Platform> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopOrPlatform> .
 <https://transit.ac.uk/ontologies/gtfs#Platform> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop or platform that has exactly one parent location, which must be a station. It represents a passenger boarding or alighting location within a station."@en .
 <https://transit.ac.uk/ontologies/gtfs#Platform> <http://www.w3.org/2000/01/rdf-schema#label> "Platform"@en .
+<https://transit.ac.uk/ontologies/gtfs#Platform> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Platform> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#RailRoute
 <https://transit.ac.uk/ontologies/gtfs#RailRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4551,6 +4691,7 @@ _:genid1143 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#RailRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#RailRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 2, representing a railway service, including intercity or long-distance passenger rail."@en .
 <https://transit.ac.uk/ontologies/gtfs#RailRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Rail Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#RailRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Rail> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation
 <https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4600,6 +4741,7 @@ _:genid1147 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#RegularDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#RegularDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a drop-off type value of 0, indicating that regular passenger drop-off is available."@en .
 <https://transit.ac.uk/ontologies/gtfs#RegularDropOffStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Regular Drop-Off Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#RegularDropOffStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Regular> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime
 <https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4618,6 +4760,7 @@ _:genid1151 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopTime> .
 <https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop time record with a pickup type value of 0, indicating that regular passenger pickup is available."@en .
 <https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Regular Pickup Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Regular> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#RemovedService
 <https://transit.ac.uk/ontologies/gtfs#RemovedService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4636,6 +4779,7 @@ _:genid1155 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#RemovedService> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#CalendarDateService> .
 <https://transit.ac.uk/ontologies/gtfs#RemovedService> <http://www.w3.org/2000/01/rdf-schema#comment> "A calendar date service with an exception type value of 2, indicating that the service does not operate on the specified date as an exception to its regular schedule."@en .
 <https://transit.ac.uk/ontologies/gtfs#RemovedService> <http://www.w3.org/2000/01/rdf-schema#label> "Removed Service"@en .
+<https://transit.ac.uk/ontologies/gtfs#RemovedService> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/exceptionType> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Route
 <https://transit.ac.uk/ontologies/gtfs#Route> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4702,6 +4846,7 @@ _:genid1170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://transit.
 _:genid1170 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://transit.ac.uk/ontologies/gtfs#Route> <http://www.w3.org/2000/01/rdf-schema#comment> "A logical service pattern representing a set of journeys offered between locations under a common passenger-facing identity."@en .
 <https://transit.ac.uk/ontologies/gtfs#Route> <http://www.w3.org/2000/01/rdf-schema#label> "Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#Route> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Route> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#RouteWithCEMVSupport
 <https://transit.ac.uk/ontologies/gtfs#RouteWithCEMVSupport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4769,12 +4914,14 @@ _:genid1183 <http://www.w3.org/2002/07/owl#onProperty> <https://transit.ac.uk/on
 _:genid1183 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://transit.ac.uk/ontologies/gtfs#Service> <http://www.w3.org/2000/01/rdf-schema#comment> "A specification of the dates and times on which transport operations are available to passengers."@en .
 <https://transit.ac.uk/ontologies/gtfs#Service> <http://www.w3.org/2000/01/rdf-schema#label> "Service"@en .
+<https://transit.ac.uk/ontologies/gtfs#Service> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Service> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Shape
 <https://transit.ac.uk/ontologies/gtfs#Shape> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://transit.ac.uk/ontologies/gtfs#Shape> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2002/07/owl#Thing> .
 <https://transit.ac.uk/ontologies/gtfs#Shape> <http://www.w3.org/2000/01/rdf-schema#comment> "A geometric representation of the physical path travelled by a transport service."@en .
 <https://transit.ac.uk/ontologies/gtfs#Shape> <http://www.w3.org/2000/01/rdf-schema#label> "Shape"@en .
+<https://transit.ac.uk/ontologies/gtfs#Shape> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Shape> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Station
 <https://transit.ac.uk/ontologies/gtfs#Station> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4804,6 +4951,7 @@ _:genid1190 <http://www.w3.org/2002/07/owl#onProperty> <https://transit.ac.uk/on
 _:genid1190 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://transit.ac.uk/ontologies/gtfs#Station> <http://www.w3.org/2000/01/rdf-schema#comment> "A parentless stop location identified by a location type of 1. It represents a passenger facility containing one or more stops, platforms, entrances, exits, or other associated locations."@en .
 <https://transit.ac.uk/ontologies/gtfs#Station> <http://www.w3.org/2000/01/rdf-schema#label> "Station"@en .
+<https://transit.ac.uk/ontologies/gtfs#Station> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Station> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#StationAccessPlatform
 <https://transit.ac.uk/ontologies/gtfs#StationAccessPlatform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4838,6 +4986,7 @@ _:genid1197 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#Stop> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopOrPlatform> .
 <https://transit.ac.uk/ontologies/gtfs#Stop> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop or platform that has no parent location. It represents an independent passenger boarding or alighting location."@en .
 <https://transit.ac.uk/ontologies/gtfs#Stop> <http://www.w3.org/2000/01/rdf-schema#label> "Stop"@en .
+<https://transit.ac.uk/ontologies/gtfs#Stop> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Stop> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#StopLocation
 <https://transit.ac.uk/ontologies/gtfs#StopLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4912,6 +5061,8 @@ _:genid1214 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://transit.
 _:genid1214 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://transit.ac.uk/ontologies/gtfs#StopLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A passenger access point where travellers may board, alight, or transfer between transport services."@en .
 <https://transit.ac.uk/ontologies/gtfs#StopLocation> <http://www.w3.org/2000/01/rdf-schema#label> "Stop Location"@en .
+<https://transit.ac.uk/ontologies/gtfs#StopLocation> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Location> .
+<https://transit.ac.uk/ontologies/gtfs#StopLocation> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Stop> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#StopOrPlatform
 <https://transit.ac.uk/ontologies/gtfs#StopOrPlatform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -4952,6 +5103,7 @@ _:genid1225 <http://www.w3.org/2002/07/owl#onProperty> <https://transit.ac.uk/on
 _:genid1225 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://transit.ac.uk/ontologies/gtfs#StopOrPlatform> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop location representing either a stop or a platform. It is identified by a location type of 0 or by the absence of a location type value, and must have a name, latitude, and longitude."@en .
 <https://transit.ac.uk/ontologies/gtfs#StopOrPlatform> <http://www.w3.org/2000/01/rdf-schema#label> "Stop or Platform"@en .
+<https://transit.ac.uk/ontologies/gtfs#StopOrPlatform> <http://www.w3.org/2004/02/skos/core#broadMatch> <http://vocab.org/transit/terms/Location> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#StopTime
 <https://transit.ac.uk/ontologies/gtfs#StopTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5037,6 +5189,7 @@ _:genid1245 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://transit.
 _:genid1245 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://transit.ac.uk/ontologies/gtfs#StopTime> <http://www.w3.org/2000/01/rdf-schema#comment> "A scheduled or observed event representing a trip's arrival at, departure from, or passage through a stop."@en .
 <https://transit.ac.uk/ontologies/gtfs#StopTime> <http://www.w3.org/2000/01/rdf-schema#label> "Stop Time"@en .
+<https://transit.ac.uk/ontologies/gtfs#StopTime> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/StopTime> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#StreetAccessiblePlatform
 <https://transit.ac.uk/ontologies/gtfs#StreetAccessiblePlatform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5073,6 +5226,7 @@ _:genid1253 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#SubwayRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#SubwayRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 1, representing a subway, metro, or other urban rapid transit service."@en .
 <https://transit.ac.uk/ontologies/gtfs#SubwayRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Subway Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#SubwayRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Subway> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#SundayService
 <https://transit.ac.uk/ontologies/gtfs#SundayService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5127,6 +5281,7 @@ _:genid1265 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#TramRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#TramRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 0, representing a tram, streetcar, or light rail service operating primarily on tracks within an urban environment."@en .
 <https://transit.ac.uk/ontologies/gtfs#TramRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Tram Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#TramRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/LightRail> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#Trip
 <https://transit.ac.uk/ontologies/gtfs#Trip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5181,6 +5336,7 @@ _:genid1277 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://transit.
 _:genid1277 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 <https://transit.ac.uk/ontologies/gtfs#Trip> <http://www.w3.org/2000/01/rdf-schema#comment> "A specific vehicle journey that operates according to a defined route and service schedule."@en .
 <https://transit.ac.uk/ontologies/gtfs#Trip> <http://www.w3.org/2000/01/rdf-schema#label> "Trip"@en .
+<https://transit.ac.uk/ontologies/gtfs#Trip> <http://www.w3.org/2004/02/skos/core#closeMatch> <http://vocab.org/transit/terms/Trip> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#TripInDirectionA
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5200,6 +5356,7 @@ _:genid1281 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionA> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#TripInDirectionB> .
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionA> <http://www.w3.org/2000/01/rdf-schema#comment> "A trip identified by a direction ID of 0, representing one of the two directions of travel associated with a route."@en .
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionA> <http://www.w3.org/2000/01/rdf-schema#label> "Trip in Direction A"@en .
+<https://transit.ac.uk/ontologies/gtfs#TripInDirectionA> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/direction> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#TripInDirectionB
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5218,6 +5375,7 @@ _:genid1285 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionB> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Trip> .
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionB> <http://www.w3.org/2000/01/rdf-schema#comment> "A trip identified by a direction ID of 1, representing the alternative direction of travel associated with a route."@en .
 <https://transit.ac.uk/ontologies/gtfs#TripInDirectionB> <http://www.w3.org/2000/01/rdf-schema#label> "Trip in Direction B"@en .
+<https://transit.ac.uk/ontologies/gtfs#TripInDirectionB> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/direction> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute
 <https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5236,6 +5394,7 @@ _:genid1289 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#Route> .
 <https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute> <http://www.w3.org/2000/01/rdf-schema#comment> "A route identified by a route type of 11, representing an electrically powered bus service that draws power from overhead wires."@en .
 <https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute> <http://www.w3.org/2000/01/rdf-schema#label> "Trolleybus Route"@en .
+<https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/Trolleybus> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#TuesdayService
 <https://transit.ac.uk/ontologies/gtfs#TuesdayService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5291,6 +5450,7 @@ _:genid1301 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleEntranceOrExit> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleEntranceOrExit> <http://www.w3.org/2000/01/rdf-schema#comment> "An entrance or exit with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleEntranceOrExit> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Accessible Entrance or Exit"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleEntranceOrExit> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/WheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5310,6 +5470,7 @@ _:genid1305 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop> <http://www.w3.org/2000/01/rdf-schema#comment> "A parentless stop location with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Accessible Parentless Stop"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/WheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5329,6 +5490,7 @@ _:genid1309 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform> <http://www.w3.org/2000/01/rdf-schema#comment> "A platform with a wheelchair boarding value of 1, indicating that it is wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Accessible Platform"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/WheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5336,6 +5498,7 @@ _:genid1309 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop location classified as wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Accessible Stop Location"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/WheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5355,6 +5518,7 @@ _:genid1313 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip> <http://www.w3.org/2002/07/owl#disjointWith> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#comment> "A trip with a wheelchair accessibility value of 1, indicating that passengers using wheelchairs can be accommodated."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Accessible Trip"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/WheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5373,6 +5537,7 @@ _:genid1317 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit> <http://www.w3.org/2000/01/rdf-schema#comment> "An entrance or exit with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Inaccessible Entrance or Exit"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5391,6 +5556,7 @@ _:genid1321 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop> <http://www.w3.org/2000/01/rdf-schema#comment> "A parentless stop location with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Inaccessible Parentless Stop"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5409,12 +5575,14 @@ _:genid1325 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform> <http://www.w3.org/2000/01/rdf-schema#comment> "A platform with a wheelchair boarding value of 2, indicating that it is not wheelchair accessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Inaccessible Platform"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#StopLocation> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A stop location classified as wheelchair inaccessible."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Inaccessible Stop Location"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/NotWheelchairAccessible> .
 # 
 # https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -5433,6 +5601,36 @@ _:genid1329 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation> .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#comment> "A trip with a wheelchair accessibility value of 2, indicating that passengers using wheelchairs cannot be accommodated."@en .
 <https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip> <http://www.w3.org/2000/01/rdf-schema#label> "Wheelchair Inaccessible Trip"@en .
+<https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip> <http://www.w3.org/2004/02/skos/core#relatedMatch> <http://vocab.org/transit/terms/NotWheelchairAccessible> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Annotations
+# #
+# #################################################################
+# 
+# 
+<https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1> <https://schema.org/name> "TransiT – Digital Twinning Research Hub for Decarbonising Transport"@en .
+<https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1> <https://schema.org/name> "gtfs-bench"@en .
+<https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1> <https://schema.org/name> "linked-gtfs"@en .
+# 
+<https://orcid.org/0000-0002-1854-3578> <https://schema.org/affiliation> "University of Glasgow"@en .
+<https://orcid.org/0000-0002-1854-3578> <https://schema.org/email> "joseph.preece@glasgow.ac.uk" .
+<https://orcid.org/0000-0002-1854-3578> <https://schema.org/name> "Joseph D. Preece"@en .
+# 
+<https://orcid.org/0000-0003-1243-938X> <https://schema.org/affiliation> "University of Glasgow"@en .
+<https://orcid.org/0000-0003-1243-938X> <https://schema.org/email> "paul.harvey@glasgow.ac.uk" .
+<https://orcid.org/0000-0003-1243-938X> <https://schema.org/name> "Paul Harvey"@en .
+# 
+<https://orcid.org/0000-0003-1960-6515> <https://schema.org/affiliation> "University of Glasgow"@en .
+<https://orcid.org/0000-0003-1960-6515> <https://schema.org/email> "haoruo.zhao@glasgow.ac.uk" .
+<https://orcid.org/0000-0003-1960-6515> <https://schema.org/name> "Haoruo Zhao"@en .
+# 
+<https://www.gla.ac.uk/> <https://schema.org/name> "University of Glasgow"@en .
+# 
+<https://www.ukri.org/councils/epsrc/> <https://schema.org/name> "Engineering and Physical Sciences Research Council (EPSRC)"@en .
 # 
 # 
 # 

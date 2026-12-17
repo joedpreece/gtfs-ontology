@@ -4688,10 +4688,19 @@
     } ]
   } ]
 }, {
+  "@id" : "http://purl.org/dc/terms/contributor",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/created",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/dc/terms/creator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/license",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/publisher",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/source",
@@ -4709,14 +4718,103 @@
   "@id" : "http://www.w3.org/2001/XMLSchema#date",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
 }, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#broadMatch",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#closeMatch",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#relatedMatch",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1",
+  "https://schema.org/name" : [ {
+    "@language" : "en",
+    "@value" : "TransiT – Digital Twinning Research Hub for Decarbonising Transport"
+  }, {
+    "@language" : "en",
+    "@value" : "gtfs-bench"
+  }, {
+    "@language" : "en",
+    "@value" : "linked-gtfs"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0000-0002-1854-3578",
+  "https://schema.org/affiliation" : [ {
+    "@language" : "en",
+    "@value" : "University of Glasgow"
+  } ],
+  "https://schema.org/email" : [ {
+    "@value" : "joseph.preece@glasgow.ac.uk"
+  } ],
+  "https://schema.org/name" : [ {
+    "@language" : "en",
+    "@value" : "Joseph D. Preece"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0000-0003-1243-938X",
+  "https://schema.org/affiliation" : [ {
+    "@language" : "en",
+    "@value" : "University of Glasgow"
+  } ],
+  "https://schema.org/email" : [ {
+    "@value" : "paul.harvey@glasgow.ac.uk"
+  } ],
+  "https://schema.org/name" : [ {
+    "@language" : "en",
+    "@value" : "Paul Harvey"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0000-0003-1960-6515",
+  "https://schema.org/affiliation" : [ {
+    "@language" : "en",
+    "@value" : "University of Glasgow"
+  } ],
+  "https://schema.org/email" : [ {
+    "@value" : "haoruo.zhao@glasgow.ac.uk"
+  } ],
+  "https://schema.org/name" : [ {
+    "@language" : "en",
+    "@value" : "Haoruo Zhao"
+  } ]
+}, {
+  "@id" : "https://schema.org/affiliation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/codeRepository",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/email",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/funder",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/funding",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/name",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@id" : "https://orcid.org/0000-0003-1243-938X"
+  }, {
+    "@id" : "https://orcid.org/0000-0003-1960-6515"
+  } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-12-17"
+    "@value" : "2026-12-15"
+  } ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@id" : "https://orcid.org/0000-0002-1854-3578"
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@id" : "https://creativecommons.org/licenses/by/4.0"
+  } ],
+  "http://purl.org/dc/terms/publisher" : [ {
+    "@id" : "https://www.gla.ac.uk/"
   } ],
   "http://purl.org/dc/terms/source" : [ {
     "@id" : "https://gtfs.org/documentation/overview/"
@@ -4734,11 +4832,28 @@
     "@language" : "en",
     "@value" : "gtfs"
   } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://github.com/OpenTransport/linked-gtfs/blob/fc12d51feed4a29cb83384b360de5df8c5c5a7db/gtfs.ttl"
+  }, {
+    "@id" : "https://github.com/oeg-upm/gtfs-bench/blob/7fcdaa7456ef506d9eb2d7354550d35eb0209932/ontology/gtfs.ttl"
+  } ],
+  "http://www.w3.org/2002/07/owl#priorVersion" : [ {
+    "@id" : "https://transit.ac.uk/ontologies/gtfs/0.3.0"
+  } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs/0.4.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
     "@value" : "0.4.0"
+  } ],
+  "https://schema.org/codeRepository" : [ {
+    "@id" : "https://github.com/joedpreece/gtfs-ontology"
+  } ],
+  "https://schema.org/funder" : [ {
+    "@id" : "https://www.ukri.org/councils/epsrc/"
+  } ],
+  "https://schema.org/funding" : [ {
+    "@id" : "https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AddedService",
@@ -4759,6 +4874,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid912"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/exceptionType"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute",
@@ -4776,6 +4894,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid916"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/CableCar"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Agency",
@@ -4813,6 +4934,9 @@
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_id"
     } ]
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Agency"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime",
@@ -4830,6 +4954,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid930"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustPhone"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime",
@@ -4847,6 +4974,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid934"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustPhone"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForDropOff",
@@ -4866,6 +4996,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid938"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustPhoneForContinuous"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForPickup",
@@ -4885,6 +5018,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid946"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustPhoneForContinuous"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#AgencyWithCEMVSupport",
@@ -4943,6 +5079,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid962"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/timepoint"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip",
@@ -4963,6 +5102,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid966"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/bikesAllowed"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip",
@@ -4980,6 +5122,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid970"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/bikesAllowed"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#BoardingArea",
@@ -4997,6 +5142,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid974"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/BoardingArea"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#BookingRule",
@@ -5011,6 +5159,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/ServiceRule"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#BusRoute",
@@ -5028,6 +5179,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid980"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Bus"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#CableTramRoute",
@@ -5045,6 +5199,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid984"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/CableTram"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService",
@@ -5076,6 +5233,9 @@
     }, {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#service_id"
     } ]
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/CalendarDateRule"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#CalendarService",
@@ -5116,6 +5276,9 @@
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#service_id"
     } ]
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/CalendarRule"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#CarAccessibleTrip",
@@ -5173,6 +5336,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1022"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broadMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Location"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable",
@@ -5190,6 +5356,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1026"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/ContinuousAvailable"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable",
@@ -5207,6 +5376,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1033"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/ContinuousNotAvailable"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable",
@@ -5224,6 +5396,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1044"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/ContinuousAvailable"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable",
@@ -5241,6 +5416,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1051"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/ContinuousNotAvailable"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime",
@@ -5258,6 +5436,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1062"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustCoordinateWithDriver"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime",
@@ -5275,6 +5456,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1066"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustCoordinateWithDriver"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff",
@@ -5292,6 +5476,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1070"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup",
@@ -5309,6 +5496,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1077"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit",
@@ -5330,6 +5520,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1084"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/StationEntrance"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ExactStopTime",
@@ -5347,6 +5540,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1093"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/timepoint"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#FerryRoute",
@@ -5364,6 +5560,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1097"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Ferry"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#FridayService",
@@ -5398,6 +5597,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1105"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Funicular"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#GenericNode",
@@ -5415,6 +5617,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1109"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/GenericNode"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Level",
@@ -5429,6 +5634,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Level"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Location",
@@ -5443,6 +5651,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Location"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#LocationGroup",
@@ -5457,6 +5668,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Location"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#MondayService",
@@ -5491,6 +5705,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1119"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Monorail"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime",
@@ -5508,6 +5725,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1123"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/NotAvailable"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime",
@@ -5525,6 +5745,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1127"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/NotAvailable"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ParentStopLocation",
@@ -5539,6 +5762,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#StopLocation"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broadMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Location"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation",
@@ -5556,6 +5782,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1131"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broadMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Location"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Platform",
@@ -5573,6 +5802,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1135"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Platform"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RailRoute",
@@ -5590,6 +5822,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1140"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Rail"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RecordWithAccessibilityInformation",
@@ -5680,6 +5915,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1144"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Regular"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime",
@@ -5697,6 +5935,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1148"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Regular"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RemovedService",
@@ -5714,6 +5955,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1152"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/exceptionType"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Route",
@@ -5761,6 +6005,9 @@
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#route_id"
     } ]
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Route"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#RouteWithCEMVSupport",
@@ -5835,6 +6082,9 @@
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   }, {
     "@id" : "_:genid1183"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Service"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Shape",
@@ -5849,6 +6099,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Shape"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Station",
@@ -5870,6 +6123,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1184"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Station"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StationAccessPlatform",
@@ -5907,6 +6163,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1195"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Stop"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopLocation",
@@ -5958,6 +6217,11 @@
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_id"
     } ]
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Location"
+  }, {
+    "@id" : "http://vocab.org/transit/terms/Stop"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform",
@@ -5979,6 +6243,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1215"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broadMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Location"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StopTime",
@@ -6036,6 +6303,9 @@
     }, {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_sequence"
     } ]
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/StopTime"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#StreetAccessiblePlatform",
@@ -6070,6 +6340,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1250"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Subway"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#SundayService",
@@ -6121,6 +6394,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1262"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/LightRail"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#Trip",
@@ -6162,6 +6438,9 @@
     "@list" : [ {
       "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_id"
     } ]
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Trip"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionA",
@@ -6182,6 +6461,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1278"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/direction"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionB",
@@ -6199,6 +6481,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1282"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/direction"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute",
@@ -6216,6 +6501,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1286"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/Trolleybus"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#TuesdayService",
@@ -6270,6 +6558,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1298"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/WheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop",
@@ -6290,6 +6581,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1302"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/WheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform",
@@ -6310,6 +6604,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1306"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/WheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation",
@@ -6327,6 +6624,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#disjointWith" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/WheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip",
@@ -6347,6 +6647,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1310"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/WheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit",
@@ -6364,6 +6667,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1314"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/NotWheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop",
@@ -6381,6 +6687,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1318"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/NotWheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform",
@@ -6398,6 +6707,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1322"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/NotWheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation",
@@ -6412,6 +6724,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#StopLocation"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/NotWheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip",
@@ -6429,6 +6744,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
     "@id" : "_:genid1326"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/NotWheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_email",
@@ -6463,6 +6781,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#url"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/fareUrl"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_id",
@@ -6480,6 +6801,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#id"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/id"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_lang",
@@ -6497,6 +6821,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#language_code"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/language"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_name",
@@ -6514,6 +6841,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/name"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_phone",
@@ -6531,6 +6861,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#phone_number"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/phoneNumber"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_timezone",
@@ -6548,6 +6881,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#timezone"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/timezone"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#agency_url",
@@ -6565,6 +6901,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#url"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/url"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#arrival_time",
@@ -6582,6 +6921,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#time"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/arrivalTime"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed",
@@ -6599,6 +6941,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid813"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/bikesAllowed"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#block_id",
@@ -6681,6 +7026,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid831"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/continuousDropOff"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup",
@@ -6698,6 +7046,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid839"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/continuousPickup"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#currency_amount",
@@ -6743,6 +7094,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#dateType"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/date"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#dateType",
@@ -6774,6 +7128,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#time"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/departureTime"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#direction_id",
@@ -6791,6 +7148,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid844"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/direction"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#drop_off_booking_rule_id",
@@ -6825,6 +7185,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid847"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/dropOffType"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#email",
@@ -6856,6 +7219,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#dateType"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/endDate"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#end_pickup_drop_off_window",
@@ -6890,6 +7256,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid852"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/exceptionType"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#friday",
@@ -6924,6 +7293,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Level"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/level"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#hasLocation",
@@ -6978,6 +7350,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#StopLocation"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/parentStation"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#hasRoute",
@@ -6995,6 +7370,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#Route"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/route"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#hasService",
@@ -7015,6 +7393,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#isServiceOf"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/service"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#hasShape",
@@ -7035,6 +7416,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#isShapeOf"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/shape"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#hasStopLocation",
@@ -7055,6 +7439,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#isStopLocationOf"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/stop"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#hasTrip",
@@ -7075,6 +7462,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#isTripOf"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/trip"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#id",
@@ -7265,6 +7655,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid858"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/locationType"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#longitude",
@@ -7347,6 +7740,9 @@
   } ],
   "http://www.w3.org/2002/07/owl#inverseOf" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#operatesRoute"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/agency"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#operatesRoute",
@@ -7406,6 +7802,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid867"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/pickupType"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#platform_code",
@@ -7423,6 +7822,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/platformCode"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#requiresCoordinationWithAgency",
@@ -7457,6 +7859,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#color"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/color"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_desc",
@@ -7474,6 +7879,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/desc"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_id",
@@ -7491,6 +7899,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#id"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/id"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_long_name",
@@ -7508,6 +7919,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/longName"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_short_name",
@@ -7525,6 +7939,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/shortName"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_sort_order",
@@ -7542,6 +7959,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/sortOrder"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_text_color",
@@ -7559,6 +7979,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#color"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/textColor"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_type",
@@ -7576,6 +7999,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid872"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/routeType"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#route_url",
@@ -7593,6 +8019,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#url"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/url"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#safe_duration_factor",
@@ -7678,6 +8107,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#non_negative_float"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/distanceTraveled"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#start_date",
@@ -7695,6 +8127,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#dateType"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/startDate"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#start_pickup_drop_off_window",
@@ -7746,6 +8181,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/code"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_desc",
@@ -7763,6 +8201,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/desc"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_headsign",
@@ -7780,6 +8221,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/headsign"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_id",
@@ -7797,6 +8241,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#id"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/id"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lat",
@@ -7814,6 +8261,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#latitude"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/latitude"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_lon",
@@ -7831,6 +8281,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#longitude"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/longitude"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_name",
@@ -7848,6 +8301,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/name"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_sequence",
@@ -7865,6 +8321,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/stopSequence"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_timezone",
@@ -7882,6 +8341,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#timezone"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/timezone"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#stop_url",
@@ -7899,6 +8361,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#url"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/url"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#sunday",
@@ -7978,6 +8443,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid895"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/timepoint"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#timezone",
@@ -8009,6 +8477,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/headsign"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_id",
@@ -8026,6 +8497,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#id"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/id"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#trip_short_name",
@@ -8043,6 +8517,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#text"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#closeMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/shortName"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#tts_stop_name",
@@ -8125,6 +8602,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid904"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/wheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding",
@@ -8142,6 +8622,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "_:genid908"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#relatedMatch" : [ {
+    "@id" : "http://vocab.org/transit/terms/wheelchairAccessible"
   } ]
 }, {
   "@id" : "https://transit.ac.uk/ontologies/gtfs#zone_id",
@@ -8159,5 +8642,17 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://transit.ac.uk/ontologies/gtfs#id"
+  } ]
+}, {
+  "@id" : "https://www.gla.ac.uk/",
+  "https://schema.org/name" : [ {
+    "@language" : "en",
+    "@value" : "University of Glasgow"
+  } ]
+}, {
+  "@id" : "https://www.ukri.org/councils/epsrc/",
+  "https://schema.org/name" : [ {
+    "@language" : "en",
+    "@value" : "Engineering and Physical Sciences Research Council (EPSRC)"
   } ]
 } ]

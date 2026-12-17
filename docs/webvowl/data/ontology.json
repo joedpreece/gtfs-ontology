@@ -8,33 +8,40 @@
     },
     "iri" : "https://transit.ac.uk/ontologies/gtfs",
     "version" : "0.4.0",
+    "author" : [ "https://orcid.org/0000-0002-1854-3578" ],
     "labels" : {
       "en" : "gtfs"
     },
     "other" : {
-      "license" : [ {
-        "identifier" : "license",
+      "funder" : [ {
+        "identifier" : "funder",
         "language" : "undefined",
-        "value" : "https://creativecommons.org/licenses/by/4.0",
+        "value" : "https://www.ukri.org/councils/epsrc/",
+        "type" : "iri"
+      } ],
+      "priorVersion" : [ {
+        "identifier" : "priorVersion",
+        "language" : "undefined",
+        "value" : "https://transit.ac.uk/ontologies/gtfs/0.3.0",
+        "type" : "iri"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "https://orcid.org/0000-0002-1854-3578",
+        "type" : "iri"
+      } ],
+      "funding" : [ {
+        "identifier" : "funding",
+        "language" : "undefined",
+        "value" : "https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1",
         "type" : "iri"
       } ],
       "created" : [ {
         "identifier" : "created",
         "language" : "undefined",
-        "value" : "2026-12-17",
+        "value" : "2026-12-15",
         "type" : "label"
-      } ],
-      "preferredNamespacePrefix" : [ {
-        "identifier" : "preferredNamespacePrefix",
-        "language" : "undefined",
-        "value" : "gtfs",
-        "type" : "label"
-      } ],
-      "preferredNamespaceUri" : [ {
-        "identifier" : "preferredNamespaceUri",
-        "language" : "undefined",
-        "value" : "https://transit.ac.uk/ontologies/gtfs",
-        "type" : "iri"
       } ],
       "source" : [ {
         "identifier" : "source",
@@ -53,6 +60,58 @@
         "language" : "undefined",
         "value" : "A GTFS Application Ontology",
         "type" : "label"
+      } ],
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://github.com/oeg-upm/gtfs-bench/blob/7fcdaa7456ef506d9eb2d7354550d35eb0209932/ontology/gtfs.ttl",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://github.com/OpenTransport/linked-gtfs/blob/fc12d51feed4a29cb83384b360de5df8c5c5a7db/gtfs.ttl",
+        "type" : "iri"
+      } ],
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by/4.0",
+        "type" : "iri"
+      } ],
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "https://orcid.org/0000-0003-1243-938X",
+        "type" : "iri"
+      }, {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "https://orcid.org/0000-0003-1960-6515",
+        "type" : "iri"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "gtfs",
+        "type" : "label"
+      } ],
+      "publisher" : [ {
+        "identifier" : "publisher",
+        "language" : "undefined",
+        "value" : "https://www.gla.ac.uk/",
+        "type" : "iri"
+      } ],
+      "codeRepository" : [ {
+        "identifier" : "codeRepository",
+        "language" : "undefined",
+        "value" : "https://github.com/joedpreece/gtfs-ontology",
+        "type" : "iri"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "https://transit.ac.uk/ontologies/gtfs",
+        "type" : "iri"
       } ]
     }
   },
@@ -539,6 +598,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Route",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Route",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Route",
       "en" : "Route"
@@ -580,6 +647,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#BusRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Bus",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "BusRoute",
       "en" : "Bus Route"
@@ -595,6 +670,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedDropOffStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustPhone",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "AgencyCoordinatedDropOffStopTime",
       "en" : "Agency Coordinated Drop-Off Stop Time"
@@ -610,6 +693,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentStopLocation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "broadMatch" : [ {
+        "identifier" : "broadMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Location",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ParentStopLocation",
       "en" : "Parent Stop Location"
@@ -679,6 +770,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ExactStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/timepoint",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ExactStopTime",
       "en" : "Exact Stop Time"
@@ -715,6 +814,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#RegularDropOffStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Regular",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "RegularDropOffStopTime",
       "en" : "Regular Drop-Off Stop Time"
@@ -810,6 +917,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#RegularPickupStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Regular",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "RegularPickupStopTime",
       "en" : "Regular Pickup Stop Time"
@@ -885,6 +1000,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#BoardingArea",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/BoardingArea",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "BoardingArea",
       "en" : "Boarding Area"
@@ -899,7 +1022,7 @@
   }, {
     "instances" : 0,
     "union" : [ "5", "32" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "156"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#email",
@@ -913,6 +1036,19 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#StopLocation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Location",
+        "type" : "iri"
+      }, {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Stop",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "StopLocation",
       "en" : "Stop Location"
@@ -926,6 +1062,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ContinuousPickupAvailable",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/ContinuousAvailable",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ContinuousPickupAvailable",
       "en" : "Continuous Pickup Available"
@@ -954,6 +1098,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#FunicularRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Funicular",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "FunicularRoute",
       "en" : "Funicular Route"
@@ -984,6 +1136,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleParentlessStop",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/WheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairAccessibleParentlessStop",
       "en" : "Wheelchair Accessible Parentless Stop"
@@ -1029,6 +1189,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleStopLocation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/WheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairAccessibleStopLocation",
       "en" : "Wheelchair Accessible Stop Location"
@@ -1043,6 +1211,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedPickupStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustCoordinateWithDriver",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "DriverCoordinatedPickupStopTime",
       "en" : "Driver Coordinated Pickup Stop Time"
@@ -1058,6 +1234,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#FerryRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Ferry",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "FerryRoute",
       "en" : "Ferry Route"
@@ -1073,6 +1257,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ApproximateStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/timepoint",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ApproximateStopTime",
       "en" : "Approximate Stop Time"
@@ -1088,6 +1280,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#SubwayRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Subway",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "SubwayRoute",
       "en" : "Subway Route"
@@ -1103,6 +1303,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Location",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Location",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Location",
       "en" : "Location"
@@ -1130,6 +1338,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#AerialLiftRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/CableCar",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "AerialLiftRoute",
       "en" : "Aerial Lift Route"
@@ -1145,6 +1361,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#BicycleInaccessibleTrip",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/bikesAllowed",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "BicycleInaccessibleTrip",
       "en" : "Bicycle Inaccessible Trip"
@@ -1160,6 +1384,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TramRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/LightRail",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "TramRoute",
       "en" : "Tram Route"
@@ -1190,6 +1422,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#StopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/StopTime",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "StopTime",
       "en" : "Stop Time"
@@ -1218,6 +1458,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForDropOff",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "DriverCoordinationRequiredForDropOff",
       "en" : "Driver Coordination Required for Drop-Off"
@@ -1231,6 +1479,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Platform",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Platform",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Platform",
       "en" : "Platform"
@@ -1247,6 +1503,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#CalendarService",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/CalendarRule",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "CalendarService",
       "en" : "Calendar Service"
@@ -1263,6 +1527,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#CableTramRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/CableTram",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "CableTramRoute",
       "en" : "Cable Tram Route"
@@ -1278,6 +1550,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffUnavailable",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/ContinuousNotAvailable",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ContinuousDropOffUnavailable",
       "en" : "Continuous Drop-Off Unavailable"
@@ -1291,6 +1571,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Service",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Service",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Service",
       "en" : "Service"
@@ -1304,6 +1592,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Shape",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Shape",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Shape",
       "en" : "Shape"
@@ -1331,6 +1627,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Trip",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Trip",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Trip",
       "en" : "Trip"
@@ -1344,6 +1648,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleStopLocation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/NotWheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairInaccessibleStopLocation",
       "en" : "Wheelchair Inaccessible Stop Location"
@@ -1358,6 +1670,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#BicycleAccessibleTrip",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/bikesAllowed",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "BicycleAccessibleTrip",
       "en" : "Bicycle Accessible Trip"
@@ -1373,6 +1693,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleTrip",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/WheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairAccessibleTrip",
       "en" : "Wheelchair Accessible Trip"
@@ -1388,6 +1716,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#AddedService",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/exceptionType",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "AddedService",
       "en" : "Added Service"
@@ -1403,6 +1739,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForPickup",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustPhoneForContinuous",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "AgencyCoordinationRequiredForPickup",
       "en" : "Agency Coordination Required for Pickup"
@@ -1416,6 +1760,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Stop",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Stop",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Stop",
       "en" : "Stop"
@@ -1431,6 +1783,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Agency",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Agency",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Agency",
       "en" : "Agency"
@@ -1444,6 +1804,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#RemovedService",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/exceptionType",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "RemovedService",
       "en" : "Removed Service"
@@ -1459,6 +1827,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionB",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/direction",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "TripInDirectionB",
       "en" : "Trip in Direction B"
@@ -1474,6 +1850,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TripInDirectionA",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/direction",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "TripInDirectionA",
       "en" : "Trip in Direction A"
@@ -1502,6 +1886,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#CalendarDateService",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/CalendarDateRule",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "CalendarDateService",
       "en" : "Calendar Date Service"
@@ -1518,6 +1910,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#TrolleybusRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Trolleybus",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "TrolleybusRoute",
       "en" : "Trolleybus Route"
@@ -1533,6 +1933,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleTrip",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/NotWheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairInaccessibleTrip",
       "en" : "Wheelchair Inaccessible Trip"
@@ -1548,6 +1956,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#NoDropOffStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/NotAvailable",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "NoDropOffStopTime",
       "en" : "No Drop-Off Stop Time"
@@ -1563,6 +1979,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessiblePlatform",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/NotWheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairInaccessiblePlatform",
       "en" : "Wheelchair Inaccessible Platform"
@@ -1578,6 +2002,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#EntranceOrExit",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/StationEntrance",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "EntranceOrExit",
       "en" : "Entrance or Exit"
@@ -1607,6 +2039,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Level",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Level",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Level",
       "en" : "Level"
@@ -1619,6 +2059,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleEntranceOrExit",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/NotWheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairInaccessibleEntranceOrExit",
       "en" : "Wheelchair Inaccessible Entrance or Exit"
@@ -1634,6 +2082,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ContinuousPickupUnavailable",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/ContinuousNotAvailable",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ContinuousPickupUnavailable",
       "en" : "Continuous Pickup Unavailable"
@@ -1660,6 +2116,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#Station",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Station",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Station",
       "en" : "Station"
@@ -1687,6 +2151,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#RailRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Rail",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "RailRoute",
       "en" : "Rail Route"
@@ -1702,6 +2174,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessiblePlatform",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/WheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairAccessiblePlatform",
       "en" : "Wheelchair Accessible Platform"
@@ -1717,6 +2197,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinatedPickupStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustPhone",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "AgencyCoordinatedPickupStopTime",
       "en" : "Agency Coordinated Pickup Stop Time"
@@ -1732,6 +2220,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#NoPickupStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/NotAvailable",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "NoPickupStopTime",
       "en" : "No Pickup Stop Time"
@@ -1747,6 +2243,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#GenericNode",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/GenericNode",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "GenericNode",
       "en" : "Generic Node"
@@ -1762,6 +2266,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#LocationGroup",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Location",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "LocationGroup",
       "en" : "Location Group"
@@ -1789,6 +2301,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#MonorailRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Monorail",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "MonorailRoute",
       "en" : "Monorail Route"
@@ -1835,6 +2355,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairInaccessibleParentlessStop",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/NotWheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairInaccessibleParentlessStop",
       "en" : "Wheelchair Inaccessible Parentless Stop"
@@ -1921,6 +2449,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ChildStopLocation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "broadMatch" : [ {
+        "identifier" : "broadMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Location",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ChildStopLocation",
       "en" : "Child Stop Location"
@@ -1936,6 +2472,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#AgencyCoordinationRequiredForDropOff",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustPhoneForContinuous",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "AgencyCoordinationRequiredForDropOff",
       "en" : "Agency Coordination Required for Drop-Off"
@@ -2112,6 +2656,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinationRequiredForPickup",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustCoordinateWithDriverForContinuous",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "DriverCoordinationRequiredForPickup",
       "en" : "Driver Coordination Required for Pickup"
@@ -2140,7 +2692,7 @@
   }, {
     "instances" : 0,
     "union" : [ "5", "32" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "302"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#dateType",
@@ -2175,6 +2727,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#WheelchairAccessibleEntranceOrExit",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/WheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "WheelchairAccessibleEntranceOrExit",
       "en" : "Wheelchair Accessible Entrance or Exit"
@@ -2229,17 +2789,25 @@
   }, {
     "instances" : 0,
     "union" : [ "46", "5" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "439"
   }, {
     "instances" : 0,
     "union" : [ "5", "32" ],
-    "attributes" : [ "anonymous", "union" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "286"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#DriverCoordinatedDropOffStopTime",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/MustCoordinateWithDriver",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "DriverCoordinatedDropOffStopTime",
       "en" : "Driver Coordinated Drop-Off Stop Time"
@@ -2255,6 +2823,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#BookingRule",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/ServiceRule",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "BookingRule",
       "en" : "Booking Rule"
@@ -2267,6 +2843,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ContinuousDropOffAvailable",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/ContinuousAvailable",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ContinuousDropOffAvailable",
       "en" : "Continuous Drop-Off Available"
@@ -2295,6 +2879,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#ParentlessStopLocation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "broadMatch" : [ {
+        "identifier" : "broadMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Location",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "ParentlessStopLocation",
       "en" : "Parentless Stop Location"
@@ -2310,6 +2902,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#StopOrPlatform",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "instances" : 0,
+    "annotations" : {
+      "broadMatch" : [ {
+        "identifier" : "broadMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/Location",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "StopOrPlatform",
       "en" : "Stop or Platform"
@@ -3359,13 +3959,21 @@
     "comment" : {
       "en" : "Relates a stop time record to the booking rule specifying the requirements and conditions for arranging passenger pickup at the associated location."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "31"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasShape",
     "inverse" : "37",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "36",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/shape",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "hasShape",
       "en" : "has shape"
@@ -3375,7 +3983,7 @@
     "comment" : {
       "en" : "Relates a trip to the geometric shape representing the physical path travelled by the vehicle."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "34"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_email",
@@ -3416,6 +4024,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "53",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/url",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_url",
       "en" : "stop URL"
@@ -3496,6 +4112,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#pickup_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "76",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/pickupType",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "pickup_type",
       "en" : "pickup type"
@@ -3582,6 +4206,14 @@
     "inverse" : "111",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "52",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/stop",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "hasStopLocation",
       "en" : "has stop location"
@@ -3591,12 +4223,20 @@
     "comment" : {
       "en" : "Relates a stop time record to the stop location at which the associated passenger service event occurs."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "110"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_timezone",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "114",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/timezone",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_timezone",
       "en" : "stop timezone"
@@ -3627,6 +4267,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "109",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/routeType",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_type",
       "en" : "route type"
@@ -3642,6 +4290,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#trip_headsign",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "120",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/headsign",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "trip_headsign",
       "en" : "trip headsign"
@@ -3897,6 +4553,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#end_date",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "212",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/endDate",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "end_date",
       "en" : "end date"
@@ -3987,6 +4651,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "124",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/id",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "agency_id",
       "en" : "agency ID"
@@ -4045,7 +4717,7 @@
     "comment" : {
       "en" : "Relates a trip to a stop time record associated with that trip. This property is the inverse of hasTrip."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "237"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#operatesRoute",
@@ -4100,6 +4772,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "247",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/url",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_url",
       "en" : "route URL"
@@ -4130,6 +4810,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_desc",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "252",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/desc",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_desc",
       "en" : "route description"
@@ -4145,6 +4833,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#shape_dist_traveled",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "254",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/distanceTraveled",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "shape_dist_traveled",
       "en" : "shape distance traveled"
@@ -4200,6 +4896,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_color",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "264",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/color",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_color",
       "en" : "route color"
@@ -4230,6 +4934,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "269",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/url",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "agency_url",
       "en" : "agency URL"
@@ -4325,6 +5037,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_fare_url",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "121",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/fareUrl",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "agency_fare_url",
       "en" : "agency fare URL"
@@ -4340,6 +5060,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#continuous_drop_off",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "93",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/continuousDropOff",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "continuous_drop_off",
       "en" : "continuous drop-off"
@@ -4355,6 +5083,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_sort_order",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "288",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/sortOrder",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_sort_order",
       "en" : "route sort order"
@@ -4420,6 +5156,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#continuous_pickup",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "96",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/continuousPickup",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "continuous_pickup",
       "en" : "continuous pickup"
@@ -4520,6 +5264,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#trip_short_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "105",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/shortName",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "trip_short_name",
       "en" : "trip short name"
@@ -4662,7 +5414,7 @@
     "comment" : {
       "en" : "Relates a stop time record to a group of locations at which passenger pickup or drop-off may occur."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "267"
   }, {
     "range" : "291",
@@ -4728,6 +5480,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_accessible",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "67",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/wheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "wheelchair_accessible",
       "en" : "wheelchair accessible"
@@ -4743,6 +5503,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasLevel",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "291",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/level",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "hasLevel",
       "en" : "has level"
@@ -4752,12 +5520,20 @@
     "comment" : {
       "en" : "Relates a stop location to the level of a passenger facility on which it is situated."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "351"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_timezone",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "353",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/timezone",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "agency_timezone",
       "en" : "agency timezone"
@@ -4808,6 +5584,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_text_color",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "362",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/textColor",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_text_color",
       "en" : "route text color"
@@ -4853,6 +5637,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#trip_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "370",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/id",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "trip_id",
       "en" : "trip ID"
@@ -4923,6 +5715,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#date",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "380",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/date",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "date",
       "en" : "date"
@@ -4938,6 +5738,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#bikes_allowed",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "108",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/bikesAllowed",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "bikes_allowed",
       "en" : "bikes allowed"
@@ -4954,6 +5762,14 @@
     "inverse" : "337",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "140",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/service",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "hasService",
       "en" : "has service"
@@ -4963,13 +5779,21 @@
     "comment" : {
       "en" : "Relates a trip to the service defining the dates on which the trip operates."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "384"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#operatedBy",
     "inverse" : "238",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "46",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/agency",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "operatedBy",
       "en" : "operated by"
@@ -4978,12 +5802,20 @@
     "comment" : {
       "en" : "Relates a route to the transit agency responsible for operating the service."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "385"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#arrival_time",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "387",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/arrivalTime",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "arrival_time",
       "en" : "arrival time"
@@ -5014,6 +5846,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#start_date",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "392",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/startDate",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "start_date",
       "en" : "start date"
@@ -5038,12 +5878,20 @@
     "comment" : {
       "en" : "Relates a stop time record to the booking rule specifying the requirements and conditions for arranging passenger drop-off at the associated location."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "393"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_lon",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "395",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/longitude",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_lon",
       "en" : "stop longitude"
@@ -5060,6 +5908,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_headsign",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "397",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/headsign",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_headsign",
       "en" : "stop headsign"
@@ -5075,6 +5931,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_desc",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "399",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/desc",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_desc",
       "en" : "stop description"
@@ -5090,6 +5954,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "401",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/name",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_name",
       "en" : "stop name"
@@ -5106,6 +5978,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_lang",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "127",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/language",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "agency_lang",
       "en" : "agency language"
@@ -5121,6 +6001,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_code",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "404",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/code",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_code",
       "en" : "stop code"
@@ -5146,7 +6034,7 @@
     "comment" : {
       "en" : "Relates a stop time record to a geographical location at which passenger pickup or drop-off may occur."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "405"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#thursday",
@@ -5167,6 +6055,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#wheelchair_boarding",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "115",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/wheelchairAccessible",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "wheelchair_boarding",
       "en" : "wheelchair boarding"
@@ -5196,6 +6092,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasRoute",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "5",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/route",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "hasRoute",
       "en" : "has route"
@@ -5205,12 +6109,20 @@
     "comment" : {
       "en" : "Relates a trip to the route on which it operates."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "49"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "131",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/name",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "agency_name",
       "en" : "agency name"
@@ -5227,6 +6139,14 @@
     "inverse" : "237",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "35",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/trip",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "hasTrip",
       "en" : "has trip"
@@ -5236,7 +6156,7 @@
     "comment" : {
       "en" : "Relates a stop time record to the trip on which the associated arrival, departure, or passenger service event occurs."
     },
-    "attributes" : [ "key", "functional", "object" ],
+    "attributes" : [ "key", "object", "functional" ],
     "id" : "412"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#isStopLocationOf",
@@ -5271,6 +6191,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "415",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/id",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_id",
       "en" : "route ID"
@@ -5286,6 +6214,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#drop_off_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "90",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/dropOffType",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "drop_off_type",
       "en" : "drop-off type"
@@ -5411,6 +6347,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#departure_time",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "436",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/departureTime",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "departure_time",
       "en" : "departure time"
@@ -5426,6 +6370,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_sequence",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "419",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/stopSequence",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_sequence",
       "en" : "stop sequence"
@@ -5441,6 +6393,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#agency_phone",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "443",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/phoneNumber",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "agency_phone",
       "en" : "agency phone"
@@ -5496,6 +6456,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#hasParentStation",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "52",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/parentStation",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "hasParentStation",
       "en" : "has parent station"
@@ -5505,7 +6473,7 @@
     "comment" : {
       "en" : "Relates a stop location to its parent location within the hierarchy of passenger facilities. The parent may be a station or platform, depending on the type of stop location."
     },
-    "attributes" : [ "functional", "object" ],
+    "attributes" : [ "object", "functional" ],
     "id" : "318"
   }, {
     "iri" : "https://transit.ac.uk/ontologies/gtfs#safe_duration_offset",
@@ -5525,6 +6493,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#direction_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "86",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/direction",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "direction_id",
       "en" : "direction ID"
@@ -5540,6 +6516,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#exception_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "88",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/exceptionType",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "exception_type",
       "en" : "exception type"
@@ -5555,6 +6539,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#timepoint",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "64",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/timepoint",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "timepoint",
       "en" : "timepoint"
@@ -5594,6 +6586,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#platform_code",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "428",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/platformCode",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "platform_code",
       "en" : "platform code"
@@ -5629,6 +6629,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_lat",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "418",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/latitude",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_lat",
       "en" : "stop latitude"
@@ -5655,6 +6663,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#stop_id",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "417",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/id",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "stop_id",
       "en" : "stop ID"
@@ -5710,6 +6726,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#location_type",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "72",
+    "annotations" : {
+      "relatedMatch" : [ {
+        "identifier" : "relatedMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/locationType",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "location_type",
       "en" : "location type"
@@ -5725,6 +6749,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_short_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "423",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/shortName",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_short_name",
       "en" : "route short name"
@@ -5740,6 +6772,14 @@
     "iri" : "https://transit.ac.uk/ontologies/gtfs#route_long_name",
     "baseIri" : "https://transit.ac.uk/ontologies/gtfs",
     "range" : "433",
+    "annotations" : {
+      "closeMatch" : [ {
+        "identifier" : "closeMatch",
+        "language" : "undefined",
+        "value" : "http://vocab.org/transit/terms/longName",
+        "type" : "iri"
+      } ]
+    },
     "label" : {
       "IRI-based" : "route_long_name",
       "en" : "route long name"

@@ -5,20 +5,21 @@ from pathlib import Path
 
 from owlready2 import *
 from rdflib import Namespace, Graph, OWL, DCTERMS, VANN, URIRef, Literal, XSD, BNode, \
-    RDF, RDFS
+    RDF, RDFS, SKOS
 
 from gtfs_ontology import gtfs_owl_iri, ONTOLOGY_FILE, ONTOLOGY_PREFIX
 
 # Set the ontology version
 ONTOLOGY_VERSION = "0.4.0"
+PRIOR_VERSION = "0.3.0"
 
 # Set the creation date
-creation_date = datetime.date(2026, 12, 17)
+creation_date = datetime.date(2026, 12, 15)
 
 # Import the definitions and WIDOCO documentation
 FILE_DIR = Path(__file__).resolve()
 DEFINITIONS = FILE_DIR / ".." / ".." / "definitions.yaml"
-ABSTRACT = FILE_DIR / ".." / "abstract.md"
+ABSTRACT = FILE_DIR / ".." / ".." / "abstract.md"
 INTRODUCTION = FILE_DIR / ".." / "intro.md"
 DESCRIPTION = FILE_DIR / ".." / "description.md"
 
@@ -34,8 +35,8 @@ with open(DEFINITIONS.resolve(), "r") as f:
 # with open(INTRODUCTION.resolve(), "r", encoding="utf-8") as f:
 #     intro_text = f.read()
 #
-# with open(ABSTRACT.resolve(), "r", encoding="utf-8") as f:
-#     abstract_text = f.read()
+with open(ABSTRACT.resolve(), "r", encoding="utf-8") as f:
+    abstract_text = f.read()
 #
 # with open(DESCRIPTION.resolve(), "r", encoding="utf-8") as f:
 #     description_text = f.read()
@@ -45,6 +46,7 @@ GTFS = Namespace(f"{gtfs_owl_iri}#")
 SCHEMA = Namespace("https://schema.org/")
 BIBO = Namespace("http://purl.org/ontology/bibo/")
 WIDOCO = Namespace("https://w3id.org/widoco/vocab#")
+GTFS_LINKED = Namespace("http://vocab.org/transit/terms/")
 
 gtfs = get_ontology(gtfs_owl_iri)
 gtfs_uri_ref = URIRef(gtfs_owl_iri)
@@ -57,26 +59,85 @@ with gtfs:
 
     g.add((gtfs_uri_ref, OWL.versionIRI, URIRef(f"{gtfs_owl_iri}/{ONTOLOGY_VERSION}")))
     g.add((gtfs_uri_ref, OWL.versionInfo, Literal(ONTOLOGY_VERSION)))
+    g.add((gtfs_uri_ref, OWL.priorVersion, URIRef(f"{gtfs_owl_iri}/{PRIOR_VERSION}")))
     g.add((gtfs_uri_ref, DCTERMS.title, Literal("A GTFS Application Ontology")))
-    g.add((gtfs_uri_ref, DCTERMS.source,
-           URIRef("https://gtfs.org/documentation/overview/")))
-    g.add((gtfs_uri_ref, DCTERMS.license,
-           URIRef("https://creativecommons.org/licenses/by/4.0")))
+    g.add((gtfs_uri_ref, DCTERMS.source, URIRef("https://gtfs.org/documentation/overview/")))
+    g.add((gtfs_uri_ref, DCTERMS.license, URIRef("https://creativecommons.org/licenses/by/4.0")))
     g.add((gtfs_uri_ref, DCTERMS.created, Literal(creation_date, datatype=XSD.date)))
     g.add((gtfs_uri_ref, VANN.preferredNamespaceUri, gtfs_uri_ref))
     g.add((gtfs_uri_ref, VANN.preferredNamespacePrefix, Literal("gtfs")))
+    g.add((gtfs_uri_ref, SCHEMA.codeRepository, URIRef("https://github.com/joedpreece/gtfs-ontology")))
+
+
     # g.add((bustimes_uri_ref, BIBO.doi, Literal("10.5281/zenodo.6940891"))) # TODO Change before release
     # g.add((gtfs_uri_ref, WIDOCO.introduction, Literal(intro_text)))
-    # g.add((gtfs_uri_ref, DCTERMS.abstract, Literal(abstract_text)))
+    g.add((gtfs_uri_ref, DCTERMS.abstract, Literal(abstract_text)))
     # g.add((gtfs_uri_ref, DCTERMS.description, Literal(description_text)))
+
+    joe_uri = URIRef("https://orcid.org/0000-0002-1854-3578")
+    g.add((joe_uri, SCHEMA.affiliation, Literal("University of Glasgow", "en")))
+    g.add((joe_uri, SCHEMA.name, Literal("Joseph D. Preece", "en")))
+    g.add((joe_uri, SCHEMA.email, Literal("joseph.preece@glasgow.ac.uk")))
+    g.add((gtfs_uri_ref, DCTERMS.creator, joe_uri))
+
+    paul_uri = URIRef("https://orcid.org/0000-0003-1243-938X")
+    g.add((paul_uri, SCHEMA.affiliation, Literal("University of Glasgow", "en")))
+    g.add((paul_uri, SCHEMA.name, Literal("Paul Harvey", "en")))
+    g.add((paul_uri, SCHEMA.email, Literal("paul.harvey@glasgow.ac.uk")))
+    g.add((gtfs_uri_ref, DCTERMS.contributor, paul_uri))
+
+    haoruo_uri = URIRef("https://orcid.org/0000-0003-1960-6515")
+    g.add((haoruo_uri, SCHEMA.affiliation, Literal("University of Glasgow", "en")))
+    g.add((haoruo_uri, SCHEMA.name, Literal("Haoruo Zhao", "en")))
+    g.add((haoruo_uri, SCHEMA.email, Literal("haoruo.zhao@glasgow.ac.uk")))
+    g.add((gtfs_uri_ref, DCTERMS.contributor, haoruo_uri))
+
+
+    # Add University of Glasgow as an organisation
+    uog_iri = URIRef("https://www.gla.ac.uk/")
+    g.add((uog_iri, SCHEMA.name, Literal("University of Glasgow", "en")))
+    g.add((gtfs_uri_ref, DCTERMS.publisher, uog_iri))
+
+    # Add EPSRC as funder
+    epsrc_uri = URIRef("https://www.ukri.org/councils/epsrc/")
+    g.add((epsrc_uri, SCHEMA.name, Literal("Engineering and Physical Sciences Research Council (EPSRC)", "en")))
+
+    # Add the funding grant
+    transit_grant_uri = URIRef("https://gtr.ukri.org/projects?ref=EP%2FZ533221%2F1")
+    g.add((transit_grant_uri, SCHEMA.name, Literal("TransiT – Digital Twinning Research Hub for Decarbonising Transport", "en")))
+    g.add((gtfs_uri_ref, SCHEMA.funding, transit_grant_uri))
+    g.add((gtfs_uri_ref, SCHEMA.funder, epsrc_uri))
+
+    # Add Linked GTFS
+    linked_gtfs_uri = URIRef("https://github.com/OpenTransport/linked-gtfs/blob/fc12d51feed4a29cb83384b360de5df8c5c5a7db/gtfs.ttl")
+    g.add((transit_grant_uri, SCHEMA.name, Literal("linked-gtfs", "en")))
+    g.add((gtfs_uri_ref, RDFS.seeAlso, linked_gtfs_uri))
+
+    # Add GTFS-Madrid-Bench
+    gtfs_madrid_bench_uri = URIRef("https://github.com/oeg-upm/gtfs-bench/blob/7fcdaa7456ef506d9eb2d7354550d35eb0209932/ontology/gtfs.ttl")
+    g.add((transit_grant_uri, SCHEMA.name, Literal("gtfs-bench", "en")))
+    g.add((gtfs_uri_ref, RDFS.seeAlso, gtfs_madrid_bench_uri))
 
     # Add the annotation properties to comply with DL profile.
     g.add((DCTERMS.title, RDF.type, OWL.AnnotationProperty))
     g.add((DCTERMS.source, RDF.type, OWL.AnnotationProperty))
     g.add((DCTERMS.license, RDF.type, OWL.AnnotationProperty))
     g.add((DCTERMS.created, RDF.type, OWL.AnnotationProperty))
+    g.add((DCTERMS.creator, RDF.type, OWL.AnnotationProperty))
+    g.add((DCTERMS.contributor, RDF.type, OWL.AnnotationProperty))
+    g.add((DCTERMS.publisher, RDF.type, OWL.AnnotationProperty))
+    g.add((DCTERMS.abstract, RDF.type, OWL.AnnotationProperty))
+    g.add((SCHEMA.codeRepository, RDF.type, OWL.AnnotationProperty))
+    g.add((SCHEMA.affiliation, RDF.type, OWL.AnnotationProperty))
+    g.add((SCHEMA.name, RDF.type, OWL.AnnotationProperty))
+    g.add((SCHEMA.email, RDF.type, OWL.AnnotationProperty))
+    g.add((SCHEMA.funding, RDF.type, OWL.AnnotationProperty))
+    g.add((SCHEMA.funder, RDF.type, OWL.AnnotationProperty))
     g.add((VANN.preferredNamespaceUri, RDF.type, OWL.AnnotationProperty))
     g.add((VANN.preferredNamespacePrefix, RDF.type, OWL.AnnotationProperty))
+    g.add((SKOS.closeMatch, RDF.type, OWL.AnnotationProperty))
+    g.add((SKOS.broadMatch, RDF.type, OWL.AnnotationProperty))
+    g.add((SKOS.relatedMatch, RDF.type, OWL.AnnotationProperty))
 
 # region Add the datatypes to comply with DL profile.
 
@@ -191,15 +252,14 @@ with gtfs:
     class Agency(Thing):
         pass
 
-
     @fetch_definitions
     class StopLocation(Thing):
         pass
 
-
     @fetch_definitions
     class Route(Thing):
         pass
+
 
 
     @fetch_definitions
@@ -210,6 +270,7 @@ with gtfs:
     @fetch_definitions
     class StopTime(Thing):
         pass
+
 
 
     @fetch_definitions
@@ -836,6 +897,8 @@ with gtfs:
         range = [OneOf([0, 1, 2, 3, 4, 5, 6, 7, 11, 12])]
 
 
+
+
     @fetch_definitions
     class route_url(DataProperty, FunctionalProperty):
         domain = [Route]
@@ -909,6 +972,8 @@ with gtfs:
         ]
 
 
+
+
     @fetch_definitions
     class SubwayRoute(Route):
         equivalent_to = [
@@ -917,6 +982,8 @@ with gtfs:
                 route_type.value(1),
             ])
         ]
+
+
 
 
     @fetch_definitions
@@ -929,6 +996,8 @@ with gtfs:
         ]
 
 
+
+
     @fetch_definitions
     class BusRoute(Route):
         equivalent_to = [
@@ -937,6 +1006,7 @@ with gtfs:
                 route_type.value(3),
             ])
         ]
+
 
 
     @fetch_definitions
@@ -949,6 +1019,8 @@ with gtfs:
         ]
 
 
+
+
     @fetch_definitions
     class CableTramRoute(Route):
         equivalent_to = [
@@ -957,6 +1029,8 @@ with gtfs:
                 route_type.value(5),
             ])
         ]
+
+
 
 
     @fetch_definitions
@@ -969,6 +1043,8 @@ with gtfs:
         ]
 
 
+
+
     @fetch_definitions
     class FunicularRoute(Route):
         equivalent_to = [
@@ -979,6 +1055,8 @@ with gtfs:
         ]
 
 
+
+
     @fetch_definitions
     class TrolleybusRoute(Route):
         equivalent_to = [
@@ -987,7 +1065,6 @@ with gtfs:
                 route_type.value(11),
             ])
         ]
-
 
     @fetch_definitions
     class MonorailRoute(Route):
@@ -1248,6 +1325,8 @@ with gtfs:
         range = [OneOf([0, 1])]
 
 
+
+
     @fetch_definitions
     class block_id(DataProperty, FunctionalProperty):
         domain = [Trip]
@@ -1275,6 +1354,8 @@ with gtfs:
     class bikes_allowed(DataProperty, FunctionalProperty):
         domain = [Trip]
         range = [OneOf([0, 1, 2])]
+
+
 
 
     @fetch_definitions
@@ -1423,10 +1504,12 @@ with gtfs:
         range = [time]
 
 
+
     @fetch_definitions
     class departure_time(DataProperty, FunctionalProperty):
         domain = [StopTime]
         range = [time]
+
 
 
     @fetch_definitions
@@ -1480,6 +1563,7 @@ with gtfs:
         range = [text]
 
 
+
     @fetch_definitions
     class start_pickup_drop_off_window(DataProperty, FunctionalProperty):
         domain = [StopTime]
@@ -1508,6 +1592,7 @@ with gtfs:
     class shape_dist_traveled(DataProperty, FunctionalProperty):
         domain = [StopTime]
         range = [non_negative_float]
+
 
 
     @fetch_definitions
@@ -1692,10 +1777,14 @@ with gtfs:
         range = [OneOf([0, 1])]
 
 
+
+
     @fetch_definitions
     class tuesday(DataProperty, FunctionalProperty):
         domain = [CalendarService]
         range = [OneOf([0, 1])]
+
+
 
 
     @fetch_definitions
@@ -1704,10 +1793,13 @@ with gtfs:
         range = [OneOf([0, 1])]
 
 
+
+
     @fetch_definitions
     class thursday(DataProperty, FunctionalProperty):
         domain = [CalendarService]
         range = [OneOf([0, 1])]
+
 
 
     @fetch_definitions
@@ -1716,16 +1808,22 @@ with gtfs:
         range = [OneOf([0, 1])]
 
 
+
+
     @fetch_definitions
     class saturday(DataProperty, FunctionalProperty):
         domain = [CalendarService]
         range = [OneOf([0, 1])]
 
 
+
+
     @fetch_definitions
     class sunday(DataProperty, FunctionalProperty):
         domain = [CalendarService]
         range = [OneOf([0, 1])]
+
+
 
 
     @fetch_definitions
@@ -1894,6 +1992,182 @@ with gtfs:
     ])
 
 
+# SKOS mappings to GTFS-bench
+with gtfs:
+    # Close matches
+    g.add((URIRef(Agency.iri), SKOS.closeMatch, GTFS_LINKED.Agency))
+    g.add((URIRef(Route.iri), SKOS.closeMatch, GTFS_LINKED.Route))
+    g.add((URIRef(Trip.iri), SKOS.closeMatch, GTFS_LINKED.Trip))
+    g.add((URIRef(StopTime.iri), SKOS.closeMatch, GTFS_LINKED.StopTime))
+    g.add((URIRef(Service.iri), SKOS.closeMatch, GTFS_LINKED.Service))
+    g.add((URIRef(Shape.iri), SKOS.closeMatch, GTFS_LINKED.Shape))
+    g.add((URIRef(Level.iri), SKOS.closeMatch, GTFS_LINKED.Level))
+    g.add((URIRef(Station.iri), SKOS.closeMatch, GTFS_LINKED.Station))
+    g.add((URIRef(Platform.iri), SKOS.closeMatch, GTFS_LINKED.Platform))
+    g.add((URIRef(BoardingArea.iri), SKOS.closeMatch, GTFS_LINKED.BoardingArea))
+    g.add((URIRef(GenericNode.iri), SKOS.closeMatch, GTFS_LINKED.GenericNode))
+    g.add((URIRef(EntranceOrExit.iri), SKOS.closeMatch, GTFS_LINKED.StationEntrance))
+    g.add((URIRef(Stop.iri), SKOS.closeMatch, GTFS_LINKED.Stop))
+
+    # Broad matches
+    g.add((URIRef(StopOrPlatform.iri), SKOS.broadMatch, GTFS_LINKED.Location))
+    g.add((URIRef(ParentlessStopLocation.iri), SKOS.broadMatch, GTFS_LINKED.Location))
+    g.add((URIRef(ChildStopLocation.iri), SKOS.broadMatch, GTFS_LINKED.Location))
+    g.add((URIRef(ParentStopLocation.iri), SKOS.broadMatch, GTFS_LINKED.Location))
+
+    # Related matches
+    g.add((URIRef(Location.iri), SKOS.relatedMatch, GTFS_LINKED.Location))
+    g.add((URIRef(CalendarService.iri), SKOS.relatedMatch, GTFS_LINKED.CalendarRule))
+    g.add((URIRef(CalendarDateService.iri), SKOS.relatedMatch, GTFS_LINKED.CalendarDateRule))
+    g.add((URIRef(LocationGroup.iri), SKOS.relatedMatch, GTFS_LINKED.Location))
+    g.add((URIRef(BookingRule.iri), SKOS.relatedMatch, GTFS_LINKED.ServiceRule))
+
+    g.add((URIRef(StopLocation.iri), SKOS.relatedMatch, GTFS_LINKED.Location))
+    g.add((URIRef(StopLocation.iri), SKOS.relatedMatch, GTFS_LINKED.Stop))
+
+
+    g.add((URIRef(TramRoute.iri), SKOS.relatedMatch, GTFS_LINKED.LightRail))
+    g.add((URIRef(SubwayRoute.iri), SKOS.relatedMatch, GTFS_LINKED.Subway))
+    g.add((URIRef(RailRoute.iri), SKOS.relatedMatch, GTFS_LINKED.Rail))
+    g.add((URIRef(BusRoute.iri), SKOS.relatedMatch, GTFS_LINKED.Bus))
+    g.add((URIRef(FerryRoute.iri), SKOS.relatedMatch, GTFS_LINKED.Ferry))
+    g.add((URIRef(CableTramRoute.iri), SKOS.relatedMatch, GTFS_LINKED.CableTram))
+    g.add((URIRef(AerialLiftRoute.iri), SKOS.relatedMatch, GTFS_LINKED.CableCar))
+    g.add((URIRef(FunicularRoute.iri), SKOS.relatedMatch, GTFS_LINKED.Funicular))
+    g.add((URIRef(TrolleybusRoute.iri), SKOS.relatedMatch, GTFS_LINKED.Trolleybus))
+    g.add((URIRef(MonorailRoute.iri), SKOS.relatedMatch, GTFS_LINKED.Monorail))
+
+
+    # Wheelchair accessibility
+    g.add((URIRef(WheelchairAccessibleTrip.iri), SKOS.relatedMatch, GTFS_LINKED.WheelchairAccessible))
+    g.add((URIRef(WheelchairInaccessibleTrip.iri), SKOS.relatedMatch, GTFS_LINKED.NotWheelchairAccessible))
+
+    g.add((URIRef(WheelchairAccessibleStopLocation.iri), SKOS.relatedMatch, GTFS_LINKED.WheelchairAccessible))
+    g.add((URIRef(WheelchairInaccessibleStopLocation.iri), SKOS.relatedMatch, GTFS_LINKED.NotWheelchairAccessible))
+
+    g.add((URIRef(WheelchairAccessiblePlatform.iri), SKOS.relatedMatch, GTFS_LINKED.WheelchairAccessible))
+    g.add((URIRef(WheelchairInaccessiblePlatform.iri), SKOS.relatedMatch, GTFS_LINKED.NotWheelchairAccessible))
+
+    g.add((URIRef(WheelchairAccessibleEntranceOrExit.iri), SKOS.relatedMatch, GTFS_LINKED.WheelchairAccessible))
+    g.add((URIRef(WheelchairInaccessibleEntranceOrExit.iri), SKOS.relatedMatch, GTFS_LINKED.NotWheelchairAccessible))
+
+    g.add((URIRef(WheelchairAccessibleParentlessStop.iri), SKOS.relatedMatch, GTFS_LINKED.WheelchairAccessible))
+    g.add((URIRef(WheelchairInaccessibleParentlessStop.iri), SKOS.relatedMatch, GTFS_LINKED.NotWheelchairAccessible))
+
+    # Bicycle accessibility
+    g.add((URIRef(BicycleAccessibleTrip.iri), SKOS.relatedMatch, GTFS_LINKED.bikesAllowed))
+    g.add((URIRef(BicycleInaccessibleTrip.iri), SKOS.relatedMatch, GTFS_LINKED.bikesAllowed))
+
+    # Regular pickup/drop-off
+    g.add((URIRef(RegularPickupStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.Regular))
+    g.add((URIRef(RegularDropOffStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.Regular))
+
+    # Unavailable pickup/drop-off
+    g.add((URIRef(NoPickupStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.NotAvailable))
+    g.add((URIRef(NoDropOffStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.NotAvailable))
+
+    # Agency coordination
+    g.add((URIRef(AgencyCoordinatedPickupStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.MustPhone))
+    g.add((URIRef(AgencyCoordinatedDropOffStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.MustPhone))
+
+    # Driver coordination
+    g.add((URIRef(DriverCoordinatedPickupStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.MustCoordinateWithDriver))
+    g.add((URIRef(DriverCoordinatedDropOffStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.MustCoordinateWithDriver))
+
+    # Continuous pickup
+    g.add((URIRef(ContinuousPickupAvailable.iri), SKOS.relatedMatch, GTFS_LINKED.ContinuousAvailable))
+    g.add((URIRef(ContinuousPickupUnavailable.iri), SKOS.relatedMatch, GTFS_LINKED.ContinuousNotAvailable))
+    g.add((URIRef(AgencyCoordinationRequiredForPickup.iri), SKOS.relatedMatch, GTFS_LINKED.MustPhoneForContinuous))
+    g.add((URIRef(DriverCoordinationRequiredForPickup.iri), SKOS.relatedMatch, GTFS_LINKED.MustCoordinateWithDriverForContinuous))
+
+    # Continuous drop-off
+    g.add((URIRef(ContinuousDropOffAvailable.iri), SKOS.relatedMatch, GTFS_LINKED.ContinuousAvailable))
+    g.add((URIRef(ContinuousDropOffUnavailable.iri), SKOS.relatedMatch, GTFS_LINKED.ContinuousNotAvailable))
+    g.add((URIRef(AgencyCoordinationRequiredForDropOff.iri), SKOS.relatedMatch, GTFS_LINKED.MustPhoneForContinuous))
+    g.add((URIRef(DriverCoordinationRequiredForDropOff.iri), SKOS.relatedMatch, GTFS_LINKED.MustCoordinateWithDriverForContinuous))
+
+    # Stop-time precision
+    g.add((URIRef(ExactStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.timepoint))
+    g.add((URIRef(ApproximateStopTime.iri), SKOS.relatedMatch, GTFS_LINKED.timepoint))
+
+    # Service exceptions
+    g.add((URIRef(AddedService.iri), SKOS.relatedMatch, GTFS_LINKED.exceptionType))
+    g.add((URIRef(RemovedService.iri), SKOS.relatedMatch, GTFS_LINKED.exceptionType))
+
+    # Trip direction
+    g.add((URIRef(TripInDirectionA.iri), SKOS.relatedMatch, GTFS_LINKED.direction))
+    g.add((URIRef(TripInDirectionB.iri), SKOS.relatedMatch, GTFS_LINKED.direction))
+
+    # Agency properties
+    g.add((URIRef(agency_id.iri), SKOS.closeMatch, GTFS_LINKED.id))
+    g.add((URIRef(agency_name.iri), SKOS.closeMatch, GTFS_LINKED.name))
+    g.add((URIRef(agency_url.iri), SKOS.closeMatch, GTFS_LINKED.url))
+    g.add((URIRef(agency_timezone.iri), SKOS.closeMatch, GTFS_LINKED.timezone))
+    g.add((URIRef(agency_lang.iri), SKOS.closeMatch, GTFS_LINKED.language))
+    g.add((URIRef(agency_phone.iri), SKOS.closeMatch, GTFS_LINKED.phoneNumber))
+    g.add((URIRef(agency_fare_url.iri), SKOS.closeMatch, GTFS_LINKED.fareUrl))
+
+    # Route properties
+    g.add((URIRef(route_id.iri), SKOS.closeMatch, GTFS_LINKED.id))
+    g.add((URIRef(route_long_name.iri), SKOS.closeMatch, GTFS_LINKED.longName))
+    g.add((URIRef(route_short_name.iri), SKOS.closeMatch, GTFS_LINKED.shortName))
+    g.add((URIRef(route_desc.iri), SKOS.closeMatch, GTFS_LINKED.desc))
+    g.add((URIRef(route_color.iri), SKOS.closeMatch, GTFS_LINKED.color))
+    g.add((URIRef(route_text_color.iri), SKOS.closeMatch, GTFS_LINKED.textColor))
+    g.add((URIRef(route_sort_order.iri), SKOS.closeMatch, GTFS_LINKED.sortOrder))
+    g.add((URIRef(route_url.iri), SKOS.closeMatch, GTFS_LINKED.url))
+
+    # Trip properties
+    g.add((URIRef(trip_id.iri), SKOS.closeMatch, GTFS_LINKED.id))
+    g.add((URIRef(trip_headsign.iri), SKOS.closeMatch, GTFS_LINKED.headsign))
+    g.add((URIRef(trip_short_name.iri), SKOS.closeMatch, GTFS_LINKED.shortName))
+
+    # Stop properties
+    g.add((URIRef(stop_id.iri), SKOS.closeMatch, GTFS_LINKED.id))
+    g.add((URIRef(stop_name.iri), SKOS.closeMatch, GTFS_LINKED.name))
+    g.add((URIRef(stop_code.iri), SKOS.closeMatch, GTFS_LINKED.code))
+    g.add((URIRef(stop_desc.iri), SKOS.closeMatch, GTFS_LINKED.desc))
+    g.add((URIRef(stop_url.iri), SKOS.closeMatch, GTFS_LINKED.url))
+    g.add((URIRef(stop_timezone.iri), SKOS.closeMatch, GTFS_LINKED.timezone))
+    g.add((URIRef(stop_lat.iri), SKOS.closeMatch, GTFS_LINKED.latitude))
+    g.add((URIRef(stop_lon.iri), SKOS.closeMatch, GTFS_LINKED.longitude))
+    g.add((URIRef(platform_code.iri), SKOS.closeMatch, GTFS_LINKED.platformCode))
+
+    # Stop-time properties
+    g.add((URIRef(arrival_time.iri), SKOS.closeMatch, GTFS_LINKED.arrivalTime))
+    g.add((URIRef(departure_time.iri), SKOS.closeMatch, GTFS_LINKED.departureTime))
+    g.add((URIRef(stop_sequence.iri), SKOS.closeMatch, GTFS_LINKED.stopSequence))
+    g.add((URIRef(stop_headsign.iri), SKOS.closeMatch, GTFS_LINKED.headsign))
+    g.add((URIRef(shape_dist_traveled.iri), SKOS.closeMatch, GTFS_LINKED.distanceTraveled))
+
+    # Calendar properties
+    g.add((URIRef(start_date.iri), SKOS.closeMatch, GTFS_LINKED.startDate))
+    g.add((URIRef(end_date.iri), SKOS.closeMatch, GTFS_LINKED.endDate))
+    g.add((URIRef(date.iri), SKOS.closeMatch, GTFS_LINKED.date))
+
+    # Object properties
+    g.add((URIRef(operatedBy.iri), SKOS.closeMatch, GTFS_LINKED.agency))
+    g.add((URIRef(hasRoute.iri), SKOS.closeMatch, GTFS_LINKED.route))
+    g.add((URIRef(hasService.iri), SKOS.closeMatch, GTFS_LINKED.service))
+    g.add((URIRef(hasShape.iri), SKOS.closeMatch, GTFS_LINKED.shape))
+    g.add((URIRef(hasTrip.iri), SKOS.closeMatch, GTFS_LINKED.trip))
+    g.add((URIRef(hasStopLocation.iri), SKOS.closeMatch, GTFS_LINKED.stop))
+    g.add((URIRef(hasParentStation.iri), SKOS.closeMatch, GTFS_LINKED.parentStation))
+    g.add((URIRef(hasLevel.iri), SKOS.closeMatch, GTFS_LINKED.level))
+
+    # Properties with different representations
+    g.add((URIRef(route_type.iri), SKOS.relatedMatch, GTFS_LINKED.routeType))
+    g.add((URIRef(location_type.iri), SKOS.relatedMatch, GTFS_LINKED.locationType))
+    g.add((URIRef(wheelchair_accessible.iri), SKOS.relatedMatch, GTFS_LINKED.wheelchairAccessible))
+    g.add((URIRef(wheelchair_boarding.iri), SKOS.relatedMatch, GTFS_LINKED.wheelchairAccessible))
+    g.add((URIRef(bikes_allowed.iri), SKOS.relatedMatch, GTFS_LINKED.bikesAllowed))
+    g.add((URIRef(direction_id.iri), SKOS.relatedMatch, GTFS_LINKED.direction))
+    g.add((URIRef(pickup_type.iri), SKOS.relatedMatch, GTFS_LINKED.pickupType))
+    g.add((URIRef(drop_off_type.iri), SKOS.relatedMatch, GTFS_LINKED.dropOffType))
+    g.add((URIRef(continuous_pickup.iri), SKOS.relatedMatch, GTFS_LINKED.continuousPickup))
+    g.add((URIRef(continuous_drop_off.iri), SKOS.relatedMatch, GTFS_LINKED.continuousDropOff))
+    g.add((URIRef(exception_type.iri), SKOS.relatedMatch, GTFS_LINKED.exceptionType))
+    g.add((URIRef(timepoint.iri), SKOS.relatedMatch, GTFS_LINKED.timepoint))
 
 def build_dl_ontology():
     with tempfile.NamedTemporaryFile(suffix=".rdf", delete=True) as tmp:

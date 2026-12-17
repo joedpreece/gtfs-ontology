@@ -173,6 +173,7 @@ with rdfox_server() as rdfox:
     assert_response_ok(response, "Failed to create datastore.")
 
     logger.info("Loading OWL RL ontology...")
+
     # Load ontology
     upload_content(
         ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn",
