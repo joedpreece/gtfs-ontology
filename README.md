@@ -1,5 +1,7 @@
 # A GTFS Ontology
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20082554.svg)](https://doi.org/10.5281/zenodo.20082554)
+
 This repository contains the ontology artefacts, source code, documentation, supplementary analyses, and tests associated with the development and evaluation of the GTFS ontologies.
 
 - **[`artefacts/`](artefacts/)** Generated artefacts, including the OWL 2 DL and OWL 2 RL ontologies, Datalog rules, and RML mappings for transforming GTFS data into RDF.
