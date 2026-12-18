@@ -17,14 +17,12 @@ and cover:
 
 The following dependencies are required:
 
-- **Python:** With pytest and the project's Python dependencies installed.
-- **Docker:** Required for containerised components of the testing
-  environment.
-- **RDFox:** Required for RDFox-based tests, including Datalog rule
-  evaluation and GTFS-Bench queries.
+## Prerequisites
 
-RDFox must be installed and its endpoint started before running
-tests that depend on it.
+- **[Python 3.14 or higher](https://www.python.org/downloads/)** With pytest and the project's Python dependencies installed, see [README.md](../src/gtfs_ontology/README.md).
+- **[Docker](https://docs.docker.com/engine/install/)** Required for containerised components of the testing
+  environment.
+- **[RDFox](https://www.oxfordsemantic.tech/download)** Required for RDFox-based tests, including Datalog rule evaluation and GTFS-Bench queries. **RDFox must be installed and its endpoint started before running tests that depend on it.**
 
 ## Running Tests
 
