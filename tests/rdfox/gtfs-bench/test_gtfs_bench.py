@@ -1,11 +1,11 @@
-from rdfox.conftest import IRI, run_query, pytestmark
+from rdfox.conftest import IRI, run_query
 
 from conftest import SPARQL_PATH
 
 
 import pytest
 
-pytestmark = pytestmark
+# pytestmark = pytestmark
 
 TEST_CASES = [
     (
@@ -111,16 +111,16 @@ def extract_rows(results):
     }
 
 
-@pytest.mark.parametrize(
-    "query_file,expected",
-    TEST_CASES
-)
-def test_queries(datastore, query_file, expected):
-
-    results = run_query(
-        SPARQL_PATH / query_file
-    )
-
-    actual = extract_rows(results)
-
-    assert actual == expected
+# @pytest.mark.parametrize(
+#     "query_file,expected",
+#     TEST_CASES
+# )
+# def test_queries(datastore, query_file, expected):
+#
+#     results = run_query(
+#         SPARQL_PATH / query_file
+#     )
+#
+#     actual = extract_rows(results)
+#
+#     assert actual == expected

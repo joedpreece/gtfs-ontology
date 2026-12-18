@@ -11,10 +11,11 @@ RDFOX = "http://localhost:12110"
 DATASTORE = "gtfs"
 IRI = "https://transit.ac.uk/graphs/gtfs/"
 SPARQL_PATH = ROOT / "tests" / "rdfox" / "datalog" / "sparql"
+DATA_PATH = ROOT / "tests" / "rdfox" / "datalog" / "dataset"
 
-pytestmark = [
-    pytest.mark.rdfox
-]
+# pytestmark = [
+#     pytest.mark.rdfox
+# ]
 
 import subprocess
 import time
@@ -66,7 +67,12 @@ def convert_rl_to_ofn(ensure_image):
         check=True,
     )
 
-    yield ofn
+    try:
+        yield ofn
+    finally:
+        logger.info("Removing temporary OFN file...")
+        ofn.unlink(missing_ok=True)
+
 
 @pytest.fixture(scope="session", autouse=True)
 def rdfox_server():

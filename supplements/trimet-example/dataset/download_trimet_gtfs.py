@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Downloads the GTFS Schedule data form trimet
+# Downloads the GTFS Schedule data form dataset
 
 from pathlib import Path
 import requests
@@ -17,6 +17,6 @@ with open(OUTPUT, "wb") as f:
 
 print(f"Downloaded {OUTPUT.resolve()}")
 
-from datasets.process_gtfs_zip_file import process_gtfs_zip
+from process_gtfs_zip_file import process_gtfs_zip
 
 process_gtfs_zip("gtfs.zip", ".")

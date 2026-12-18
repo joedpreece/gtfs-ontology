@@ -6,10 +6,10 @@ from rdfox.conftest import ROOT, create_datastore
 
 SPARQL_PATH = Path(__file__).parent / "sparql"
 
-pytestmark = [
-    pytest.mark.rdfox,
-    pytest.mark.gtfs_bench,
-]
+# pytestmark = [
+#     pytest.mark.rdfox,
+#     pytest.mark.gtfs_bench,
+# ]
 
 @pytest.fixture(scope="session")
 def datastore(rdfox_server, convert_rl_to_ofn):

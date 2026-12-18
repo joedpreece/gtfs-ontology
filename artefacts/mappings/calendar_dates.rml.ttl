@@ -9,15 +9,15 @@
     rml:logicalSource [ rml:referenceFormulation rml:CSV ;
             rml:source [ a sd:DatasetSpecification ;
                     sd:name "calendar_dates.txt" ] ] ;
-    rr:predicateObjectMap [ rr:objectMap [ rml:reference "date" ;
-                    rr:datatype xsd:string ] ;
-            rr:predicate gtfs:date ],
+    rr:predicateObjectMap [ rr:objectMap [ rml:reference "exception_type" ;
+                    rr:datatype xsd:integer ] ;
+            rr:predicate gtfs:exception_type ],
         [ rr:objectMap [ rml:reference "service_id" ;
                     rr:datatype xsd:string ] ;
             rr:predicate gtfs:service_id ],
-        [ rr:objectMap [ rml:reference "exception_type" ;
-                    rr:datatype xsd:integer ] ;
-            rr:predicate gtfs:exception_type ] ;
+        [ rr:objectMap [ rml:reference "date" ;
+                    rr:datatype xsd:string ] ;
+            rr:predicate gtfs:date ] ;
     rr:subjectMap [ rr:class gtfs:CalendarDateService ;
             rr:template "https://transit.ac.uk/graphs/gtfs/CalendarDateService/{service_id}_{date}" ] .
 

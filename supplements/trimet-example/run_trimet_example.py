@@ -82,6 +82,7 @@ def ensure_image():
             check=True,
         )
 
+@contextmanager
 def convert_rl_to_ofn():
 
     ensure_image()
@@ -111,7 +112,11 @@ def convert_rl_to_ofn():
         check=True,
     )
 
-    yield ofn
+    try:
+        yield ofn
+    finally:
+        logger.info("Removing temporary OFN file...")
+        ofn.unlink(missing_ok=True)
 
 
 def assert_response_ok(response, message):
@@ -174,44 +179,46 @@ with rdfox_server() as rdfox:
 
     logger.info("Loading OWL RL ontology...")
 
-    # Load ontology
-    upload_content(
-        ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn",
-        update_prefixes=True,
-    )
+    with convert_rl_to_ofn() as ofn:
 
-    logger.info("Loading TRIMET triples...")
-    # Load data
-    upload_content(
-        ROOT / "datasets" / "trimet" / "trimet.nt",
-        update_prefixes=True,
-    )
+        # Load ontology
+        upload_content(
+            ROOT / "artefacts" / "ontologies" / "gtfs-rl.owl.ofn",
+            update_prefixes=True,
+        )
 
-    # Load rules
-    logger.info("Loading datalog rules...")
-    upload_content(
-        ROOT / "artefacts" / "datalog" / "agency.dlog"
-    )
+        logger.info("Loading TRIMET triples...")
+        # Load data
+        upload_content(
+            ROOT / "supplements" / "trimet-example" / "dataset" / "trimet.nt",
+            update_prefixes=True,
+        )
 
-    upload_content(
-        ROOT / "artefacts" / "datalog" / "stops.dlog"
-    )
+        # Load rules
+        logger.info("Loading datalog rules...")
+        upload_content(
+            ROOT / "artefacts" / "datalog" / "agency.dlog"
+        )
 
-    upload_content(
-        ROOT / "artefacts" / "datalog" / "routes.dlog"
-    )
+        upload_content(
+            ROOT / "artefacts" / "datalog" / "stops.dlog"
+        )
 
-    upload_content(
-        ROOT / "artefacts" / "datalog" / "trips.dlog"
-    )
+        upload_content(
+            ROOT / "artefacts" / "datalog" / "routes.dlog"
+        )
 
-    upload_content(
-        ROOT / "artefacts" / "datalog" / "stop_times.dlog"
-    )
+        upload_content(
+            ROOT / "artefacts" / "datalog" / "trips.dlog"
+        )
 
-    upload_content(
-        ROOT / "artefacts" / "datalog" / "services.dlog"
-    )
+        upload_content(
+            ROOT / "artefacts" / "datalog" / "stop_times.dlog"
+        )
 
-    logger.info("Setup complete.")
-    input("Press Enter to shut down RDFox...")
+        upload_content(
+            ROOT / "artefacts" / "datalog" / "services.dlog"
+        )
+
+        logger.info("Setup complete.")
+        input("Press Enter to shut down RDFox...")
